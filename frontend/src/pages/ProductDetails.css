@@ -532,6 +532,19 @@
   font-weight: 500;
 }
 
+/* Slične sadnice */
+.similar-products-section {
+  max-width: 1100px;
+  margin: 40px auto 0;
+}
+
+.similar-products-section h2 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #1b1b1b;
+  margin: 0 0 16px 4px;
+}
+
 /* Actions */
 .product-actions {
   margin-top: 28px;

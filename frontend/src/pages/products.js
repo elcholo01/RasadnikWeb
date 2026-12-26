@@ -9,6 +9,7 @@ import { products } from '../data/productsData';
 const SCROLL_POSITION_KEY = 'products_scroll_position';
 const PRODUCTS_STATE_KEY = 'products_state';
 const ITEMS_PER_PAGE = 12;
+const TOTAL_CATALOG_PAGES = Math.ceil(products.length / ITEMS_PER_PAGE);
 
 const Products = () => {
   const { t } = useTranslation();
@@ -115,6 +116,7 @@ const Products = () => {
         <meta name="description" content="Kupite sadnice iz Rasadnika Tilija – četinari, lišćari, šiblje, perene i živa ograda. 40+ vrsta po povoljnim cenama. Poručite online uz dostavu na adresu širom Srbije." />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href="https://rasadniktilija.rs/products" />
+        <link rel="next" href="https://rasadniktilija.rs/products/2" />
         <meta property="og:title" content="Sadnice na prodaju – Rasadnik Tilija | Četinari, lišćari, perene, živa ograda" />
         <meta property="og:description" content="Kupite sadnice iz Rasadnika Tilija – četinari, lišćari, šiblje, perene i živa ograda. 40+ vrsta po povoljnim cenama. Poručite online uz dostavu na adresu širom Srbije." />
         <meta property="og:url" content="https://rasadniktilija.rs/products" />
@@ -179,6 +181,25 @@ const Products = () => {
                     {t('products.loadMore') || 'Ucitaj jos'} ({filteredProducts.length - visibleCount} {t('products.remaining') || 'preostalo'})
                   </button>
                 </div>
+              )}
+
+              {selectedCategory === 'sve' && !searchTerm && (
+                <nav className="pagination-nav" aria-label="Paginacija kompletnog kataloga" style={{ display: 'flex', flexWrap: 'wrap', gap: 8, justifyContent: 'center', marginTop: 32 }}>
+                  {Array.from({ length: TOTAL_CATALOG_PAGES }, (_, i) => i + 1).map(p => (
+                    <Link
+                      key={p}
+                      href={p === 1 ? '/products' : `/products/${p}`}
+                      style={{
+                        padding: '8px 16px', borderRadius: 8, textDecoration: 'none', fontWeight: 600,
+                        border: '2px solid #2e7d32',
+                        background: p === 1 ? '#2e7d32' : '#fff',
+                        color: p === 1 ? '#fff' : '#2e7d32',
+                      }}
+                    >
+                      {p}
+                    </Link>
+                  ))}
+                </nav>
               )}
             </>
           ) : (

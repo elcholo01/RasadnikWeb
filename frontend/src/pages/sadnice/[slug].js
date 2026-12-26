@@ -61,6 +61,12 @@ const ProductDetails = ({ product }) => {
 
   const categoryName = getCategoryName(product.category);
   const relatedPost = product.relatedBlogSlug ? blogPosts.find(p => p.slug === product.relatedBlogSlug) : null;
+  const similarProducts = products
+    .filter(p => p.slug !== product.slug && (
+      p.category === product.category ||
+      (p.categories && product.categories && p.categories.some(c => product.categories.includes(c)))
+    ))
+    .slice(0, 4);
   const faq = product.productFaq || DEFAULT_ORDER_FAQ;
   const productImages = product.images && product.images.length > 0 ? product.images : [product.image];
   const priceText = product.showPrice ? ` | Cena od ${product.price.toLocaleString()} RSD` : '';
@@ -208,6 +214,10 @@ const ProductDetails = ({ product }) => {
                 {activeIndex + 1} / {productImages.length} – {t('productDetails.clickToEnlarge') || 'kliknite za uvećanje'}
               </p>
             )}
+
+            <p className="gallery-hint" style={{ marginTop: 8 }}>
+              Više fotografija sadnica iz rasadnika pogledajte u <Link href="/gallery">galeriji</Link>.
+            </p>
 
             {product.imageCredit && (
               <p className="image-credit">{product.imageCredit}</p>
@@ -388,6 +398,35 @@ const ProductDetails = ({ product }) => {
           </div>
         </div>
 
+        {similarProducts.length > 0 && (
+          <div className="similar-products-section">
+            <h2>Slične sadnice</h2>
+            <div className="products-grid-compact category-products-grid">
+              {similarProducts.map(p => (
+                <Link key={p.id} href={`/sadnice/${p.slug}`} className="product-card-compact">
+                  <div className="product-image-compact">
+                    <Image src={p.image} alt={p.name} fill style={{ objectFit: 'cover' }} sizes="(max-width: 640px) 50vw, (max-width: 1200px) 33vw, 25vw" />
+                    <span className={`stock-badge ${p.inStock ? 'in-stock' : 'out-of-stock'}`}>
+                      {p.inStock ? 'Na stanju' : 'Nema na stanju'}
+                    </span>
+                    <div className="card-overlay">Pogledaj detalje →</div>
+                  </div>
+                  <div className="product-info-compact">
+                    <h3>{p.name}</h3>
+                    <p>{p.description}</p>
+                    {p.sizes && p.sizes.length > 0
+                      ? <div className="product-price-badge">{p.sizes[0].price ? `${p.sizes[0].price.toLocaleString()} RSD` : 'Cena na upit'}</div>
+                      : p.showPrice
+                        ? <div className="product-price-badge">od {p.price.toLocaleString()} RSD</div>
+                        : <div className="product-price-badge price-on-request">Cena na upit</div>
+                    }
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        )}
+
         {lightboxOpen && (
           <ImageLightbox
             images={productImages}
@@ -488,6 +527,9 @@ const CategoryView = ({ category, categoryProducts, content }) => {
         <div className="category-cta">
           <p>Ne znate koja vrsta vam odgovara, ili vam treba veća količina za projekat?</p>
           <Link href="/contact" className="contact-btn">Kontaktirajte nas za savet i ponudu</Link>
+          <p style={{ marginTop: 12, fontSize: '0.9rem' }}>
+            Za veće količine i projekte, pogledajte i našu <Link href="/veleprodaja-sadnica">ponudu za veleprodaju</Link>.
+          </p>
         </div>
       </div>
     </>

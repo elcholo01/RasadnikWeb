@@ -289,6 +289,9 @@ const Home = () => {
           <div className="container">
             <h2>{t('home.ctaTitle')}</h2>
             <p>{t('home.ctaSubtitle')}</p>
+            <p style={{ marginTop: 16, fontSize: '0.95rem' }}>
+              Saznajte više <Link href="/about" style={{ color: '#2e7d32', fontWeight: 600 }}>o našem rasadniku</Link>, pogledajte <Link href="/gallery" style={{ color: '#2e7d32', fontWeight: 600 }}>galeriju sadnica</Link>, ili se raspitajte o <Link href="/veleprodaja-sadnica" style={{ color: '#2e7d32', fontWeight: 600 }}>veleprodaji za veće projekte</Link>.
+            </p>
           </div>
         </section>
       </div>
