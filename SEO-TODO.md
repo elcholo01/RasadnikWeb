@@ -83,16 +83,21 @@ listu (slug → cena ili cena po visini) i dodaću `price`/`sizes` + omogućiti
 - Magnolija zimzelena (/sadnice/magnolija-zimzelena)
 - Magnolija listopadna (/sadnice/magnolija-listopadna)
 
-## 2. Netačan broj vrsta na sajtu
+## 2. Netačan broj vrsta na sajtu — namerno NEPROMENJENO (David dodaje još proizvoda)
 
 Na više mesta piše različit broj ponuđenih vrsta sadnica, a stvarno ih u
-`productsData.js` ima **118**. Treba potvrditi koji broj da ostane svuda:
+`productsData.js` trenutno ima **118**:
 
-- `/` (početna, meta description u `src/pages/index.js`): "preko 300 vrsta drugih biljaka"
-- Proveriti i `/products` i ostale strane gde se broj vrsta pominje (nije još revidirano — videti Korak 7).
+- `/` — meta description u `src/pages/index.js`: "preko 300 vrsta drugih biljaka"
+- `/products` — meta description u `src/pages/products.js`: "40+ vrsta"
+- `/about` — stat kartica (CountUp) u `src/pages/about.js`: "500+" vrsta bilja
 
-Da li je tačan broj 118, ili redovno dodaješ nove vrste pa želiš okvirnu
-formulaciju tipa "118+ vrsta"?
+David je potvrdio (26.12.2026) da ove brojeve za sada ne treba dirati — u
+planu je da se doda još proizvoda u katalog, pa će brojevi uskoro postati
+tačniji sami od sebe. Jedina stvar koja je ispravljena je prava
+kontradikcija (ne samo "optimistična" brojka): `/about` meta opis je
+govorio "15+ godina iskustva" dok su tekst strane i susedna stat kartica
+govorili "30+ godina" — usaglašeno na **30+** po Davidovoj potvrdi.
 
 ## 3. GardenStore structured data (početna strana) — nisam proveravao, ne mogu da potvrdim
 
@@ -188,3 +193,17 @@ nije mogao da obradi fajlove sa zagradama/zarezima/apostrofima u imenu
 (vraćao grešku 400 čak i za originalne slike, pre bilo kakve izmene u ovoj
 sesiji) — 6 slika (Božur x2, Hemerocalis, Iris, Carex, Kniphophia, "Isto
 sedum hybridum") preimenovano u ASCII-bezbedne nazive da se ovo zaobiđe.
+
+## 6. Korak 7 i 8 — gotovo, bez otvorenih pitanja
+
+- Sitemap `lastmod` više ne piše "danas" za svaku stranicu pri svakom
+  build-u — sada koristi pravi git datum izmene izvornog fajla (za
+  proizvode/kategorije/statične strane) ili pravi `date` iz `blogData.js`
+  (za članke). Ako sajt neko vreme ne menjaš, datumi u sitemap-u će
+  prestati da se pomeraju — to je očekivano i tačno.
+- `google-merchant-feed.xml` je bio zastareo posle preimenovanja slika
+  (Korak 6) — regenerisan, sada upućuje na nove `.webp` putanje.
+- Nema `lint`/`test` skripte u `package.json` — provera je rađena kroz
+  `npm run build` (Next.js-ov sopstveni build-time lint/type-check) posle
+  svakog koraka, uvek bez grešaka, plus `scripts/seo-audit.js` za SEO
+  specifičnu proveru.
