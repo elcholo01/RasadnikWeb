@@ -31,7 +31,7 @@ export const products = [
       '/images/tuje.jpeg',
       '/images/tujakontejnerska.jpeg'
     ],
-    seoTitle: 'Tuja Smaragd – prodaja sadnica za živu ogradu, cena od 300 RSD',
+    seoTitle: 'Tuja Smaragd – sadnice za živu ogradu, cena od 300 RSD',
     metaDescription: 'Tuja Smaragd – prodaja sadnica, zimzeleni četinar za gustu, urednu živu ogradu. Sadnice svih visina, cena od 300 RSD. Dostava i sadnja širom Srbije.',
     description: 'Uzak, piramidalan četinar koji zadržava savršen oblik bez orezivanja — najtraženiji izbor za živu ogradu u Srbiji, otporan i lak za održavanje.',
     richContent: `Thuja occidentalis 'Smaragd' odlikuje se uskim, piramidalnim rastom koji ne gubi formu ni bez redovnog rezanja, što je čini idealnom za graničnu sadnju. Sadi se u jesen (oktobar–novembar) ili rano proleće (mart–april), na razmaku 60–80 cm za gustu živu ogradu. Naraste do 4–5 metara i podnosi mraz do -25°C — savršeno za sve klimatske zone Srbije. Rasadnik Tilija, u Pločici kod Kovina, nudi je u svim visinama uz dostavu i sadnju širom Srbije.
@@ -228,7 +228,7 @@ Na raspolaganju je čitav niz veličina — od manjih kontejnerskih sadnica (0,5
     price: 4500,
     showPrice: true,
     image: '/images/katalpa.jpg',
-    seoTitle: 'Katalpa – prodaja sadnica za hlad u dvorištu, cena od 4.500 RSD',
+    seoTitle: 'Katalpa – sadnice za hlad u dvorištu, cena od 4.500 RSD',
     metaDescription: 'Katalpa – prodaja sadnica, brzorastuće ukrasno drvo sa krupnim listovima i mirisnim belim cvetovima. Cena od 4.500 RSD, dostava širom Srbije.',
     description: 'Impresivno ukrasno drvo ogromnih srceolikih listova i mirisnih belih cvetova — pravi gust hlad već posle nekoliko sezona i unosi poseban šarm u svako dvorište.',
     richContent: `Catalpa bignonioides brzo raste — do 50 cm godišnje — i vremenom dostiže i do 4 metra visine, cvetajući bujno i mirisno tokom juna. Postoji i u formi na štapu (pendula), kompaktnoj dekoraciji idealnoj za manja dvorišta. Sadi se u proleće, na osunčanom mestu u plodnu zemlju. Rasadnik Tilija nudi katalpu u svim veličinama, uz dostavu i sadnju.`,
@@ -310,7 +310,7 @@ Na raspolaganju je čitav niz veličina — od manjih kontejnerskih sadnica (0,5
       '/images/lovor4.jpeg',
       '/images/lovorrazgranati.jpeg'
     ],
-    seoTitle: 'Lovor Višnja – prodaja sadnica za živu ogradu, cena od 400 RSD',
+    seoTitle: 'Lovor Višnja – sadnice za živu ogradu, cena od 400 RSD',
     metaDescription: 'Lovor višnja – prodaja sadnica, gust zimzeleni žbun za elegantnu živu ogradu, otporan na mraz i gradske uslove. Cena od 400 RSD, dostava širom Srbije.',
     description: 'Gust, zimzeleni žbun koji ostaje jednako privlačan tokom cele godine — idealan izbor za elegantnu, neprozirnu živu ogradu otpornu na mraz i gradske uslove.',
     richContent: `Prunus laurocerasus, u narodu poznat kao lovor višnja, najtraženija je biljka za guste žive ograde u Srbiji. Raste brzo — 40 do 60 cm godišnje — i lako se oblikuje rezanjem dva puta godišnje. Sadi se na razmaku 50–80 cm, u proleće ili jesen, i podnosi mraz do -20°C, gradske uslove, zagađenje i senku podjednako dobro. U poređenju sa tujom, nudi širi i gušći žbun sa sjajnim, tamnozelenim lišćem.
@@ -362,7 +362,7 @@ Sadnice su dostupne od 30 cm do 2 metra visine — birate između pristupačnije
       '/images/fotinijanastapu.jpeg',
       '/images/fotinijanastapu2.jpeg'
     ],
-    seoTitle: 'Fotinija Red Robin – prodaja sadnica za živu ogradu, cena od 200 RSD',
+    seoTitle: 'Fotinija Red Robin – sadnice za živu ogradu, cena od 200 RSD',
     metaDescription: 'Fotinija Red Robin – prodaja sadnica, zimzeleni žbun sa vatreno crvenim mladim listovima, idealan za živu ogradu. Cena od 200 RSD, dostava širom Srbije.',
     description: 'Zimzeleni žbun čiji mladi izbojci u proleće i jesen blistaju vatreno crvenom bojom, dok starije lišće ostaje sjajno tamnozeleno — upečatljiv izbor za živu ogradu ili soliter.',
     richContent: `Photinia × fraseri 'Red Robin' raste 30 do 50 cm godišnje i lako se oblikuje, formirajući živu ogradu visine 1–2 metra. Sadi se u proleće ili jesen i podnosi mraz do -15°C. U Rasadniku Tilija dostupna je uz dostavu i sadnju na celoj teritoriji Srbije.
@@ -1554,7 +1554,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
     id: 65, slug: 'liriodendron', relatedBlogSlug: 'liriodendron-tulipanovo-drvo-sadnja-nega', name: 'Liriodendron', latinName: 'Liriodendron tulipifera', category: 'liscari', categories: ['liscari'],
     price: 0, showPrice: false, image: '/images/tulipanovo-drvo.jpg', images: ['/images/tulipanovo-drvo.jpg'],
     imageCredit: 'Foto: Jean-Pol GRANDMONT, Wikimedia Commons (CC BY 3.0)',
-    seoTitle: 'Liriodendron (tulipanovo drvo) – prodaja sadnica, cena na upit',
+    seoTitle: 'Liriodendron (tulipanovo drvo) – sadnice, cena na upit',
     metaDescription: 'Liriodendron (tulipanovo drvo) – prodaja sadnica, impozantno brzorastuće drvo sa cvetovima nalik tulipanu. Cena na upit, dostava širom Srbije.',
     description: 'Impozantno, brzorastuće drvo prepoznatljivih listova i cvetova nalik tulipanu, poznato i kao tulipanovo drvo — jedno od najviših listopadnih drveća, pravi akcenat za veliki prostor.',
     richContent: `Liriodendron tulipifera jedno je od najviših listopadnih drveća, u zrelosti dostiže i preko 30–40 m. Listovi su neobičnog, četvorokrakog oblika, a cvetovi podsećaju na tulipane. Sadi se na suncu, u plodnu, vlažnu zemlju, otporno je na mraz do -25°C. Dostupno u Rasadniku Tilija.`,

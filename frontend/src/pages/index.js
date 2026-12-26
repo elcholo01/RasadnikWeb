@@ -42,7 +42,7 @@ const Home = () => {
   return (
     <>
       <Head>
-        <title>Rasadnik Tilija – Sadnice u Kovinu | Živa ograda i ukrasno bilje</title>
+        <title>Sadnice i živa ograda – rasadnik sa dostavom širom Srbije</title>
         <meta name="description" content="Rasadnik Tilija u Pločici kod Kovina nudi sadnice najboljeg kvaliteta – tuja, lovor višnja, katalpa, fotinija, bambus i preko 300 vrsta drugih biljaka. Usluga sadnje i dostave za celu Srbiju." />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href="https://rasadniktilija.rs/" />

@@ -274,7 +274,7 @@ const blogPosts = [
   {
     id: 59,
     slug: 'pennisetum-alopecuroides-sadnja-nega-lisicji-rep',
-    title: 'Pennisetum alopecuroides (lisičji rep) – sadnja i nega ukrasne trave',
+    title: 'Pennisetum alopecuroides (lisičji rep) – sadnja i nega',
     excerpt: 'Pennisetum alopecuroides, poznat kao lisičji rep, moderna je ukrasna trava mekih, dlakavih cvasti koja krasi bordure i pejzažne kompozicije od avgusta do duboke jeseni. Objašnjavamo sadnju, negu i rezidbu.',
     date: '2026-12-26',
     readTime: '5 min',
@@ -645,7 +645,7 @@ const blogPosts = [
   {
     id: 52,
     slug: 'himalajski-bor-sadnja-nega',
-    title: 'Himalajski bor – sadnja i nega četinara dugih, svilenkastih iglica',
+    title: 'Himalajski bor – sadnja i nega četinara dugih iglica',
     excerpt: 'Himalajski bor prepoznatljiv je po dugim, mekim, plavo-zelenim iglicama koje vise u elegantnim pramenovima — upečatljiv soliter za veće dvorište ili park. Objašnjavamo sadnju i negu.',
     date: '2026-12-26',
     readTime: '5 min',
@@ -1022,7 +1022,7 @@ const blogPosts = [
   {
     id: 45,
     slug: 'cvetajuci-jasen-sadnja-nega',
-    title: 'Cvetajući jasen – retkost među jasenovima, mirisno prolećno cvetanje',
+    title: 'Cvetajući jasen – mirisno prolećno cvetanje, sadnja i nega',
     excerpt: 'Cvetajući jasen je, za razliku od većine jasenova, drvo koje se u proleće prekrije mirisnim belim cvetnim metlicama. Objašnjavamo sadnju, negu i zašto je dobar izbor za manje dvorište.',
     date: '2026-11-26',
     readTime: '5 min',
@@ -1075,7 +1075,7 @@ const blogPosts = [
   {
     id: 44,
     slug: 'oblikovana-drveca-male-dvoriste-bagrem-grab',
-    title: 'Kuglasti bagrem i stubasti grab – oblikovana drveca za male dvorišta',
+    title: 'Kuglasti bagrem i stubasti grab za mala dvorišta',
     excerpt: 'Kuglasti bagrem i stubasti grab su dva drveta prirodno uskog ili zaobljenog oblika, bez potrebe za agresivnim rezanjem. Objašnjavamo kada je koje bolji izbor za manji prostor.',
     date: '2026-11-26',
     readTime: '6 min',
@@ -1258,7 +1258,7 @@ const blogPosts = [
   {
     id: 41,
     slug: 'liriodendron-tulipanovo-drvo-sadnja-nega',
-    title: 'Liriodendron (tulipanovo drvo) – impozantno drvo za velike prostore',
+    title: 'Liriodendron (tulipanovo drvo) – sadnja i nega',
     excerpt: 'Liriodendron, poznat i kao tulipanovo drvo, jedno je od najviših listopadnih drveća sa neobičnim lišćem i cvetovima nalik tulipanu. Objašnjavamo kome je namenjeno i kako se sadi.',
     date: '2026-11-26',
     readTime: '6 min',
@@ -1417,7 +1417,7 @@ const blogPosts = [
   {
     id: 38,
     slug: 'arizonski-cempres-sadnja-nega-ziva-ograda',
-    title: 'Arizonski čempres – brzorastuća alternativa lejlandiju za živu ogradu',
+    title: 'Arizonski čempres – sadnja i nega za živu ogradu',
     excerpt: 'Arizonski čempres je četinar sivkasto-plavih iglica koji brzo formira gustu živu ogradu i, za razliku od lejlandija, bolje podnosi sušu i siromašnija zemljišta. Objašnjavamo sadnju, negu i kada je bolji izbor od lejlandija.',
     date: '2026-11-25',
     readTime: '6 min',
@@ -1490,7 +1490,7 @@ const blogPosts = [
   {
     id: 37,
     slug: 'kedar-sadnja-nega-plavi-atlas-kedar',
-    title: 'Kedar (plavi atlas kedar) – veličanstven četinar, ali pazite na prostor',
+    title: 'Kedar (plavi atlas kedar) – sadnja i nega',
     excerpt: 'Plavi atlas kedar je jedan od najimpozantnijih četinara koje možete posaditi — ali u zrelosti postaje ogromno drvo. Objašnjavamo koliko prostora mu je zaista potrebno, kako se sadi i u čemu se razlikuje od plave smrče i plave jele.',
     date: '2026-11-23',
     readTime: '6 min',
@@ -1821,7 +1821,7 @@ const blogPosts = [
   {
     id: 32,
     slug: 'magnolija-soulangeana-sadnja-nega-cvetanje',
-    title: 'Magnolija Soulangeana – prolećno cvetanje pre nego što se pojavi list',
+    title: 'Magnolija Soulangeana – sadnja, nega i prolećno cvetanje',
     excerpt: 'Magnolija Soulangeana je listopadna magnolija koja se u ranom proleću, dok su grane još gole, prekrije krupnim ružičasto-belim cvetovima nalik tulipanima. Objašnjavamo razliku od zimzelene magnolije i kako je pravilno saditi.',
     date: '2026-11-12',
     readTime: '6 min',
@@ -3431,7 +3431,7 @@ const blogPosts = [
   {
     id: 14,
     slug: 'bambus-da-li-je-invazivan-sadnja-nega',
-    title: 'Bambus za živu ogradu – da li je invazivan i kako ga saditi u Srbiji',
+    title: 'Bambus za živu ogradu – da li je invazivan, sadnja i nega',
     excerpt: 'Bambus zvuči primamljivo za brzu, gustu ogradu — ali skoro svako prvo pomisli "hoće li mi preplaviti dvorište". Odgovor zavisi od vrste. Objašnjavamo razliku između invazivnog i bezbednog bambusa, koju vrstu mi gajimo i zašto, i kako ga saditi i negovati.',
     date: '2026-08-10',
     readTime: '7 min',
@@ -3552,7 +3552,7 @@ const blogPosts = [
   {
     id: 13,
     slug: 'italijanski-cempres-sadnja-nega-mraz',
-    title: 'Italijanski (toskanski) čempres – da li podnosi srpske zime: sadnja, nega i zašto se suši',
+    title: 'Italijanski čempres – da li podnosi srpske zime, sadnja i nega',
     excerpt: 'Italijanski čempres unosi mediteranski, toskanski šmek u dvorište — ali najveće pitanje kod nas je da li preživljava zimu. Saznajte tačnu granicu mraza, gde ga saditi da bude bezbedan, i zašto grane žute ili se suše (najčešće nije mraz, nego voda).',
     date: '2026-08-05',
     readTime: '8 min',
@@ -3685,7 +3685,7 @@ const blogPosts = [
   {
     id: 12,
     slug: 'zasto-tuja-zuti-i-susi-se',
-    title: 'Zašto tuja žuti i suši se — kako da prepoznate pravi uzrok (i da li je normalno)',
+    title: 'Zašto tuja žuti i suši se – uzroci i rešenja',
     excerpt: 'Tuja požutela ili osušila vrhove grana? Pre nego što posumnjate na bolest, proverite da li je reč o potpuno normalnoj jesenjoj promeni iglica. U ovom vodiču pokazujemo kako da prepoznate šest najčešćih uzroka žućenja i sušenja tuje — od zimske opekotine do grinja — i tačno šta da uradite za svaki.',
     date: '2026-07-30',
     readTime: '8 min',
@@ -3811,7 +3811,7 @@ const blogPosts = [
   {
     id: 11,
     slug: 'magnolija-grandiflora-sadnja-i-nega',
-    title: 'Magnolija Grandiflora – jedina zimzelena magnolija: sadnja, nega i zašto ne cveta',
+    title: 'Magnolija Grandiflora – sadnja, nega i zašto ne cveta',
     excerpt: 'Magnolija Grandiflora ne cveta iako je zdrava i lepa? Najčešće je razlog jednostavan — mladost biljke. Saznajte kada prva magnolija procveta, zašto gubi pojedinačne listove (i kad je to normalno), kako je saditi i negovati.',
     date: '2026-07-24',
     readTime: '8 min',
@@ -4166,7 +4166,7 @@ const blogPosts = [
   {
     id: 8,
     slug: 'lejlandi-sadnja-i-nega',
-    title: 'Lejlandi – najbrža živa ograda u Srbiji: sadnja, nega i orezivanje',
+    title: 'Lejlandi – sadnja, nega i orezivanje za živu ogradu',
     excerpt: 'Lejlandi je apsolutni šampion brzine rasta – i do 100 cm godišnje. Saznajte kada i kako ga saditi, koji razmak je optimalan za gustu ogradu, kako ga orezivati i na šta paziti da vam ne preraste dvorište.',
     date: '2026-07-16',
     readTime: '8 min',
@@ -4272,7 +4272,7 @@ const blogPosts = [
   {
     id: 7,
     slug: 'perene-za-bastu-srbija',
-    title: 'Perene za baštu – posadite jednom, uživajte godinama: kompletan vodič',
+    title: 'Perene za baštu – sadnja i nega, kompletan vodič',
     excerpt: 'Posadite jednom – uživajte decenijama. Perene su biljke koje prezimljuju i vraćaju se svake sezone sve bujnije. Saznajte koje trajnice odabrati za sunce, senku i suva mesta u srpskim baštama, kada ih saditi i kako kombinovati za cvetanje od maja do oktobra.',
     date: '2026-06-30',
     readTime: '10 min',
@@ -4528,7 +4528,7 @@ const blogPosts = [
   {
     id: 6,
     slug: 'maslina-uzgoj-sadnja-prezimljavanje-srbija',
-    title: 'Maslina u Srbiji – uzgoj, sadnja i prezimljavanje: kompletan vodič',
+    title: 'Maslina u Srbiji – uzgoj, sadnja i prezimljavanje',
     excerpt: 'Može li maslina da preživi srpsku zimu? Koje sorte su najotpornije na mraz? Sve o uzgoju maslina u Srbiji — sadnja, nega, prezimljavanje u saksiji i na otvorenom, i gde kupiti zdrave sadnice.',
     date: '2026-06-13',
     readTime: '9 min',
