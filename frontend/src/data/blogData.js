@@ -1,5 +1,59 @@
 const blogPosts = [
   {
+    id: 64,
+    slug: 'fotinija-ili-lejlandi-ziva-ograda-poredjenje',
+    title: 'Fotinija ili lejlandi za živu ogradu — koji je bolji izbor?',
+    excerpt: 'Lejlandi raste najbrže, fotinija je najšarenija. Upoređujemo brzinu rasta, izgled, otpornost na mraz i cenu, da lakše izaberete pravu biljku za svoju živu ogradu.',
+    date: '2026-12-26',
+    readTime: '5 min',
+    category: 'Živa ograda',
+    image: '/images/fotinijanaslovna.jpeg',
+    relatedSlugs: ['najbrza-ziva-ograda-srbija', 'lovor-visnja-sadnja-i-nega', 'tuja-smaragd-sadnja-i-nega'],
+    faq: [
+      {
+        q: 'Šta raste brže, fotinija ili lejlandi?',
+        a: 'Lejlandi ubedljivo brže raste — i do 60–100 cm godišnje, naspram 30–50 cm kod fotinije. Ako vam treba potpuna privatnost za samo par sezona, lejlandi je brži izbor.'
+      },
+      {
+        q: 'Koja je otpornija na mraz?',
+        a: 'Lejlandi podnosi mraz do oko -20°C, dok fotinija Red Robin podnosi do oko -15°C. U izrazito hladnim krajevima Srbije lejlandi je sigurniji izbor.'
+      },
+      {
+        q: 'Mogu li da kombinujem fotiniju i lejlandi u istoj ogradi?',
+        a: 'Da, česta kombinacija je lejlandi kao brza, visoka osnova ograde i fotinija kao dekorativni pojas ispred nje ili na delu ograde koji se najviše vidi — tako dobijate i brzinu i boju.'
+      },
+      {
+        q: 'Koja je jeftinija za veću ogradu?',
+        a: 'Fotinija polazi od niže cene po sadnici (od 200 RSD za manje sadnice), dok lejlandi polazi od 500 RSD — ali kako lejlandi brže naraste do pune visine, dugoročno može biti isplativiji ako vam treba brza ograda od manjih sadnica.'
+      },
+    ],
+    content: `
+      <p>Kad birate biljku za živu ogradu, <strong>fotinija Red Robin</strong> i <strong>lejlandi</strong> su dve najčešće poređene opcije — ali služe malo drugačijoj svrsi. Evo šta ih razlikuje.</p>
+
+      <h2>Brzina rasta</h2>
+      <p>Lejlandi (Cupressus × leylandii) je jedan od najbrže rastućih četinara za živu ogradu u Srbiji — naraste i do 60–100 cm godišnje, formirajući gustu, zidanu ogradu već posle nekoliko sezona. Fotinija Red Robin raste sporije, 30–50 cm godišnje, pa je bolja opcija ako imate vremena da sačekate ili vam gust izgled od prvog dana nije prioritet.</p>
+
+      <h2>Izgled</h2>
+      <p>Lejlandi daje ujednačen, gust zeleni zid — praktičan, ali bez puno vizuelne raznolikosti. Fotinija se ističe vatreno crvenim mladim listovima u proleće i jesen, koji kasnije prelaze u sjajno tamnozeleno — zato je često biraju oni kojima je ograda i ukras dvorišta, ne samo zaštita od pogleda.</p>
+
+      <h2>Otpornost na mraz</h2>
+      <p>Lejlandi podnosi mraz do oko -20°C, fotinija do oko -15°C. U brdovitim i hladnijim delovima Srbije lejlandi je sigurniji izbor; u blažim klimatskim zonama razlika praktično nije bitna.</p>
+
+      <h2>Cena i isplativost</h2>
+      <p>Fotinija polazi od niže <a href="/sadnice/fotinija-red-robin">cene sadnice Red Robin</a> (od 200 RSD), dok <a href="/sadnice/lejlandi">sadnice lejlandija</a> polaze od 500 RSD. Zbog bržeg rasta, lejlandi često brže dostigne željenu visinu, pa razlika u ceni s vremenom gubi na značaju.</p>
+
+      <h2>Koju izabrati?</h2>
+      <ul>
+        <li><strong>Lejlandi</strong> — kad vam treba brza, visoka i gusta zaštita od pogleda, buke ili vetra.</li>
+        <li><strong>Fotinija Red Robin</strong> — kad želite ogradu koja je i ukras dvorišta, pa vam brzina rasta nije prioritet.</li>
+      </ul>
+      <p>Za pregled svih opcija i njihovih cena po visini, pogledajte <a href="/sadnice/ziva-ograda">celu ponudu sadnica za živu ogradu</a>.</p>
+
+      <h2>Gde kupiti?</h2>
+      <p><strong>Rasadnik Tilija</strong> u Pločici kod Kovina nudi obe vrste u više visina, uz dostavu i sadnju širom Srbije. Pozovite nas na <a href="tel:+381638870837">063 88 70 837</a> za trenutnu ponudu.</p>
+    `,
+  },
+  {
     id: 63,
     slug: 'bonsai-masline-nega-oblikovanje-prezimljavanje',
     title: 'Bonsai masline – nega, oblikovanje i prezimljavanje',
