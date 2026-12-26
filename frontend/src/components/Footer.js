@@ -9,7 +9,7 @@ const Footer = () => {
       <div className="container">
         <div className="footer-content">
           <div className="footer-section">
-            <h3>🌿 Sadnice</h3>
+            <h3>🌿 Rasadnik Tilija</h3>
             <p>{t('footer.description')}</p>
           </div>
           

@@ -29,7 +29,7 @@ const Navbar = () => {
       <div className="container">
         <Link href="/" className="navbar-brand">
           <span className="brand-icon">🌿</span>
-          Sadnice
+          Rasadnik Tilija
         </Link>
 
         <div className={`navbar-menu${isOpen ? ' active' : ''}`}>

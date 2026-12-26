@@ -340,13 +340,13 @@
   }
   
   .navbar-brand {
+    font-size: 1.15rem;
+  }
+
+  .brand-icon {
     font-size: 1.4rem;
   }
-  
-  .brand-icon {
-    font-size: 1.6rem;
-  }
-  
+
   .navbar-menu {
     padding: 20px 16px;
     gap: 16px;
