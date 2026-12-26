@@ -49,11 +49,11 @@ const Home = () => {
         <meta property="og:title" content="Rasadnik Tilija - Prodaja Sadnica" />
         <meta property="og:description" content="Rasadnik Tilija u Pločici kod Kovina nudi sadnice najboljeg kvaliteta – tuja, lovor višnja, katalpa, fotinija, bambus i preko 300 vrsta drugih biljaka. Usluga sadnje i dostave za celu Srbiju." />
         <meta property="og:url" content="https://rasadniktilija.rs/" />
-        <meta property="og:image" content="https://rasadniktilija.rs/images/logo.png" />
+        <meta property="og:image" content="https://rasadniktilija.rs/images/logo.webp" />
         <meta property="og:image:width" content="512" />
         <meta property="og:image:height" content="512" />
         <meta name="twitter:card" content="summary" />
-        <meta name="twitter:image" content="https://rasadniktilija.rs/images/logo.png" />
+        <meta name="twitter:image" content="https://rasadniktilija.rs/images/logo.webp" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "GardenStore",
@@ -61,7 +61,7 @@ const Home = () => {
           "description": "Prodaja kvalitetnih sadnica, ukrasnog bilja, četinara, lišćara i žive ograde",
           "url": "https://rasadniktilija.rs",
           "telephone": "+381638870837",
-          "image": "https://rasadniktilija.rs/images/logo.png",
+          "image": "https://rasadniktilija.rs/images/logo.webp",
           "sameAs": ["https://www.instagram.com/prodaja__sadnica/"],
           "address": {
             "@type": "PostalAddress",
@@ -113,7 +113,7 @@ const Home = () => {
           <div style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', background: 'rgba(0,0,0,0.45)', zIndex: 1 }} />
           <FloatingLeaves />
           <div className="container" style={{ position: 'relative', zIndex: 3, textAlign: 'center', color: 'white', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: isDesktop ? 18 : 12, padding: isDesktop ? '48px 0 56px 0' : '24px 16px 28px 16px' }}>
-            <Image src="/images/logo.png" alt="Logo Rasadnik Tilija" width={isDesktop ? 120 : 75} height={isDesktop ? 120 : 75} style={{ margin: '0 auto 10px auto', display: 'block', filter: 'drop-shadow(0 2px 8px rgba(44,62,80,0.18))' }} />
+            <Image src="/images/logo.webp" alt="Logo Rasadnik Tilija" width={isDesktop ? 120 : 75} height={isDesktop ? 120 : 75} style={{ margin: '0 auto 10px auto', display: 'block', filter: 'drop-shadow(0 2px 8px rgba(44,62,80,0.18))' }} />
             <h1 style={{ fontSize: isDesktop ? '3.2rem' : '1.8rem', fontWeight: 700, letterSpacing: 1, marginBottom: isDesktop ? 18 : 10, textShadow: '0 2px 12px rgba(0,0,0,0.18)' }}>{t('home.title')}</h1>
             <p style={{ fontWeight: 500, fontSize: isDesktop ? '1.3rem' : '1rem', marginBottom: isDesktop ? 32 : 16, opacity: 0.95, maxWidth: 600 }}>{t('home.subtitle')}</p>
             <Link href="/products" style={{
@@ -133,11 +133,11 @@ const Home = () => {
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: 20, maxWidth: 1400, margin: '0 auto' }}>
               {[
                 { id: 'ziva-ograda', name: 'Živa ograda', image: '/images/tuja-card.webp' },
-                { id: 'cetinari', name: 'Četinari', image: '/images/tisa.jpeg' },
+                { id: 'cetinari', name: 'Četinari', image: '/images/tisa.webp' },
                 { id: 'liscari', name: 'Lišćari', image: '/images/katalpa-card.webp' },
                 { id: 'siblje', name: 'Šiblje', image: '/images/hortenzija.jpeg' },
-                { id: 'perene', name: 'Perene', image: '/images/gaura.jpg' },
-                { id: 'mediteranske', name: 'Mediteranske biljke', image: '/images/italijanskicempres.jpeg' },
+                { id: 'perene', name: 'Perene', image: '/images/gaura.webp' },
+                { id: 'mediteranske', name: 'Mediteranske biljke', image: '/images/italijanskicempres.webp' },
                 { id: 'zemlja-i-malc', name: 'Zemlja i malč', image: '/images/mulchred.webp' },
               ].map(cat => (
                 <Link key={cat.id} href={`/sadnice/${cat.id}`} className="reveal"

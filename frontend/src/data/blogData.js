@@ -7,7 +7,7 @@ const blogPosts = [
     date: '2026-12-26',
     readTime: '5 min',
     category: 'Živa ograda',
-    image: '/images/fotinijanaslovna.jpeg',
+    image: '/images/fotinijanaslovna.webp',
     relatedSlugs: ['najbrza-ziva-ograda-srbija', 'lovor-visnja-sadnja-i-nega', 'tuja-smaragd-sadnja-i-nega'],
     faq: [
       {
@@ -61,7 +61,7 @@ const blogPosts = [
     date: '2026-12-26',
     readTime: '6 min',
     category: 'Mediteranske biljke',
-    image: '/images/Bonsai.jpeg',
+    image: '/images/Bonsai.webp',
     relatedSlugs: ['maslina-uzgoj-sadnja-prezimljavanje-srbija', 'lavanda-sadnja-nega-rezidba', 'bozur-sadnja-nega-zasto-ne-cveta'],
     faq: [
       {
@@ -117,7 +117,7 @@ const blogPosts = [
     date: '2026-12-26',
     readTime: '5 min',
     category: 'Mediteranske biljke',
-    image: '/images/cikaspalma.jpeg',
+    image: '/images/cikaspalma.webp',
     relatedSlugs: ['palma-za-dvoriste-da-li-podnosi-mraz', 'maslina-uzgoj-sadnja-prezimljavanje-srbija', 'hibiskus-zasto-ne-cveta-nega'],
     faq: [
       {
@@ -170,7 +170,7 @@ const blogPosts = [
     date: '2026-12-26',
     readTime: '5 min',
     category: 'Šiblje',
-    image: '/images/pom-pom.jpg',
+    image: '/images/pom-pom.webp',
     relatedSlugs: ['oblikovana-drveca-male-dvoriste-bagrem-grab', 'simsir-zuti-listovi-moljac-nega', 'tisa-sadnja-nega-ziva-ograda-vekovima'],
     faq: [
       {
@@ -223,7 +223,7 @@ const blogPosts = [
     date: '2026-12-26',
     readTime: '5 min',
     category: 'Šiblje',
-    image: '/images/pirakanta.jpg',
+    image: '/images/pirakanta.webp',
     relatedSlugs: ['najbrza-ziva-ograda-srbija', 'tisa-sadnja-nega-ziva-ograda-vekovima', 'malc-za-baste-vrste-primena-cena'],
     faq: [
       {
@@ -279,7 +279,7 @@ const blogPosts = [
     date: '2026-12-26',
     readTime: '5 min',
     category: 'Šiblje',
-    image: '/images/Pennisetum1.jpeg',
+    image: '/images/Pennisetum1.webp',
     relatedSlugs: ['perene-za-bastu-srbija', 'lavanda-sadnja-nega-rezidba', 'malc-za-baste-vrste-primena-cena'],
     faq: [
       {
@@ -332,7 +332,7 @@ const blogPosts = [
     date: '2026-12-26',
     readTime: '5 min',
     category: 'Četinari',
-    image: '/images/WhatsApp Image 2026-01-03 at 19.53.27.jpeg',
+    image: '/images/WhatsApp Image 2026-01-03 at 19.53.27.webp',
     relatedSlugs: ['tuja-smaragd-sadnja-i-nega', 'zasto-tuja-zuti-i-susi-se', 'najbrza-ziva-ograda-srbija'],
     faq: [
       {
@@ -385,7 +385,7 @@ const blogPosts = [
     date: '2026-12-26',
     readTime: '5 min',
     category: 'Četinari',
-    image: '/images/juniperushorizontalis.jpeg',
+    image: '/images/juniperushorizontalis.webp',
     relatedSlugs: ['bor-krivulj-pinus-mugo-sadnja-nega', 'malc-za-baste-vrste-primena-cena', 'lavanda-sadnja-nega-rezidba'],
     faq: [
       {
@@ -438,7 +438,7 @@ const blogPosts = [
     date: '2026-12-26',
     readTime: '5 min',
     category: 'Četinari',
-    image: '/images/crni-bor-brepo.jpg',
+    image: '/images/crni-bor-brepo.webp',
     relatedSlugs: ['crni-bor-sadnja-nega-otporno-drvo', 'bor-krivulj-pinus-mugo-sadnja-nega', 'himalajski-bor-sadnja-nega'],
     faq: [
       {
@@ -491,7 +491,7 @@ const blogPosts = [
     date: '2026-12-26',
     readTime: '5 min',
     category: 'Četinari',
-    image: '/images/beli-bor.jpg',
+    image: '/images/beli-bor.webp',
     relatedSlugs: ['crni-bor-sadnja-nega-otporno-drvo', 'himalajski-bor-sadnja-nega', 'bor-krivulj-pinus-mugo-sadnja-nega'],
     faq: [
       {
@@ -544,7 +544,7 @@ const blogPosts = [
     date: '2026-12-26',
     readTime: '6 min',
     category: 'Četinari',
-    image: '/images/zelena-smrca.jpg',
+    image: '/images/zelena-smrca.webp',
     relatedSlugs: ['plava-smrca-sadnja-nega-cena', 'plava-jela-sadnja-nega', 'kedar-sadnja-nega-plavi-atlas-kedar'],
     faq: [
       {
@@ -597,7 +597,7 @@ const blogPosts = [
     date: '2026-12-26',
     readTime: '5 min',
     category: 'Četinari',
-    image: '/images/aris.jpg',
+    image: '/images/aris.webp',
     relatedSlugs: ['likvidambar-jesenje-boje-sadnja-nega', 'zelena-smrca-sadnja-nega-novogodisnja-jelka', 'katalpa-sadnja-i-nega'],
     faq: [
       {
@@ -650,7 +650,7 @@ const blogPosts = [
     date: '2026-12-26',
     readTime: '5 min',
     category: 'Četinari',
-    image: '/images/himalajski-bor.jpg',
+    image: '/images/himalajski-bor.webp',
     relatedSlugs: ['beli-bor-sadnja-nega', 'crni-bor-sadnja-nega-otporno-drvo', 'bor-krivulj-pinus-mugo-sadnja-nega'],
     faq: [
       {
@@ -703,7 +703,7 @@ const blogPosts = [
     date: '2026-12-26',
     readTime: '5 min',
     category: 'Četinari',
-    image: '/images/bor-krivulj.jpg',
+    image: '/images/bor-krivulj.webp',
     relatedSlugs: ['crni-bor-brepo-sadnja-nega', 'juniperus-horizontalis-sadnja-nega-pokrivac-tla', 'himalajski-bor-sadnja-nega'],
     faq: [
       {
@@ -756,7 +756,7 @@ const blogPosts = [
     date: '2026-12-26',
     readTime: '5 min',
     category: 'Četinari',
-    image: '/images/plava-jela.jpg',
+    image: '/images/plava-jela.webp',
     relatedSlugs: ['plava-smrca-sadnja-nega-cena', 'zelena-smrca-sadnja-nega-novogodisnja-jelka', 'kedar-sadnja-nega-plavi-atlas-kedar'],
     faq: [
       {
@@ -809,7 +809,7 @@ const blogPosts = [
     date: '2026-11-26',
     readTime: '6 min',
     category: 'Lišćari',
-    image: '/images/vrba.jpg',
+    image: '/images/vrba.webp',
     relatedSlugs: ['jablan-topola-sadnja-nega', 'breza-sadnja-nega-koren-pored-kuce', 'dud-sadnja-nega'],
     faq: [
       {
@@ -865,7 +865,7 @@ const blogPosts = [
     date: '2026-11-26',
     readTime: '5 min',
     category: 'Lišćari',
-    image: '/images/dud.jpg',
+    image: '/images/dud.webp',
     relatedSlugs: ['vrba-placuca-sadnja-nega', 'breza-sadnja-nega-koren-pored-kuce', 'katalpa-sadnja-i-nega'],
     faq: [
       {
@@ -921,7 +921,7 @@ const blogPosts = [
     date: '2026-11-26',
     readTime: '5 min',
     category: 'Lišćari',
-    image: '/images/jablan.jpg',
+    image: '/images/jablan.webp',
     relatedSlugs: ['breza-sadnja-nega-koren-pored-kuce', 'najbrza-ziva-ograda-srbija', 'vrba-placuca-sadnja-nega'],
     faq: [
       {
@@ -1027,7 +1027,7 @@ const blogPosts = [
     date: '2026-11-26',
     readTime: '5 min',
     category: 'Lišćari',
-    image: '/images/cvetajuci-jasen.jpg',
+    image: '/images/cvetajuci-jasen.webp',
     relatedSlugs: ['katalpa-sadnja-i-nega', 'judino-drvo-sadnja-nega-cvetanje-na-grani', 'japanska-jabuka-malus-floribunda-sadnja-nega'],
     faq: [
       {
@@ -1140,7 +1140,7 @@ const blogPosts = [
     date: '2026-11-26',
     readTime: '7 min',
     category: 'Lišćari',
-    image: '/images/crveni-javor.jpg',
+    image: '/images/crveni-javor.webp',
     relatedSlugs: ['javor-crimson-king-sadnja-nega-boja-lista', 'likvidambar-jesenje-boje-sadnja-nega', 'platan-sadnja-nega-gradsko-drvo'],
     faq: [
       {
@@ -1207,7 +1207,7 @@ const blogPosts = [
     date: '2026-11-26',
     readTime: '5 min',
     category: 'Lišćari',
-    image: '/images/crvena-sljiva.jpg',
+    image: '/images/crvena-sljiva.webp',
     relatedSlugs: ['javor-crimson-king-sadnja-nega-boja-lista', 'japanska-tresnja-royal-burgundy-sadnja-nega', 'judino-drvo-sadnja-nega-cvetanje-na-grani'],
     faq: [
       {
@@ -1263,7 +1263,7 @@ const blogPosts = [
     date: '2026-11-26',
     readTime: '6 min',
     category: 'Lišćari',
-    image: '/images/tulipanovo-drvo.jpg',
+    image: '/images/tulipanovo-drvo.webp',
     relatedSlugs: ['platan-sadnja-nega-gradsko-drvo', 'likvidambar-jesenje-boje-sadnja-nega', 'katalpa-sadnja-i-nega'],
     faq: [
       {
@@ -1319,7 +1319,7 @@ const blogPosts = [
     date: '2026-11-26',
     readTime: '5 min',
     category: 'Lišćari',
-    image: '/images/albicija.jpg',
+    image: '/images/albicija.webp',
     relatedSlugs: ['judino-drvo-sadnja-nega-cvetanje-na-grani', 'katalpa-sadnja-i-nega', 'magnolija-soulangeana-sadnja-nega-cvetanje'],
     faq: [
       {
@@ -1369,7 +1369,7 @@ const blogPosts = [
     date: '2026-11-26',
     readTime: '5 min',
     category: 'Lišćari',
-    image: '/images/japanska-tresnja-royal-burgundy.jpg',
+    image: '/images/japanska-tresnja-royal-burgundy.webp',
     relatedSlugs: ['japanska-tresnja-sakura-cvetanje-sadnja', 'crvena-sljiva-pissardii-sadnja-nega', 'javor-crimson-king-sadnja-nega-boja-lista'],
     faq: [
       {
@@ -1422,7 +1422,7 @@ const blogPosts = [
     date: '2026-11-25',
     readTime: '6 min',
     category: 'Četinari',
-    image: '/images/arizonski-cempres.jpg',
+    image: '/images/arizonski-cempres.webp',
     relatedSlugs: ['lejlandi-sadnja-i-nega', 'najbrza-ziva-ograda-srbija', 'italijanski-cempres-sadnja-nega-mraz'],
     faq: [
       {
@@ -1495,7 +1495,7 @@ const blogPosts = [
     date: '2026-11-23',
     readTime: '6 min',
     category: 'Četinari',
-    image: '/images/kedar.jpg',
+    image: '/images/kedar.webp',
     relatedSlugs: ['plava-smrca-sadnja-nega-cena', 'italijanski-cempres-sadnja-nega-mraz', 'arizonski-cempres-sadnja-nega-ziva-ograda'],
     faq: [
       {
@@ -1563,7 +1563,7 @@ const blogPosts = [
     date: '2026-11-21',
     readTime: '6 min',
     category: 'Šiblje',
-    image: '/images/visterija.jpg',
+    image: '/images/visterija.webp',
     relatedSlugs: ['bozur-sadnja-nega-zasto-ne-cveta', 'forzicija-sadnja-cvetanje-orezivanje', 'ruza-sadnja-nega-rezidba-zastita-zimi'],
     faq: [
       {
@@ -1621,7 +1621,7 @@ const blogPosts = [
     date: '2026-11-19',
     readTime: '5 min',
     category: 'Mediteranske biljke',
-    image: '/images/ruzmarin.jpg',
+    image: '/images/ruzmarin.webp',
     relatedSlugs: ['lavanda-sadnja-nega-rezidba', 'italijanski-cempres-sadnja-nega-mraz', 'maslina-uzgoj-sadnja-prezimljavanje-srbija'],
     faq: [
       {
@@ -1683,7 +1683,7 @@ const blogPosts = [
     date: '2026-11-17',
     readTime: '5 min',
     category: 'Četinari',
-    image: '/images/WhatsApp Image 2025-12-30 at 20.53.06.jpeg',
+    image: '/images/WhatsApp Image 2025-12-30 at 20.53.06.webp',
     relatedSlugs: ['italijanski-cempres-sadnja-nega-mraz', 'plava-smrca-sadnja-nega-cena', 'arizonski-cempres-sadnja-nega-ziva-ograda'],
     faq: [
       {
@@ -1752,7 +1752,7 @@ const blogPosts = [
     date: '2026-11-12',
     readTime: '6 min',
     category: 'Lišćari',
-    image: '/images/crveni-hrast.jpg',
+    image: '/images/crveni-hrast.webp',
     relatedSlugs: ['likvidambar-jesenje-boje-sadnja-nega', 'platan-sadnja-nega-gradsko-drvo', 'javor-crimson-king-sadnja-nega-boja-lista'],
     faq: [
       {
@@ -1826,7 +1826,7 @@ const blogPosts = [
     date: '2026-11-12',
     readTime: '6 min',
     category: 'Lišćari',
-    image: '/images/magnolija-soulangeana.jpg',
+    image: '/images/magnolija-soulangeana.webp',
     relatedSlugs: ['magnolija-grandiflora-sadnja-i-nega', 'japanska-tresnja-sakura-cvetanje-sadnja', 'judino-drvo-sadnja-nega-cvetanje-na-grani'],
     faq: [
       {
@@ -1884,7 +1884,7 @@ const blogPosts = [
     date: '2026-11-12',
     readTime: '6 min',
     category: 'Lišćari',
-    image: '/images/judino-drvo.jpg',
+    image: '/images/judino-drvo.webp',
     relatedSlugs: ['magnolija-soulangeana-sadnja-nega-cvetanje', 'ruza-sadnja-nega-rezidba-zastita-zimi', 'japanska-tresnja-sakura-cvetanje-sadnja'],
     faq: [
       {
@@ -1943,7 +1943,7 @@ const blogPosts = [
     date: '2026-11-12',
     readTime: '6 min',
     category: 'Lišćari',
-    image: '/images/javor-crimson-king.jpg',
+    image: '/images/javor-crimson-king.webp',
     relatedSlugs: ['crveni-hrast-sadnja-nega-brzorastuce-drvo', 'likvidambar-jesenje-boje-sadnja-nega', 'katalpa-sadnja-i-nega'],
     faq: [
       {
@@ -2002,7 +2002,7 @@ const blogPosts = [
     date: '2026-11-11',
     readTime: '6 min',
     category: 'Perene',
-    image: '/images/lavanda.jpg',
+    image: '/images/lavanda.webp',
     relatedSlugs: ['bozur-sadnja-nega-zasto-ne-cveta', 'tisa-sadnja-nega-ziva-ograda-vekovima', 'ruza-sadnja-nega-rezidba-zastita-zimi'],
     faq: [
       {
@@ -2078,7 +2078,7 @@ const blogPosts = [
     date: '2026-11-11',
     readTime: '6 min',
     category: 'Šiblje',
-    image: '/images/Božur (Paeonia) 1 siblje.jpg',
+    image: '/images/bozur-1-siblje.webp',
     relatedSlugs: ['ruza-sadnja-nega-rezidba-zastita-zimi', 'lavanda-sadnja-nega-rezidba', 'hortenzija-nega-rezidba-cvetanje'],
     faq: [
       {
@@ -2149,7 +2149,7 @@ const blogPosts = [
     date: '2026-11-11',
     readTime: '6 min',
     category: 'Četinari',
-    image: '/images/tisa.jpeg',
+    image: '/images/tisa.webp',
     relatedSlugs: ['tuja-smaragd-sadnja-i-nega', 'najbrza-ziva-ograda-srbija', 'lovor-visnja-sadnja-i-nega'],
     faq: [
       {
@@ -2225,7 +2225,7 @@ const blogPosts = [
     date: '2026-11-08',
     readTime: '7 min',
     category: 'Lišćari',
-    image: '/images/krupnolisna-lipa.jpg',
+    image: '/images/krupnolisna-lipa.webp',
     relatedSlugs: ['breza-sadnja-nega-koren-pored-kuce', 'platan-sadnja-nega-gradsko-drvo', 'katalpa-sadnja-i-nega'],
     faq: [
       {
@@ -2326,7 +2326,7 @@ const blogPosts = [
     date: '2026-11-08',
     readTime: '5 min',
     category: 'Šiblje',
-    image: '/images/forzicija.jpg',
+    image: '/images/forzicija.webp',
     relatedSlugs: ['hortenzija-nega-rezidba-cvetanje', 'lovor-visnja-sadnja-i-nega', 'fotinija-red-robin-sadnja-i-nega'],
     faq: [
       {
@@ -2410,7 +2410,7 @@ const blogPosts = [
     date: '2026-11-08',
     readTime: '6 min',
     category: 'Mediteranske biljke',
-    image: '/images/palma2.jpeg',
+    image: '/images/palma2.webp',
     relatedSlugs: ['maslina-uzgoj-sadnja-prezimljavanje-srbija', 'italijanski-cempres-sadnja-nega-mraz', 'hibiskus-zasto-ne-cveta-nega'],
     faq: [
       {
@@ -2498,7 +2498,7 @@ const blogPosts = [
     date: '2026-11-08',
     readTime: '7 min',
     category: 'Šiblje',
-    image: '/images/simsir.jpg',
+    image: '/images/simsir.webp',
     relatedSlugs: ['lovor-visnja-sadnja-i-nega', 'fotinija-red-robin-sadnja-i-nega', 'najbrza-ziva-ograda-srbija'],
     faq: [
       {
@@ -2595,7 +2595,7 @@ const blogPosts = [
     date: '2026-11-07',
     readTime: '6 min',
     category: 'Lišćari',
-    image: '/images/japanskatresnja.jpeg',
+    image: '/images/japanskatresnja.webp',
     relatedSlugs: ['magnolija-grandiflora-sadnja-i-nega', 'likvidambar-jesenje-boje-sadnja-nega', 'platan-sadnja-nega-gradsko-drvo'],
     faq: [
       {
@@ -2681,7 +2681,7 @@ const blogPosts = [
     date: '2026-11-06',
     readTime: '6 min',
     category: 'Lišćari',
-    image: '/images/breza.jpg',
+    image: '/images/breza.webp',
     relatedSlugs: ['platan-sadnja-nega-gradsko-drvo', 'likvidambar-jesenje-boje-sadnja-nega', 'katalpa-sadnja-i-nega'],
     faq: [
       {
@@ -2877,7 +2877,7 @@ const blogPosts = [
     date: '2026-11-01',
     readTime: '6 min',
     category: 'Četinari',
-    image: '/images/WhatsApp Image 2026-01-04 at 19.50.56.jpeg',
+    image: '/images/WhatsApp Image 2026-01-04 at 19.50.56.webp',
     relatedSlugs: ['tuja-smaragd-sadnja-i-nega', 'lejlandi-sadnja-i-nega', 'italijanski-cempres-sadnja-nega-mraz'],
     faq: [
       {
@@ -2983,7 +2983,7 @@ const blogPosts = [
     date: '2026-10-31',
     readTime: '6 min',
     category: 'Lišćari',
-    image: '/images/japanskijavor.jpeg',
+    image: '/images/japanskijavor.webp',
     relatedSlugs: ['platan-sadnja-nega-gradsko-drvo', 'likvidambar-jesenje-boje-sadnja-nega', 'magnolija-grandiflora-sadnja-i-nega'],
     faq: [
       {
@@ -3078,7 +3078,7 @@ const blogPosts = [
     date: '2026-10-30',
     readTime: '6 min',
     category: 'Lišćari',
-    image: '/images/likvidambar.jpg',
+    image: '/images/likvidambar.webp',
     relatedSlugs: ['katalpa-sadnja-i-nega', 'platan-sadnja-nega-gradsko-drvo', 'magnolija-grandiflora-sadnja-i-nega'],
     faq: [
       {
@@ -3182,7 +3182,7 @@ const blogPosts = [
     date: '2026-10-28',
     readTime: '6 min',
     category: 'Lišćari',
-    image: '/images/platan.jpg',
+    image: '/images/platan.webp',
     relatedSlugs: ['katalpa-sadnja-i-nega', 'likvidambar-jesenje-boje-sadnja-nega', 'magnolija-grandiflora-sadnja-i-nega'],
     faq: [
       {
@@ -3436,7 +3436,7 @@ const blogPosts = [
     date: '2026-08-10',
     readTime: '7 min',
     category: 'Šiblje',
-    image: '/images/bambus.jpeg',
+    image: '/images/bambus.webp',
     relatedSlugs: ['najbrza-ziva-ograda-srbija', 'lejlandi-sadnja-i-nega', 'zasto-tuja-zuti-i-susi-se'],
     faq: [
       {
@@ -3557,7 +3557,7 @@ const blogPosts = [
     date: '2026-08-05',
     readTime: '8 min',
     category: 'Četinari',
-    image: '/images/italijanskicempres.jpeg',
+    image: '/images/italijanskicempres.webp',
     relatedSlugs: ['zasto-tuja-zuti-i-susi-se', 'tuja-smaragd-sadnja-i-nega', 'maslina-uzgoj-sadnja-prezimljavanje-srbija'],
     faq: [
       {
@@ -3690,7 +3690,7 @@ const blogPosts = [
     date: '2026-07-30',
     readTime: '8 min',
     category: 'Četinari',
-    image: '/images/tuja-osusena-ziva-ograda.jpg',
+    image: '/images/tuja-osusena-ziva-ograda.webp',
     relatedSlugs: ['tuja-smaragd-sadnja-i-nega', 'najbrza-ziva-ograda-srbija', 'lejlandi-sadnja-i-nega'],
     faq: [
       {
@@ -3816,7 +3816,7 @@ const blogPosts = [
     date: '2026-07-24',
     readTime: '8 min',
     category: 'Lišćari',
-    image: '/images/WhatsApp Image 2026-01-03 at 19.52.34.jpeg',
+    image: '/images/WhatsApp Image 2026-01-03 at 19.52.34.webp',
     relatedSlugs: ['hortenzija-nega-rezidba-cvetanje', 'hibiskus-zasto-ne-cveta-nega', 'katalpa-sadnja-i-nega'],
     faq: [
       {
@@ -3931,7 +3931,7 @@ const blogPosts = [
     date: '2026-07-23',
     readTime: '8 min',
     category: 'Šiblje',
-    image: '/images/hibiskus.jpeg',
+    image: '/images/hibiskus.webp',
     relatedSlugs: ['hortenzija-nega-rezidba-cvetanje', 'katalpa-sadnja-i-nega', 'magnolija-grandiflora-sadnja-i-nega'],
     faq: [
       {
@@ -4077,7 +4077,7 @@ const blogPosts = [
     date: '2026-07-21',
     readTime: '7 min',
     category: 'Lišćari',
-    image: '/images/katalpa.jpg',
+    image: '/images/katalpa.webp',
     relatedSlugs: ['perene-za-bastu-srbija', 'magnolija-grandiflora-sadnja-i-nega', 'hibiskus-zasto-ne-cveta-nega'],
     faq: [
       {
@@ -4171,7 +4171,7 @@ const blogPosts = [
     date: '2026-07-16',
     readTime: '8 min',
     category: 'Četinari',
-    image: '/images/lejlandinew.jpeg',
+    image: '/images/lejlandinew.webp',
     relatedSlugs: ['najbrza-ziva-ograda-srbija', 'tuja-smaragd-sadnja-i-nega', 'lovor-visnja-sadnja-i-nega'],
     faq: [
       {
@@ -4277,7 +4277,7 @@ const blogPosts = [
     date: '2026-06-30',
     readTime: '10 min',
     category: 'Perene',
-    image: '/images/heuchera1.jpeg',
+    image: '/images/heuchera1.webp',
     relatedSlugs: ['hortenzija-nega-rezidba-cvetanje', 'maslina-uzgoj-sadnja-prezimljavanje-srbija', 'hibiskus-zasto-ne-cveta-nega'],
     faq: [
       {
@@ -4533,7 +4533,7 @@ const blogPosts = [
     date: '2026-06-13',
     readTime: '9 min',
     category: 'Voćke i egzotično',
-    image: '/images/maslina1.jpg',
+    image: '/images/maslina1.webp',
     relatedSlugs: ['hortenzija-nega-rezidba-cvetanje', 'katalpa-sadnja-i-nega', 'fotinija-red-robin-sadnja-i-nega'],
     faq: [
       {
@@ -4926,7 +4926,7 @@ const blogPosts = [
     date: '2026-05-22',
     readTime: '8 min',
     category: 'Lišćari',
-    image: '/images/fotinijanaslovna.jpeg',
+    image: '/images/fotinijanaslovna.webp',
     relatedSlugs: ['lejlandi-sadnja-i-nega', 'lovor-visnja-sadnja-i-nega', 'najbrza-ziva-ograda-srbija'],
     faq: [
       {
@@ -5119,7 +5119,7 @@ const blogPosts = [
     date: '2026-05-19',
     readTime: '6 min',
     category: 'Lišćari',
-    image: '/images/lovormarakana.PNG',
+    image: '/images/lovormarakana.webp',
     relatedSlugs: ['najbrza-ziva-ograda-srbija', 'lejlandi-sadnja-i-nega', 'tuja-smaragd-sadnja-i-nega'],
     faq: [
       {
@@ -5230,7 +5230,7 @@ const blogPosts = [
     date: '2026-05-16',
     readTime: '7 min',
     category: 'Četinari',
-    image: '/images/tujavelika.jpeg',
+    image: '/images/tujavelika.webp',
     relatedSlugs: ['zasto-tuja-zuti-i-susi-se', 'najbrza-ziva-ograda-srbija', 'lejlandi-sadnja-i-nega'],
     faq: [
       {

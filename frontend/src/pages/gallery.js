@@ -4,19 +4,19 @@ import { useTranslation } from 'react-i18next';
 import ImageLightbox from '../components/ImageLightbox';
 
 const galleryImages = [
-  '/images/projekti.jpeg', '/images/projekti2.jpeg', '/images/projekti3.jpeg',
-  '/images/projekti4.jpeg', '/images/projekti6.jpeg',
-  '/images/projekti8.jpeg',
-  '/images/72097.jpeg', '/images/68271.jpeg', '/images/72095.jpeg',
-  '/images/IMG_4670.jpeg', '/images/IMG_4686.jpeg', '/images/IMG_5210.jpeg',
-  '/images/72290.jpeg', '/images/IMG_4839.jpeg',
-  '/images/IMG_5327.jpeg',
-  '/images/72100.jpeg', '/images/WhatsApp Image 2025-12-26 at 13.00.03.jpeg',
-  '/images/486679551_18465391054068689_5399905233392503403_n.jpg',
-  '/images/588721729_18509882257068689_6717567260362003079_n.jpg',
-  '/images/brezazagaleriju.jpeg', '/images/platanjavorlikvizagaleriju.jpeg',
-  '/images/magnoliazimzelenazagaleriju.jpeg', '/images/biljkezagaleriju.jpeg',
-  '/images/tujezagaleriju.jpeg',
+  '/images/projekti.webp', '/images/projekti2.webp', '/images/projekti3.webp',
+  '/images/projekti4.webp', '/images/projekti6.webp',
+  '/images/projekti8.webp',
+  '/images/72097.webp', '/images/68271.webp', '/images/72095.webp',
+  '/images/IMG_4670.webp', '/images/IMG_4686.webp', '/images/IMG_5210.webp',
+  '/images/72290.webp', '/images/IMG_4839.webp',
+  '/images/IMG_5327.webp',
+  '/images/72100.webp', '/images/WhatsApp Image 2025-12-26 at 13.00.03.webp',
+  '/images/486679551_18465391054068689_5399905233392503403_n.webp',
+  '/images/588721729_18509882257068689_6717567260362003079_n.webp',
+  '/images/brezazagaleriju.webp', '/images/platanjavorlikvizagaleriju.webp',
+  '/images/magnoliazimzelenazagaleriju.webp', '/images/biljkezagaleriju.webp',
+  '/images/tujezagaleriju.webp',
 ];
 
 const Gallery = () => {
@@ -46,7 +46,7 @@ const Gallery = () => {
           <div className="gallery-grid">
             {galleryImages.map((src, idx) => (
               <div key={idx} className="gallery-item" onClick={() => { setLightboxIndex(idx); setLightboxOpen(true); }}>
-                <img src={src} alt={`Rasadnik Tilija galerija ${idx + 1}`} onError={(e) => { e.target.src = '/images/logo.png'; }} />
+                <img src={src} alt={`Rasadnik Tilija galerija ${idx + 1}`} onError={(e) => { e.target.src = '/images/logo.webp'; }} />
                 <div className="gallery-item-overlay">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                     <circle cx="11" cy="11" r="8" />

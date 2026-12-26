@@ -11,7 +11,7 @@ export const products = [
     price: 300,
     showPrice: true,
     hedgeSpacingM: 0.6,
-    image: '/images/tujavelika.jpeg',
+    image: '/images/tujavelika.webp',
     sizes: [
       { label: '0.5–0.7 m (kontejnerska)', price: 300 },
       { label: '1–1.2 m', price: 600 },
@@ -26,10 +26,10 @@ export const products = [
       { label: '3–5 m', price: null },
     ],
     images: [
-      '/images/tujavelika.jpeg',
-      '/images/tujavelika_stara.jpeg',
-      '/images/tuje.jpeg',
-      '/images/tujakontejnerska.jpeg'
+      '/images/tujavelika.webp',
+      '/images/tujavelika_stara.webp',
+      '/images/tuje.webp',
+      '/images/tujakontejnerska.webp'
     ],
     seoTitle: 'Tuja Smaragd – sadnice za živu ogradu, cena od 300 RSD',
     metaDescription: 'Tuja Smaragd – prodaja sadnica, zimzeleni četinar za gustu, urednu živu ogradu. Sadnice svih visina, cena od 300 RSD. Dostava i sadnja širom Srbije.',
@@ -68,11 +68,11 @@ Na raspolaganju je čitav niz veličina — od manjih kontejnerskih sadnica (0,5
     categories: ['cetinari', 'ziva-ograda'],
     price: 2000,
     showPrice: true,
-    image: '/images/tisa.jpeg',
+    image: '/images/tisa.webp',
     images: [
-      '/images/tisa.jpeg',
-      '/images/taxus.jpeg',
-      '/images/taxusbaccata.jpeg'
+      '/images/tisa.webp',
+      '/images/taxus.webp',
+      '/images/taxusbaccata.webp'
     ],
     seoTitle: 'Tisa – prodaja sadnica za živu ogradu, cena od 2.000 RSD',
     metaDescription: 'Tisa – prodaja sadnica, dugovečan četinar koji odlično podnosi rezanje, idealan za formirane žive ograde. Cena od 2.000 RSD, dostava širom Srbije.',
@@ -96,7 +96,7 @@ Na raspolaganju je čitav niz veličina — od manjih kontejnerskih sadnica (0,5
     categories: ['cetinari'],
     price: 800,
     showPrice: true,
-    image: '/images/WhatsApp Image 2025-12-30 at 20.53.06.jpeg',
+    image: '/images/WhatsApp Image 2025-12-30 at 20.53.06.webp',
     sizes: [
       { label: '80–120 cm (kontejnerska)', price: 800 },
       { label: '150–200 cm (busen)', price: 3000 },
@@ -123,7 +123,7 @@ Na raspolaganju je čitav niz veličina — od manjih kontejnerskih sadnica (0,5
     categories: ['cetinari', 'ziva-ograda'],
     price: 900,
     showPrice: true,
-    image: '/images/WhatsApp Image 2026-01-03 at 19.53.27.jpeg',
+    image: '/images/WhatsApp Image 2026-01-03 at 19.53.27.webp',
     seoTitle: 'Thuja Orientalis – prodaja sadnica, cena od 900 RSD',
     metaDescription: 'Thuja Orientalis – prodaja sadnica, kompaktna azijska tuja za manje bašte i terase. Cena od 900 RSD, dostava širom Srbije.',
     description: 'Kompaktna azijska tuja sočno zelene boje i vertikalnih grana — idealna za manje bašte i terase gde tuja smaragd zauzima previše prostora.',
@@ -145,7 +145,7 @@ Na raspolaganju je čitav niz veličina — od manjih kontejnerskih sadnica (0,5
     categories: ['cetinari'],
     price: 4000,
     showPrice: true,
-    image: '/images/WhatsApp Image 2026-01-04 at 19.50.56.jpeg',
+    image: '/images/WhatsApp Image 2026-01-04 at 19.50.56.webp',
     sizes: [
       { label: '1–1.3 m', price: 4000 },
       { label: '1.3–1.5 m', price: 5000 },
@@ -175,7 +175,7 @@ Na raspolaganju je čitav niz veličina — od manjih kontejnerskih sadnica (0,5
     categories: ['cetinari'],
     price: 400,
     showPrice: true,
-    image: '/images/juniperushorizontalis.jpeg',
+    image: '/images/juniperushorizontalis.webp',
     seoTitle: 'Juniperus Horizontalis – prodaja sadnica, cena od 400 RSD',
     metaDescription: 'Juniperus Horizontalis – prodaja sadnica, nizak zimzeleni pokrivač tla za kosine i kamenjare. Cena od 400 RSD, dostava širom Srbije.',
     description: 'Nizak, gusto rastući pokrivač tla koji poput tepiha prekriva kosine i kamenjare — zimzelen tokom cele godine i gotovo bez potrebe za negom.',
@@ -199,10 +199,10 @@ Na raspolaganju je čitav niz veličina — od manjih kontejnerskih sadnica (0,5
     categories: ['cetinari'],
     price: 2500,
     showPrice: true,
-    image: '/images/pinusnastapu.jpeg',
+    image: '/images/pinusnastapu.webp',
     images: [
-      '/images/pinusnastapu.jpeg',
-      '/images/bornastapu.jpeg'
+      '/images/pinusnastapu.webp',
+      '/images/bornastapu.webp'
     ],
     seoTitle: 'Bor na štapu – prodaja sadnica, cena od 2.500 RSD',
     metaDescription: 'Bor na štapu – prodaja sadnica, dekorativni četinar sa okruglom krunom na jednom stablu. Cena od 2.500 RSD, dostava širom Srbije.',
@@ -227,7 +227,7 @@ Na raspolaganju je čitav niz veličina — od manjih kontejnerskih sadnica (0,5
     categories: ['liscari'],
     price: 4500,
     showPrice: true,
-    image: '/images/katalpa.jpg',
+    image: '/images/katalpa.webp',
     seoTitle: 'Katalpa – sadnice za hlad u dvorištu, cena od 4.500 RSD',
     metaDescription: 'Katalpa – prodaja sadnica, brzorastuće ukrasno drvo sa krupnim listovima i mirisnim belim cvetovima. Cena od 4.500 RSD, dostava širom Srbije.',
     description: 'Impresivno ukrasno drvo ogromnih srceolikih listova i mirisnih belih cvetova — pravi gust hlad već posle nekoliko sezona i unosi poseban šarm u svako dvorište.',
@@ -260,7 +260,7 @@ Na raspolaganju je čitav niz veličina — od manjih kontejnerskih sadnica (0,5
     categories: ['liscari'],
     price: 1500,
     showPrice: true,
-    image: '/images/WhatsApp Image 2026-01-03 at 19.52.34.jpeg',
+    image: '/images/WhatsApp Image 2026-01-03 at 19.52.34.webp',
     sizes: [
       { label: '80–100 cm (kontejnerska)', price: 1500 },
       { label: '170–200 cm (busen)', price: 6000 },
@@ -295,20 +295,20 @@ Na raspolaganju je čitav niz veličina — od manjih kontejnerskih sadnica (0,5
     price: 400,
     showPrice: true,
     hedgeSpacingM: 0.65,
-    image: '/images/lovorvisnja.jpeg',
+    image: '/images/lovorvisnja.webp',
     sizes: [
       { label: '40–80 cm (kontejnerska)', price: 400 },
       { label: '80–120 cm (busen)', price: 1700 },
       { label: '1.5–2 m', price: 4000 },
     ],
     images: [
-      '/images/lovorvisnja.jpeg',
-      '/images/lovormarakana.PNG',
-      '/images/lovorbusen.jpg',
-      '/images/lovormali.jpeg',
-      '/images/lovor3.jpeg',
-      '/images/lovor4.jpeg',
-      '/images/lovorrazgranati.jpeg'
+      '/images/lovorvisnja.webp',
+      '/images/lovormarakana.webp',
+      '/images/lovorbusen.webp',
+      '/images/lovormali.webp',
+      '/images/lovor3.webp',
+      '/images/lovor4.webp',
+      '/images/lovorrazgranati.webp'
     ],
     seoTitle: 'Lovor Višnja – sadnice za živu ogradu, cena od 400 RSD',
     metaDescription: 'Lovor višnja – prodaja sadnica, gust zimzeleni žbun za elegantnu živu ogradu, otporan na mraz i gradske uslove. Cena od 400 RSD, dostava širom Srbije.',
@@ -352,15 +352,15 @@ Sadnice su dostupne od 30 cm do 2 metra visine — birate između pristupačnije
       { label: '40–60 cm (kontejnerska)', price: 400 },
       { label: '1.5–2 m (busen)', price: 4000 },
     ],
-    image: '/images/fotinijanaslovna.jpeg',
+    image: '/images/fotinijanaslovna.webp',
     images: [
-      '/images/fotinijanaslovna.jpeg',
-      '/images/fotinija saksija.jpg',
-      '/images/fotinijarepro.jpg',
-      '/images/fotinijabusen.jpg',
-      '/images/WhatsApp Image 2025-12-30 at 14.15.33.jpeg',
-      '/images/fotinijanastapu.jpeg',
-      '/images/fotinijanastapu2.jpeg'
+      '/images/fotinijanaslovna.webp',
+      '/images/fotinija saksija.webp',
+      '/images/fotinijarepro.webp',
+      '/images/fotinijabusen.webp',
+      '/images/WhatsApp Image 2025-12-30 at 14.15.33.webp',
+      '/images/fotinijanastapu.webp',
+      '/images/fotinijanastapu2.webp'
     ],
     seoTitle: 'Fotinija Red Robin – sadnice za živu ogradu, cena od 200 RSD',
     metaDescription: 'Fotinija Red Robin – prodaja sadnica, zimzeleni žbun sa vatreno crvenim mladim listovima, idealan za živu ogradu. Cena od 200 RSD, dostava širom Srbije.',
@@ -399,10 +399,10 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
     categories: ['siblje'],
     price: 400,
     showPrice: true,
-    image: '/images/Pennisetum1.jpeg',
+    image: '/images/Pennisetum1.webp',
     images: [
-      '/images/Pennisetum1.jpeg',
-      '/images/Pennisetum2.jpeg'
+      '/images/Pennisetum1.webp',
+      '/images/Pennisetum2.webp'
     ],
     seoTitle: 'Pennisetum alopecuroides – prodaja sadnica, cena od 400 RSD',
     metaDescription: 'Pennisetum alopecuroides – prodaja sadnica, ukrasna trava mekih cvastova nalik lisičjem repu. Cena od 400 RSD, dostava širom Srbije.',
@@ -426,7 +426,7 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
     categories: ['liscari'],
     price: 3500,
     showPrice: true,
-    image: '/images/bambus.jpeg',
+    image: '/images/bambus.webp',
     sizes: [
       { label: '1.5–2 m', price: 3500 },
       { label: '2.5–3 m', price: 4500 },
@@ -456,7 +456,7 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
     image: '/images/hortenzija.jpeg',
     images: [
       '/images/hortenzija.jpeg',
-      '/images/WhatsApp Image 2026-01-04 at 19.51.44.jpeg'
+      '/images/WhatsApp Image 2026-01-04 at 19.51.44.webp'
     ],
     seoTitle: 'Hortenzija – prodaja sadnica, cena od 400 RSD',
     metaDescription: 'Hortenzija – prodaja sadnica, krupni kuglasti cvetovi u više boja od juna do oktobra. Cena od 400 RSD, dostava širom Srbije.',
@@ -479,9 +479,9 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
     categories: ['siblje'],
     price: 800,
     showPrice: true,
-    image: '/images/puzavice1.jpeg',
+    image: '/images/puzavice1.webp',
     images: [
-      '/images/puzavice1.jpeg',
+      '/images/puzavice1.webp',
       '/images/puzavice2.jpeg'
     ],
     seoTitle: 'Bršljan – prodaja sadnica, cena od 800 RSD',
@@ -505,10 +505,10 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
     categories: ['siblje'],
     price: 200,
     showPrice: true,
-    image: '/images/lonicerantida1.jpeg',
+    image: '/images/lonicerantida1.webp',
     images: [
-      '/images/lonicerantida1.jpeg',
-      '/images/lonicerantida2.jpeg'
+      '/images/lonicerantida1.webp',
+      '/images/lonicerantida2.webp'
     ],
     seoTitle: 'Lonicera Nitida – prodaja sadnica, cena od 200 RSD',
     metaDescription: 'Lonicera Nitida – prodaja sadnica, kompaktna biljka za niske, formirane žive ograde. Cena od 200 RSD, dostava širom Srbije.',
@@ -531,11 +531,11 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
     categories: ['siblje'],
     price: 300,
     showPrice: true,
-    image: '/images/heuchera1.jpeg',
+    image: '/images/heuchera1.webp',
     images: [
-      '/images/heuchera1.jpeg',
-      '/images/heuchera2.jpeg',
-      '/images/heuchera3.jpg'
+      '/images/heuchera1.webp',
+      '/images/heuchera2.webp',
+      '/images/heuchera3.webp'
     ],
     seoTitle: 'Heuchera – prodaja sadnica, cena od 300 RSD',
     metaDescription: 'Heuchera – prodaja sadnica, niska perena sa lišćem u nijansama ljubičaste, srebrne i narandžaste. Cena od 300 RSD, dostava širom Srbije.',
@@ -558,7 +558,7 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
     categories: ['siblje'],
     price: 400,
     showPrice: true,
-    image: '/images/hibiskus.jpeg',
+    image: '/images/hibiskus.webp',
     seoTitle: 'Hibiskus – prodaja sadnica, cena od 400 RSD',
     metaDescription: 'Hibiskus – prodaja sadnica, egzotični žbun krupnih cvetova, cveta od jula do oktobra. Cena od 400 RSD, dostava širom Srbije.',
     description: 'Egzotična lepotica sa krupnim, upečatljivim cvetovima koja cveta od jula do oktobra. Brzo raste, lako se održava i podjednako dobro uspeva u bašti i u saksiji na terasi.',
@@ -589,7 +589,7 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
     image: '/images/Spirea japonica \'Little Princes\' - ukrasno šiblje.jpg',
     images: [
       '/images/Spirea japonica \'Little Princes\' - ukrasno šiblje.jpg',
-      '/images/spirea.jpeg',
+      '/images/spirea.webp',
       '/images/Spirea japonica.jpg'
     ],
     seoTitle: 'Spirea – prodaja sadnica, cena od 300 RSD',
@@ -614,10 +614,10 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
     categories: ['siblje'],
     price: 400,
     showPrice: true,
-    image: '/images/Božur (Paeonia) 1 siblje.jpg',
+    image: '/images/bozur-1-siblje.webp',
     images: [
-      '/images/Božur (Paeonia) 1 siblje.jpg',
-      '/images/Božur (Paeonia) 2 siblje.jpg'
+      '/images/bozur-1-siblje.webp',
+      '/images/bozur-2-siblje.webp'
     ],
     seoTitle: 'Božur – prodaja sadnica, cena od 400 RSD',
     metaDescription: 'Božur (Paeonia) – prodaja sadnica, raskošni mirisni cvetovi, ostaje u bašti decenijama. Cena od 400 RSD, dostava širom Srbije.',
@@ -666,10 +666,10 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
     categories: ['perene'],
     price: 250,
     showPrice: true,
-    image: '/images/Astilba isto.jpg',
+    image: '/images/Astilba isto.webp',
     images: [
-      '/images/Astilba isto.jpg',
-      '/images/Astilba sp. perena.jpg'
+      '/images/Astilba isto.webp',
+      '/images/Astilba sp. perena.webp'
     ],
     seoTitle: 'Astilba – prodaja sadnica, cena od 250 RSD',
     metaDescription: 'Astilba – prodaja sadnica, jedna od retkih perena koja bogato cveta u senci. Cena od 250 RSD, dostava širom Srbije.',
@@ -693,7 +693,7 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
     categories: ['perene'],
     price: 250,
     showPrice: true,
-    image: '/images/Carex morrowi \'Ice Dance\' -perena.jpg',
+    image: '/images/carex-morrowi-ice-dance-perena.webp',
     seoTitle: 'Carex morrowi \'Ice Dance\' – prodaja sadnica, cena od 250 RSD',
     metaDescription: 'Carex \'Ice Dance\' – prodaja sadnica, zimzelena ukrasna trava dekorativna tokom cele godine. Cena od 250 RSD, dostava širom Srbije.',
     description: 'Elegantna zimzelena ukrasna trava sa zelenim listovima obrubljenim belom prugom — dekorativna tokom cele godine, čak i u senci.',
@@ -716,7 +716,7 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
     categories: ['perene'],
     price: 500,
     showPrice: true,
-    image: '/images/Festuca glauca- plava trava.jpg',
+    image: '/images/Festuca glauca- plava trava.webp',
     seoTitle: 'Festuca glauca – prodaja sadnica, cena od 500 RSD',
     metaDescription: 'Festuca glauca (plava trava) – prodaja sadnica, minijaturna ukrasna trava za kamenjare. Cena od 500 RSD, dostava širom Srbije.',
     description: 'Poznata i kao plava trava, ova minijaturna ukrasna trava plavo-sivih listova unosi moderan akcenat u kamenjare, rubove staza i japanske bašte.',
@@ -739,7 +739,7 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
     categories: ['perene'],
     price: 400,
     showPrice: true,
-    image: '/images/Hemerocalis sp. (narandžasti i žuti cvet).jpg',
+    image: '/images/hemerocalis-sp.jpg',
     seoTitle: 'Hemerocallis – prodaja sadnica, cena od 400 RSD',
     metaDescription: 'Hemerocallis (dnevni ljiljan) – prodaja sadnica, dugo cveta u jarkim narandžastim i žutim tonovima. Cena od 400 RSD, dostava širom Srbije.',
     description: 'Dnevni ljiljan, kako se Hemerocallis često naziva, jedna je od najzahvalnijih perena — cveta dugo, u jarkim narandžastim i žutim tonovima, i gotovo se sama brine o sebi.',
@@ -762,9 +762,9 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
     categories: ['perene'],
     price: 250,
     showPrice: true,
-    image: '/images/Hosta mix. perena za senku.jpg',
+    image: '/images/Hosta mix. perena za senku.webp',
     images: [
-      '/images/Hosta mix. perena za senku.jpg',
+      '/images/Hosta mix. perena za senku.webp',
       '/images/Hosta mix isto.jpg'
     ],
     seoTitle: 'Hosta – prodaja sadnica, cena od 250 RSD',
@@ -789,7 +789,7 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
     categories: ['perene'],
     price: 200,
     showPrice: true,
-    image: '/images/Iris - perunika (beli i ljubičasti cvet) perena.jpg',
+    image: '/images/iris-perunika-perena.jpg',
     seoTitle: 'Iris (Perunika) – prodaja sadnica, cena od 200 RSD',
     metaDescription: 'Iris (Perunika) – prodaja sadnica, klasična vrtna lepotica koja cveta u maju i junu. Cena od 200 RSD, dostava širom Srbije.',
     description: 'Klasična vrtna lepotica sa cvetovima u beloj, ljubičastoj, plavoj i žutoj boji — nenametljiva elegancija koja se vraća svakog maja i juna.',
@@ -812,7 +812,7 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
     categories: ['perene'],
     price: 300,
     showPrice: true,
-    image: '/images/Kniphophia uvaria, narandžasti cvet, perena.jpg',
+    image: '/images/kniphophia-uvaria-perena.webp',
     seoTitle: 'Kniphofia uvaria – prodaja sadnica, cena od 300 RSD',
     metaDescription: 'Kniphofia uvaria (baklja) – prodaja sadnica, egzotična perena upečatljivih narandžastih cvastova. Cena od 300 RSD, dostava širom Srbije.',
     description: 'Poznata i kao baklja, ova egzotična perena sa upečatljivim narandžasto-crvenim cvastovima prava je zvezda svakog vrta i magnet za leptire.',
@@ -835,7 +835,7 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
     categories: ['perene'],
     price: 100,
     showPrice: true,
-    image: '/images/Ophiopogon japonicus ukrasna trava.jpg',
+    image: '/images/Ophiopogon japonicus ukrasna trava.webp',
     seoTitle: 'Ophiopogon japonicus – prodaja sadnica, cena od 100 RSD',
     metaDescription: 'Ophiopogon japonicus – prodaja sadnica, niska zimzelena trava za senku i bordure. Cena od 100 RSD, dostava širom Srbije.',
     description: 'Niska, gusta zimzelena trava tamnozelenih, sjajnih listova — pouzdan pokrivač tla za senku, bordure i japanske bašte tokom cele godine.',
@@ -885,9 +885,9 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
     categories: ['perene'],
     price: 400,
     showPrice: true,
-    image: '/images/Sedum angelina isto.jpg',
+    image: '/images/Sedum angelina isto.webp',
     images: [
-      '/images/Sedum angelina isto.jpg',
+      '/images/Sedum angelina isto.webp',
       '/images/Sedum angelina perena.jpg'
     ],
     seoTitle: 'Sedum angelina – prodaja sadnica, cena od 400 RSD',
@@ -912,9 +912,9 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
     categories: ['perene'],
     price: 150,
     showPrice: true,
-    image: '/images/Isto sedum hybridum samo pojedinačna slika.jpg',
+    image: '/images/sedum-hybridum-pojedinacna-slika.webp',
     images: [
-      '/images/Isto sedum hybridum samo pojedinačna slika.jpg',
+      '/images/sedum-hybridum-pojedinacna-slika.webp',
       '/images/Sedum hybridum - perena.jpg'
     ],
     seoTitle: 'Sedum hybridum – prodaja sadnica, cena od 150 RSD',
@@ -962,10 +962,10 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
     categories: ['perene'],
     price: 150,
     showPrice: true,
-    image: '/images/Sedum S. Watson perena.jpg',
+    image: '/images/Sedum S. Watson perena.webp',
     images: [
-      '/images/Sedum S. Watson perena.jpg',
-      '/images/Sedum S. Watson isto.jpg'
+      '/images/Sedum S. Watson perena.webp',
+      '/images/Sedum S. Watson isto.webp'
     ],
     seoTitle: 'Sedum S. Watson – prodaja sadnica, cena od 150 RSD',
     metaDescription: 'Sedum S. Watson – prodaja sadnica, dekorativna sukulentna perena za kamenjare i saksije. Cena od 150 RSD, dostava širom Srbije.',
@@ -1012,9 +1012,9 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
     categories: ['perene'],
     price: 120,
     showPrice: true,
-    image: '/images/zekineusi.jpg',
+    image: '/images/zekineusi.webp',
     images: [
-      '/images/zekineusi.jpg',
+      '/images/zekineusi.webp',
       '/images/Stachys lanata - zekine uši.jpg'
     ],
     seoTitle: 'Stachys lanata – prodaja sadnica, cena od 120 RSD',
@@ -1041,11 +1041,11 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
     categories: ['mediteranske'],
     price: 15000,
     showPrice: true,
-    image: '/images/maslina1.jpg',
+    image: '/images/maslina1.webp',
     images: [
-      '/images/maslina1.jpg',
-      '/images/maslina2.jpg',
-      '/images/maslina3.JPG'
+      '/images/maslina1.webp',
+      '/images/maslina2.webp',
+      '/images/maslina3.webp'
     ],
     seoTitle: 'Maslina – prodaja sadnica, cena od 15.000 RSD',
     metaDescription: 'Maslina (Olea europaea) – prodaja sadnica, mediteransko zimzeleno drvo srebrno-zelenih listova. Cena od 15.000 RSD, dostava širom Srbije.',
@@ -1068,7 +1068,7 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
     category: 'mediteranske',
     categories: ['mediteranske'],
     price: 0,
-    image: '/images/Bonsai.jpeg',
+    image: '/images/Bonsai.webp',
     seoTitle: 'Bonsai – prodaja, cena na upit',
     metaDescription: 'Bonsai – prodaja pažljivo oblikovanih primeraka različitih vrsta, idealno za terase i enterijer. Dostava širom Srbije, cena na upit.',
     description: 'Umetnost uzgoja minijaturnog drveća — svaki primerak je jedinstven, elegantan i savršen kao poklon ili ukras za enterijer i terasu.',
@@ -1098,12 +1098,12 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
       { label: '2–2.2 m', price: 2400 },
       { label: '2.5–3 m', price: 4000 },
     ],
-    image: '/images/lejlandinew.jpeg',
+    image: '/images/lejlandinew.webp',
     images: [
-      '/images/lejlandinew.jpeg',
-      '/images/lejlandialb.jpg',
-      '/images/lejlandi.jpeg',
-      '/images/lejlandi1.jpeg'
+      '/images/lejlandinew.webp',
+      '/images/lejlandialb.webp',
+      '/images/lejlandi.webp',
+      '/images/lejlandi1.webp'
     ],
     seoTitle: 'Lejlandi – prodaja sadnica za živu ogradu, cena od 500 RSD',
     metaDescription: 'Lejlandi – prodaja sadnica, najbrže rastući četinar za živu ogradu, i do 100 cm godišnje. Gust, zimzelen zid za brzu privatnost. Cena od 500 RSD, dostava širom Srbije.',
@@ -1146,12 +1146,12 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
       { label: '1.2–1.3 m', price: 12000 },
       { label: '2–2.5 m', price: 24000 },
     ],
-    image: '/images/palma2.jpeg',
+    image: '/images/palma2.webp',
     images: [
-      '/images/palma2.jpeg',
-      '/images/palma1.jpeg',
-      '/images/palmica.jpg',
-      '/images/palmalepeza.jpeg'
+      '/images/palma2.webp',
+      '/images/palma1.webp',
+      '/images/palmica.webp',
+      '/images/palmalepeza.webp'
     ],
     seoTitle: 'Lepezasta Palma – prodaja sadnica, cena od 12.000 RSD',
     metaDescription: 'Lepezasta Palma – prodaja sadnica, egzotična dekorativna biljka za mediteranski stil dvorišta i terase. Cena od 12.000 RSD, dostava širom Srbije.',
@@ -1175,9 +1175,9 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
     categories: ['liscari'],
     price: 0,
     showPrice: false,
-    image: '/images/japanskijavor.jpeg',
+    image: '/images/japanskijavor.webp',
     images: [
-      '/images/japanskijavor.jpeg'
+      '/images/japanskijavor.webp'
     ],
     seoTitle: 'Japanski javor – prodaja sadnica, cena na upit',
     metaDescription: 'Japanski javor – prodaja sadnica, elegantno ukrasno drvo fino isečenih, jesenje obojenih listova. Dostava širom Srbije, cena na upit.',
@@ -1201,10 +1201,10 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
     categories: ['siblje'],
     price: 1500,
     showPrice: true,
-    image: '/images/bastenskijorgovan.jpeg',
+    image: '/images/bastenskijorgovan.webp',
     images: [
-      '/images/bastenskijorgovan.jpeg',
-      '/images/indijskijorgovan.jpeg'
+      '/images/bastenskijorgovan.webp',
+      '/images/indijskijorgovan.webp'
     ],
     seoTitle: 'Indijski jorgovan – prodaja sadnica, cena od 1.500 RSD',
     metaDescription: 'Indijski jorgovan – prodaja sadnica, mirisni ukrasni žbun koji cveta u aprilu i maju. Cena od 1.500 RSD, dostava širom Srbije.',
@@ -1228,8 +1228,8 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
     categories: ['liscari'],
     price: 3500,
     showPrice: true,
-    image: '/images/japanskatresnja.jpeg',
-    images: ['/images/japanskatresnja.jpeg'],
+    image: '/images/japanskatresnja.webp',
+    images: ['/images/japanskatresnja.webp'],
     seoTitle: 'Japanska trešnja – prodaja sadnica, cena od 3.500 RSD',
     metaDescription: 'Japanska trešnja – prodaja sadnica, ukrasno drvo bajkovitog prolećnog cvetanja. Cena od 3.500 RSD, dostava širom Srbije.',
     description: 'Ukrasno drvo poznato po bajkovitom, raskošnom cvetanju u proleće — bela ili roze boja cvetova svake godine iznova transformiše dvorište.',
@@ -1254,8 +1254,8 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
     categories: ['perene'],
     price: 400,
     showPrice: true,
-    image: '/images/iberis.jpg',
-    images: ['/images/iberis.jpg'],
+    image: '/images/iberis.webp',
+    images: ['/images/iberis.webp'],
     seoTitle: 'Iberis – prodaja sadnica, cena od 400 RSD',
     metaDescription: 'Iberis sempervirens – prodaja sadnica, zimzelena perena gustog belog prolećnog cvetanja. Cena od 400 RSD, dostava širom Srbije.',
     description: 'Zimzelena perena koja u proleće eksplodira gustim belim cvetovima, zbog čega je poznata i kao "snežna perena" — savršena za kamenjare i bordure.',
@@ -1304,8 +1304,8 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
     showPrice: true,
     sizeLabel: 'Pakovanje:',
     sizes: [{ label: 'Džak od 50 l', price: 850 }],
-    image: '/images/malcborovakora.jpg',
-    images: ['/images/malcborovakora.jpg'],
+    image: '/images/malcborovakora.webp',
+    images: ['/images/malcborovakora.webp'],
     seoTitle: 'Malč borova kora – prodaja, džak 50l, cena od 850 RSD',
     metaDescription: 'Malč borova kora – prodaja, prirodni malč koji blago zakiseljuje zemljište, idealan za četinare i hortenzije. Cena od 850 RSD, dostava širom Srbije.',
     description: 'Prirodni malč koji blago zakiseljuje zemljište — idealan za četinare, ruže, hortenzije i borovnice, biljke koje vole kiselu sredinu.',
@@ -1329,8 +1329,8 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
     showPrice: true,
     sizeLabel: 'Pakovanje:',
     sizes: [{ label: 'Džak od 50 kg', price: 800 }],
-    image: '/images/humus.png',
-    images: ['/images/humus.png'],
+    image: '/images/humus.webp',
+    images: ['/images/humus.webp'],
     seoTitle: 'Humus – prodaja, džak 50kg, cena od 800 RSD',
     metaDescription: 'Humus – prodaja kvalitetnog organskog đubriva koje obogaćuje zemljište. Cena od 800 RSD po džaku, dostava širom Srbije.',
     description: 'Kvalitetno organsko đubrivo koje obogaćuje tlo, poboljšava strukturu zemljišta i podstiče zdrav razvoj korena — idealno pri sadnji i prihrani biljaka.',
@@ -1354,8 +1354,8 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
     categories: ['perene'],
     price: 200,
     showPrice: true,
-    image: '/images/gaura.jpg',
-    images: ['/images/gaura.jpg'],
+    image: '/images/gaura.webp',
+    images: ['/images/gaura.webp'],
     seoTitle: 'Gaura – prodaja sadnica, cena od 200 RSD',
     metaDescription: 'Gaura lindheimeri – prodaja sadnica, graciozna perena belo-roze cvetova celo leto. Cena od 200 RSD, dostava širom Srbije.',
     description: 'Graciozna perena čiji nežni belo-roze cvetovi lepršaju na vitkim stabljikama poput leptira tokom celog leta — savršena za naturalističke bašte.',
@@ -1382,8 +1382,8 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
       { label: '1.5–2 m', price: 7200 },
       { label: '2.5–3 m', price: 8800 },
     ],
-    image: '/images/italijanskicempres.jpeg',
-    images: ['/images/italijanskicempres.jpeg'],
+    image: '/images/italijanskicempres.webp',
+    images: ['/images/italijanskicempres.webp'],
     seoTitle: 'Italijanski čempres – prodaja sadnica, cena od 7.200 RSD',
     metaDescription: 'Italijanski (toskanski) čempres – prodaja sadnica za mediteranski vrt, uska vertikalna forma. Cena od 7.200 RSD, dostava širom Srbije.',
     description: 'Vitka, uska zimzelena biljka strogo vertikalnog rasta koja unosi mediteranski šmek u svaki vrt — idealna za aleje, ulaze i vertikalne akcente.',
@@ -1399,7 +1399,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 50, slug: 'beli-bor', relatedBlogSlug: 'beli-bor-sadnja-nega', name: 'Beli bor', latinName: 'Pinus sylvestris', category: 'cetinari', categories: ['cetinari'],
-    price: 0, showPrice: false, image: '/images/beli-bor.jpg', images: ['/images/beli-bor.jpg'],
+    price: 0, showPrice: false, image: '/images/beli-bor.webp', images: ['/images/beli-bor.webp'],
     imageCredit: 'Foto: Mickaël Delcey (Silverkey), Wikimedia Commons (CC BY-SA 3.0)',
     seoTitle: 'Beli bor – prodaja sadnica, cena na upit',
     metaDescription: 'Beli bor – prodaja sadnica, visok zimzeleni četinar otporan na mraz i sušu. Cena na upit, dostava širom Srbije.',
@@ -1410,7 +1410,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 51, slug: 'zelena-smrca', relatedBlogSlug: 'zelena-smrca-sadnja-nega-novogodisnja-jelka', name: 'Zelena smrča', latinName: 'Picea abies', category: 'cetinari', categories: ['cetinari'],
-    price: 3500, showPrice: true, image: '/images/zelena-smrca.jpg', images: ['/images/zelena-smrca.jpg'],
+    price: 3500, showPrice: true, image: '/images/zelena-smrca.webp', images: ['/images/zelena-smrca.webp'],
     imageCredit: 'Foto: Ivar Leidus, Wikimedia Commons (CC BY-SA 3.0 ee)',
     sizes: [
       { label: '1.3–1.5 m', price: 3500 },
@@ -1427,7 +1427,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 52, slug: 'aris', relatedBlogSlug: 'aris-sadnja-nega-listopadni-cetinar', name: 'Ariš', latinName: 'Larix decidua', category: 'cetinari', categories: ['cetinari'],
-    price: 0, showPrice: false, image: '/images/aris.jpg', images: ['/images/aris.jpg'],
+    price: 0, showPrice: false, image: '/images/aris.webp', images: ['/images/aris.webp'],
     imageCredit: 'Foto: Dominicus Johannes Bergsma, Wikimedia Commons (CC BY-SA 4.0)',
     seoTitle: 'Ariš – prodaja sadnica, cena na upit',
     metaDescription: 'Ariš – prodaja sadnica, listopadni četinar sa zlatnožutom jesenjom bojom. Cena na upit, dostava širom Srbije.',
@@ -1438,7 +1438,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 53, slug: 'himalajski-bor', relatedBlogSlug: 'himalajski-bor-sadnja-nega', name: 'Himalajski bor', latinName: 'Pinus wallichiana', category: 'cetinari', categories: ['cetinari'],
-    price: 0, showPrice: false, image: '/images/himalajski-bor.jpg', images: ['/images/himalajski-bor.jpg'],
+    price: 0, showPrice: false, image: '/images/himalajski-bor.webp', images: ['/images/himalajski-bor.webp'],
     imageCredit: 'Foto: Moskenes, Wikimedia Commons (CC BY-SA 4.0)',
     seoTitle: 'Himalajski bor – prodaja sadnica, cena na upit',
     metaDescription: 'Himalajski bor – prodaja sadnica, četinar dugih plavo-zelenih iglica. Cena na upit, dostava širom Srbije.',
@@ -1449,7 +1449,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 54, slug: 'bor-krivulj', relatedBlogSlug: 'bor-krivulj-pinus-mugo-sadnja-nega', name: 'Pinus mugo', latinName: 'Pinus mugo', category: 'cetinari', categories: ['cetinari'],
-    price: 0, showPrice: false, image: '/images/bor-krivulj.jpg', images: ['/images/bor-krivulj.jpg'],
+    price: 0, showPrice: false, image: '/images/bor-krivulj.webp', images: ['/images/bor-krivulj.webp'],
     imageCredit: 'Foto: Agnieszka Kwiecień, Nova, Wikimedia Commons (CC BY 2.5)',
     seoTitle: 'Pinus mugo – prodaja sadnica, cena na upit',
     metaDescription: 'Pinus mugo – prodaja sadnica, nizak, puzeći planinski bor idealan za kamenjare. Cena na upit, dostava širom Srbije.',
@@ -1460,7 +1460,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 55, slug: 'crni-bor-brepo', relatedBlogSlug: 'crni-bor-brepo-sadnja-nega', name: "Crni bor 'Brepo'", latinName: 'Pinus nigra \'Brepo\'', category: 'cetinari', categories: ['cetinari'],
-    price: 0, showPrice: false, image: '/images/crni-bor-brepo.jpg', images: ['/images/crni-bor-brepo.jpg'],
+    price: 0, showPrice: false, image: '/images/crni-bor-brepo.webp', images: ['/images/crni-bor-brepo.webp'],
     imageCredit: 'Foto: Stefan.lefnaer, Wikimedia Commons (CC BY-SA 4.0)',
     seoTitle: "Crni bor 'Brepo' – prodaja sadnica, cena na upit",
     metaDescription: "Crni bor 'Brepo' – prodaja sadnica, patuljasti kompaktni četinar za male bašte. Cena na upit, dostava širom Srbije.",
@@ -1471,7 +1471,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 57, slug: 'japanska-tresnja-royal-burgundy', relatedBlogSlug: 'japanska-tresnja-royal-burgundy-sadnja-nega', name: "Japanska trešnja 'Royal Burgundy'", latinName: 'Prunus serrulata \'Royal Burgundy\'', category: 'liscari', categories: ['liscari'],
-    price: 0, showPrice: false, image: '/images/japanska-tresnja-royal-burgundy.jpg', images: ['/images/japanska-tresnja-royal-burgundy.jpg'],
+    price: 0, showPrice: false, image: '/images/japanska-tresnja-royal-burgundy.webp', images: ['/images/japanska-tresnja-royal-burgundy.webp'],
     imageCredit: 'Foto: Myrabella, Wikimedia Commons (CC BY-SA 3.0)',
     seoTitle: "Japanska trešnja 'Royal Burgundy' – prodaja sadnica, cena na upit",
     metaDescription: "Japanska trešnja 'Royal Burgundy' – prodaja sadnica, ukrasno drvo sa tamnoljubičastim lišćem i ružičastim cvetovima. Cena na upit, dostava širom Srbije.",
@@ -1482,7 +1482,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 58, slug: 'albicija', relatedBlogSlug: 'albicija-sadnja-nega-cvetanje', name: 'Albicija', latinName: 'Albizia julibrissin', category: 'liscari', categories: ['liscari'],
-    price: 0, showPrice: false, image: '/images/albicija.jpg', images: ['/images/albicija.jpg'],
+    price: 0, showPrice: false, image: '/images/albicija.webp', images: ['/images/albicija.webp'],
     imageCredit: 'Foto: Famartin, Wikimedia Commons (CC BY-SA 4.0)',
     seoTitle: 'Albicija – prodaja sadnica, cena na upit',
     metaDescription: 'Albicija – prodaja sadnica, egzotično drvo sa svilenkastim ružičastim cvetovima. Cena na upit, dostava širom Srbije.',
@@ -1493,7 +1493,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 60, slug: 'krupnolisna-lipa', name: 'Krupnolisna lipa', latinName: 'Tilia platyphyllos', category: 'liscari', categories: ['liscari'],
-    price: 0, showPrice: false, image: '/images/krupnolisna-lipa.jpg', images: ['/images/krupnolisna-lipa.jpg'],
+    price: 0, showPrice: false, image: '/images/krupnolisna-lipa.webp', images: ['/images/krupnolisna-lipa.webp'],
     imageCredit: 'Foto: Chmee2, Wikimedia Commons (CC BY-SA 3.0)',
     seoTitle: 'Krupnolisna lipa – prodaja sadnica, cena na upit',
     metaDescription: 'Krupnolisna lipa – prodaja sadnica, veliko senovito drvo mirisnih cvetova. Cena na upit, dostava širom Srbije.',
@@ -1529,7 +1529,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 63, slug: 'crveni-hrast', relatedBlogSlug: 'crveni-hrast-sadnja-nega-brzorastuce-drvo', name: 'Crveni hrast', latinName: 'Quercus rubra', category: 'liscari', categories: ['liscari'],
-    price: 0, showPrice: false, image: '/images/crveni-hrast.jpg', images: ['/images/crveni-hrast.jpg'],
+    price: 0, showPrice: false, image: '/images/crveni-hrast.webp', images: ['/images/crveni-hrast.webp'],
     imageCredit: 'Foto: Velela, Wikimedia Commons (Public domain)',
     seoTitle: 'Crveni hrast – prodaja sadnica, cena na upit',
     metaDescription: 'Crveni hrast – prodaja sadnica, brzorastuće drvo sa upečatljivom jesenjom bojom. Cena na upit, dostava širom Srbije.',
@@ -1540,7 +1540,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 64, slug: 'likvidambar', name: 'Likvidambar', latinName: 'Liquidambar styraciflua', category: 'liscari', categories: ['liscari'],
-    price: 0, showPrice: false, image: '/images/likvidambar.jpg', images: ['/images/likvidambar.jpg', '/images/platanlikvidambar.jpeg'],
+    price: 0, showPrice: false, image: '/images/likvidambar.webp', images: ['/images/likvidambar.webp', '/images/platanlikvidambar.webp'],
     imageCredit: 'Foto: Famartin, Wikimedia Commons (CC BY-SA 4.0)',
     seoTitle: 'Likvidambar – prodaja sadnica, cena na upit',
     metaDescription: 'Likvidambar – prodaja sadnica, drvo zvezdastih listova sa spektakularnom jesenjom bojom. Cena na upit, dostava širom Srbije.',
@@ -1552,7 +1552,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 65, slug: 'liriodendron', relatedBlogSlug: 'liriodendron-tulipanovo-drvo-sadnja-nega', name: 'Liriodendron', latinName: 'Liriodendron tulipifera', category: 'liscari', categories: ['liscari'],
-    price: 0, showPrice: false, image: '/images/tulipanovo-drvo.jpg', images: ['/images/tulipanovo-drvo.jpg'],
+    price: 0, showPrice: false, image: '/images/tulipanovo-drvo.webp', images: ['/images/tulipanovo-drvo.webp'],
     imageCredit: 'Foto: Jean-Pol GRANDMONT, Wikimedia Commons (CC BY 3.0)',
     seoTitle: 'Liriodendron (tulipanovo drvo) – sadnice, cena na upit',
     metaDescription: 'Liriodendron (tulipanovo drvo) – prodaja sadnica, impozantno brzorastuće drvo sa cvetovima nalik tulipanu. Cena na upit, dostava širom Srbije.',
@@ -1563,7 +1563,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 66, slug: 'javor-crimson-king', relatedBlogSlug: 'javor-crimson-king-sadnja-nega-boja-lista', name: "Javor 'Crimson King'", latinName: 'Acer platanoides \'Crimson King\'', category: 'liscari', categories: ['liscari'],
-    price: 0, showPrice: false, image: '/images/javor-crimson-king.jpg', images: ['/images/javor-crimson-king.jpg'],
+    price: 0, showPrice: false, image: '/images/javor-crimson-king.webp', images: ['/images/javor-crimson-king.webp'],
     imageCredit: 'Foto: Gmihail, Wikimedia Commons (CC BY-SA 3.0 rs)',
     seoTitle: "Javor 'Crimson King' – prodaja sadnica, cena na upit",
     metaDescription: "Javor 'Crimson King' – prodaja sadnica, drvo sa tamnoljubičastim lišćem tokom cele sezone. Cena na upit, dostava širom Srbije.",
@@ -1574,7 +1574,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 67, slug: 'magnolija-soulangeana', relatedBlogSlug: 'magnolija-soulangeana-sadnja-nega-cvetanje', name: 'Magnolija Soulangeana', latinName: 'Magnolia × soulangeana', category: 'liscari', categories: ['liscari'],
-    price: 0, showPrice: false, image: '/images/magnolija-soulangeana.jpg', images: ['/images/magnolija-soulangeana.jpg'],
+    price: 0, showPrice: false, image: '/images/magnolija-soulangeana.webp', images: ['/images/magnolija-soulangeana.webp'],
     imageCredit: 'Foto: Jean Tosti, Wikimedia Commons (CC BY-SA 3.0)',
     seoTitle: 'Magnolija Soulangeana – prodaja sadnica, cena na upit',
     metaDescription: 'Magnolija Soulangeana – prodaja sadnica, listopadna magnolija sa krupnim prolećnim cvetovima. Cena na upit, dostava širom Srbije.',
@@ -1585,7 +1585,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 68, slug: 'crvena-sljiva', relatedBlogSlug: 'crvena-sljiva-pissardii-sadnja-nega', name: 'Crvena šljiva', latinName: 'Prunus cerasifera \'Pissardii\'', category: 'liscari', categories: ['liscari'],
-    price: 0, showPrice: false, image: '/images/crvena-sljiva.jpg', images: ['/images/crvena-sljiva.jpg'],
+    price: 0, showPrice: false, image: '/images/crvena-sljiva.webp', images: ['/images/crvena-sljiva.webp'],
     imageCredit: 'Foto: An-d, Wikimedia Commons (CC BY-SA 3.0)',
     seoTitle: 'Crvena šljiva – prodaja sadnica, cena na upit',
     metaDescription: 'Crvena šljiva – prodaja sadnica, ukrasno drvo sa tamnocrvenim lišćem i prolećnim cvetovima. Cena na upit, dostava širom Srbije.',
@@ -1596,7 +1596,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 69, slug: 'crveni-javor', relatedBlogSlug: 'javori-za-dvoriste-vrste-i-izbor', name: 'Crveni javor', latinName: 'Acer rubrum', category: 'liscari', categories: ['liscari'],
-    price: 0, showPrice: false, image: '/images/crveni-javor.jpg', images: ['/images/crveni-javor.jpg'],
+    price: 0, showPrice: false, image: '/images/crveni-javor.webp', images: ['/images/crveni-javor.webp'],
     imageCredit: 'Foto: Ayotte, Gilles, 1948-, Wikimedia Commons (CC BY-SA 4.0)',
     seoTitle: 'Crveni javor – prodaja sadnica, cena na upit',
     metaDescription: 'Crveni javor – prodaja sadnica, drvo sa crvenim cvetovima u proleće i vatrenom jesenjom bojom. Cena na upit, dostava širom Srbije.',
@@ -1607,7 +1607,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 70, slug: 'platan', name: 'Platan', latinName: 'Platanus × acerifolia', category: 'liscari', categories: ['liscari'],
-    price: 0, showPrice: false, image: '/images/platan.jpg', images: ['/images/platan.jpg', '/images/platanlikvidambar.jpeg'],
+    price: 0, showPrice: false, image: '/images/platan.webp', images: ['/images/platan.webp', '/images/platanlikvidambar.webp'],
     imageCredit: 'Foto: Der-Herr-Simo-95, Wikimedia Commons (CC BY-SA 4.0)',
     seoTitle: 'Platan – prodaja sadnica, cena na upit',
     metaDescription: 'Platan – prodaja sadnica, veliko senovito drvo otporno na gradske uslove. Cena na upit, dostava širom Srbije.',
@@ -1630,7 +1630,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 72, slug: 'breza', name: 'Breza', latinName: 'Betula pendula', category: 'liscari', categories: ['liscari'],
-    price: 0, showPrice: false, image: '/images/breza.jpg', images: ['/images/breza.jpg'],
+    price: 0, showPrice: false, image: '/images/breza.webp', images: ['/images/breza.webp'],
     imageCredit: 'Foto: Percita at Flickr, Wikimedia Commons (CC BY-SA 2.0)',
     seoTitle: 'Breza – prodaja sadnica, cena na upit',
     metaDescription: 'Breza – prodaja sadnica, drvo prepoznatljive bele kore i vitkih grana. Cena na upit, dostava širom Srbije.',
@@ -1642,7 +1642,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 73, slug: 'cvetajuci-jasen', relatedBlogSlug: 'cvetajuci-jasen-sadnja-nega', name: 'Cvetajući jasen', latinName: 'Fraxinus ornus', category: 'liscari', categories: ['liscari'],
-    price: 0, showPrice: false, image: '/images/cvetajuci-jasen.jpg', images: ['/images/cvetajuci-jasen.jpg'],
+    price: 0, showPrice: false, image: '/images/cvetajuci-jasen.webp', images: ['/images/cvetajuci-jasen.webp'],
     imageCredit: 'Foto: Jean-Pol GRANDMONT, Wikimedia Commons (CC BY 3.0)',
     seoTitle: 'Cvetajući jasen – prodaja sadnica, cena na upit',
     metaDescription: 'Cvetajući jasen – prodaja sadnica, drvo sa mirisnim belim cvetnim metlicama u proleće. Cena na upit, dostava širom Srbije.',
@@ -1653,7 +1653,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 74, slug: 'stubasti-grab', relatedBlogSlug: 'oblikovana-drveca-male-dvoriste-bagrem-grab', name: 'Stubasti grab', latinName: 'Carpinus betulus \'Fastigiata\'', category: 'liscari', categories: ['liscari'],
-    price: 0, showPrice: false, image: '/images/stubasti-grab.jpg', images: ['/images/stubasti-grab.jpg'],
+    price: 0, showPrice: false, image: '/images/stubasti-grab.webp', images: ['/images/stubasti-grab.webp'],
     imageCredit: 'Foto: Willow, Wikimedia Commons (CC BY 2.5)',
     seoTitle: 'Stubasti grab – prodaja sadnica, cena na upit',
     metaDescription: 'Stubasti grab – prodaja sadnica, uska, stubasta forma idealna za alee i žive zidove. Cena na upit, dostava širom Srbije.',
@@ -1664,7 +1664,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 75, slug: 'javor-secerac', relatedBlogSlug: 'javori-za-dvoriste-vrste-i-izbor', name: 'Javor šećerac', latinName: 'Acer saccharinum', category: 'liscari', categories: ['liscari'],
-    price: 0, showPrice: false, image: '/images/javor-secerac.jpg', images: ['/images/javor-secerac.jpg'],
+    price: 0, showPrice: false, image: '/images/javor-secerac.webp', images: ['/images/javor-secerac.webp'],
     imageCredit: 'Foto: Darkone, Wikimedia Commons (CC BY-SA 2.5)',
     seoTitle: 'Javor šećerac – prodaja sadnica, cena na upit',
     metaDescription: 'Javor šećerac – prodaja sadnica, brzorastuće drvo duboko usečenih listova. Cena na upit, dostava širom Srbije.',
@@ -1675,7 +1675,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 76, slug: 'judino-drvo', relatedBlogSlug: 'judino-drvo-sadnja-nega-cvetanje-na-grani', name: 'Judino drvo', latinName: 'Cercis siliquastrum', category: 'liscari', categories: ['liscari'],
-    price: 0, showPrice: false, image: '/images/judino-drvo.jpg', images: ['/images/judino-drvo.jpg'],
+    price: 0, showPrice: false, image: '/images/judino-drvo.webp', images: ['/images/judino-drvo.webp'],
     imageCredit: 'Foto: אורנה לוטן, Wikimedia Commons (CC BY 2.5)',
     seoTitle: 'Judino drvo – prodaja sadnica, cena na upit',
     metaDescription: 'Judino drvo – prodaja sadnica, mediteransko drvo sa cvetovima direktno na granama. Cena na upit, dostava širom Srbije.',
@@ -1686,7 +1686,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 77, slug: 'javor-mlec', relatedBlogSlug: 'javori-za-dvoriste-vrste-i-izbor', name: 'Javor mleč', latinName: 'Acer platanoides', category: 'liscari', categories: ['liscari'],
-    price: 0, showPrice: false, image: '/images/javor-mlec.jpg', images: ['/images/javor-mlec.jpg'],
+    price: 0, showPrice: false, image: '/images/javor-mlec.webp', images: ['/images/javor-mlec.webp'],
     imageCredit: 'Foto: Martin Bobka, Wikimedia Commons (CC BY-SA 2.5)',
     seoTitle: 'Javor mleč – prodaja sadnica, cena na upit',
     metaDescription: 'Javor mleč – prodaja sadnica, klasično senovito drvo za dvorišta i parkove. Cena na upit, dostava širom Srbije.',
@@ -1708,7 +1708,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 79, slug: 'jablan', relatedBlogSlug: 'jablan-topola-sadnja-nega', name: 'Jablan', latinName: 'Populus nigra \'Italica\'', category: 'liscari', categories: ['liscari'],
-    price: 0, showPrice: false, image: '/images/jablan.jpg', images: ['/images/jablan.jpg'],
+    price: 0, showPrice: false, image: '/images/jablan.webp', images: ['/images/jablan.webp'],
     imageCredit: 'Foto: WeeJeeVee, Wikimedia Commons (CC BY-SA 4.0)',
     seoTitle: 'Jablan – prodaja sadnica, cena na upit',
     metaDescription: 'Jablan – prodaja sadnica, visoko, uska stubasto drvo za alee i vetrozaštitne pojaseve. Cena na upit, dostava širom Srbije.',
@@ -1719,7 +1719,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 80, slug: 'bastenski-jorgovan', name: 'Baštenski jorgovan', latinName: 'Syringa vulgaris', category: 'siblje', categories: ['siblje'],
-    price: 0, showPrice: false, image: '/images/bastenski-jorgovan.jpg', images: ['/images/bastenski-jorgovan.jpg'],
+    price: 0, showPrice: false, image: '/images/bastenski-jorgovan.webp', images: ['/images/bastenski-jorgovan.webp'],
     imageCredit: 'Foto: Jjron, Wikimedia Commons (CC BY-SA 3.0)',
     seoTitle: 'Baštenski jorgovan – prodaja sadnica, cena na upit',
     metaDescription: 'Baštenski jorgovan – prodaja sadnica, klasičan mirisni žbun za svaku baštu. Cena na upit, dostava širom Srbije.',
@@ -1730,7 +1730,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 81, slug: 'simsir', name: 'Šimšir', latinName: 'Buxus sempervirens', category: 'siblje', categories: ['siblje'],
-    price: 0, showPrice: false, image: '/images/simsir.jpg', images: ['/images/simsir.jpg'],
+    price: 0, showPrice: false, image: '/images/simsir.webp', images: ['/images/simsir.webp'],
     imageCredit: 'Foto: MPF, Wikimedia Commons (CC BY 2.5)',
     seoTitle: 'Šimšir – prodaja sadnica, cena na upit',
     metaDescription: 'Šimšir – prodaja sadnica, klasičan zimzeleni žbun za niske žive ograde i topijariju. Cena na upit, dostava širom Srbije.',
@@ -1742,7 +1742,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 82, slug: 'pirakanta', relatedBlogSlug: 'pirakanta-sadnja-nega-bobice-ziva-ograda', name: "Pirakanta 'Red Column'", latinName: 'Pyracantha coccinea \'Red Column\'', category: 'siblje', categories: ['siblje'],
-    price: 0, showPrice: false, image: '/images/pirakanta.jpg', images: ['/images/pirakanta.jpg'],
+    price: 0, showPrice: false, image: '/images/pirakanta.webp', images: ['/images/pirakanta.webp'],
     imageCredit: 'Foto: noebse, Wikimedia Commons (CC BY-SA 2.5)',
     seoTitle: "Pirakanta 'Red Column' – prodaja sadnica, cena na upit",
     metaDescription: "Pirakanta 'Red Column' – prodaja sadnica, bodljikav zimzeleni žbun sa crvenim bobicama. Cena na upit, dostava širom Srbije.",
@@ -1753,7 +1753,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 83, slug: 'potentila', name: 'Potentila', latinName: 'Potentilla fruticosa', category: 'siblje', categories: ['siblje'],
-    price: 0, showPrice: false, image: '/images/potentila.jpg', images: ['/images/potentila.jpg'],
+    price: 0, showPrice: false, image: '/images/potentila.webp', images: ['/images/potentila.webp'],
     imageCredit: 'Foto: Walter Siegmund, Wikimedia Commons (CC BY-SA 3.0)',
     seoTitle: 'Potentila – prodaja sadnica, cena na upit',
     metaDescription: 'Potentila – prodaja sadnica, nizak žbun sa dugim periodom cvetanja od proleća do jeseni. Cena na upit, dostava širom Srbije.',
@@ -1776,7 +1776,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 85, slug: 'ruza-stablasica', name: 'Ruža stablašica', latinName: 'Rosa sp.', category: 'siblje', categories: ['siblje'],
-    price: 0, showPrice: false, image: '/images/ruza-stablasica.jpg', images: ['/images/ruza-stablasica.jpg'],
+    price: 0, showPrice: false, image: '/images/ruza-stablasica.webp', images: ['/images/ruza-stablasica.webp'],
     imageCredit: 'Foto: Stan Shebs, Wikimedia Commons (CC BY-SA 3.0)',
     seoTitle: 'Ruža stablašica – prodaja sadnica, cena na upit',
     metaDescription: 'Ruža stablašica – prodaja sadnica, ruža kalemljena na visoko stablo za elegantan akcenat. Cena na upit, dostava širom Srbije.',
@@ -1787,7 +1787,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 86, slug: 'kiseli-ruj', name: 'Kiseli ruj', latinName: 'Rhus typhina', category: 'siblje', categories: ['siblje'],
-    price: 0, showPrice: false, image: '/images/kiseli-ruj.jpg', images: ['/images/kiseli-ruj.jpg'],
+    price: 0, showPrice: false, image: '/images/kiseli-ruj.webp', images: ['/images/kiseli-ruj.webp'],
     imageCredit: 'Foto: Katya from Moscow, Russia, Wikimedia Commons (CC BY-SA 2.0)',
     seoTitle: 'Kiseli ruj – prodaja sadnica, cena na upit',
     metaDescription: 'Kiseli ruj – prodaja sadnica, žbun sa spektakularnom vatrenom jesenjom bojom. Cena na upit, dostava širom Srbije.',
@@ -1798,7 +1798,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 87, slug: 'kariopteris', name: 'Kariopteris', latinName: 'Caryopteris × clandonensis', category: 'siblje', categories: ['siblje'],
-    price: 0, showPrice: false, image: '/images/kariopteris.jpg', images: ['/images/kariopteris.jpg'],
+    price: 0, showPrice: false, image: '/images/kariopteris.webp', images: ['/images/kariopteris.webp'],
     imageCredit: 'Foto: Dalgial, Wikimedia Commons (CC BY-SA 3.0)',
     seoTitle: 'Kariopteris – prodaja sadnica, cena na upit',
     metaDescription: 'Kariopteris – prodaja sadnica, nizak žbun sa plavim cvetovima krajem leta. Cena na upit, dostava širom Srbije.',
@@ -1820,7 +1820,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 89, slug: 'forzicija', name: 'Forzicija', latinName: 'Forsythia × intermedia', category: 'siblje', categories: ['siblje'],
-    price: 0, showPrice: false, image: '/images/forzicija.jpg', images: ['/images/forzicija.jpg'],
+    price: 0, showPrice: false, image: '/images/forzicija.webp', images: ['/images/forzicija.webp'],
     imageCredit: 'Foto: Jerzy Opioła, Wikimedia Commons (CC BY-SA 4.0)',
     seoTitle: 'Forzicija – prodaja sadnica, cena na upit',
     metaDescription: 'Forzicija – prodaja sadnica, jedan od najranijih prolećnih žbunova sa žutim cvetovima. Cena na upit, dostava širom Srbije.',
@@ -1832,7 +1832,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 90, slug: 'biserak', name: 'Biserak', latinName: 'Symphoricarpos albus', category: 'siblje', categories: ['siblje'],
-    price: 0, showPrice: false, image: '/images/biserak.jpg', images: ['/images/biserak.jpg'],
+    price: 0, showPrice: false, image: '/images/biserak.webp', images: ['/images/biserak.webp'],
     imageCredit: 'Foto: H. Zell, Wikimedia Commons (CC BY-SA 3.0)',
     seoTitle: 'Biserak – prodaja sadnica, cena na upit',
     metaDescription: 'Biserak – prodaja sadnica, žbun sa belim bobicama koje ostaju do zime. Cena na upit, dostava širom Srbije.',
@@ -1843,7 +1843,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 91, slug: 'ilex', name: 'Ilex', latinName: 'Ilex aquifolium', category: 'siblje', categories: ['siblje'],
-    price: 0, showPrice: false, image: '/images/ilex.jpg', images: ['/images/ilex.jpg'],
+    price: 0, showPrice: false, image: '/images/ilex.webp', images: ['/images/ilex.webp'],
     imageCredit: 'Foto: Jürgen Howaldt, Wikimedia Commons (CC BY-SA 2.0 de)',
     seoTitle: 'Ilex – prodaja sadnica, cena na upit',
     metaDescription: 'Ilex (božikovina) – prodaja sadnica, zimzeleni žbun sa bodljikavim listovima i crvenim bobicama. Cena na upit, dostava širom Srbije.',
@@ -1854,7 +1854,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 92, slug: 'lavanda', relatedBlogSlug: 'lavanda-sadnja-nega-rezidba', name: 'Lavanda', latinName: 'Lavandula angustifolia', category: 'perene', categories: ['perene'],
-    price: 0, showPrice: false, image: '/images/lavanda.jpg', images: ['/images/lavanda.jpg'],
+    price: 0, showPrice: false, image: '/images/lavanda.webp', images: ['/images/lavanda.webp'],
     imageCredit: 'Foto: D2swirl, Wikimedia Commons (CC BY-SA 4.0)',
     seoTitle: 'Lavanda – prodaja sadnica, cena na upit',
     metaDescription: 'Lavanda – prodaja sadnica, mirisna mediteranska perena za bordure i kamenjare. Cena na upit, dostava širom Srbije.',
@@ -1865,7 +1865,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 93, slug: 'viola', name: 'Viola', latinName: 'Viola × wittrockiana', category: 'perene', categories: ['perene'],
-    price: 0, showPrice: false, image: '/images/viola.jpg', images: ['/images/viola.jpg'],
+    price: 0, showPrice: false, image: '/images/viola.webp', images: ['/images/viola.webp'],
     imageCredit: 'Foto: Jörg Hempel, Wikimedia Commons (CC BY-SA 2.0 de)',
     seoTitle: 'Viola – prodaja sadnica, cena na upit',
     metaDescription: 'Viola – prodaja sadnica, niska sezonska perena za rane prolećne i jesenje boje. Cena na upit, dostava širom Srbije.',
@@ -1876,7 +1876,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 94, slug: 'muskatla', name: 'Muškatla', latinName: 'Pelargonium sp.', category: 'perene', categories: ['perene'],
-    price: 0, showPrice: false, image: '/images/muskatla.jpg', images: ['/images/muskatla.jpg'],
+    price: 0, showPrice: false, image: '/images/muskatla.webp', images: ['/images/muskatla.webp'],
     imageCredit: 'Foto: Andrew massyn, Wikimedia Commons (CC BY-SA 3.0)',
     seoTitle: 'Muškatla – prodaja sadnica, cena na upit',
     metaDescription: 'Muškatla – prodaja sadnica, klasična balkonska biljka sa neprekidnim letnjim cvetanjem. Cena na upit, dostava širom Srbije.',
@@ -1887,7 +1887,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 95, slug: 'santolina', name: 'Santolina', latinName: 'Santolina chamaecyparissus', category: 'perene', categories: ['perene'],
-    price: 0, showPrice: false, image: '/images/santolina.jpg', images: ['/images/santolina.jpg'],
+    price: 0, showPrice: false, image: '/images/santolina.webp', images: ['/images/santolina.webp'],
     imageCredit: 'Foto: Stan Shebs, Wikimedia Commons (CC BY-SA 3.0)',
     seoTitle: 'Santolina – prodaja sadnica, cena na upit',
     metaDescription: 'Santolina – prodaja sadnica, aromatična sivo-srebrna perena za niske bordure. Cena na upit, dostava širom Srbije.',
@@ -1898,7 +1898,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 96, slug: 'geranium', name: 'Geranium', latinName: 'Geranium sp.', category: 'perene', categories: ['perene'],
-    price: 0, showPrice: false, image: '/images/geranium.jpg', images: ['/images/geranium.jpg'],
+    price: 0, showPrice: false, image: '/images/geranium.webp', images: ['/images/geranium.webp'],
     imageCredit: 'Foto: Alvesgaspar, Wikimedia Commons (CC BY-SA 3.0)',
     seoTitle: 'Geranium – prodaja sadnica, cena na upit',
     metaDescription: 'Geranium (zdravac) – prodaja sadnica, otporna višegodišnja perena za bordure. Cena na upit, dostava širom Srbije.',
@@ -1909,7 +1909,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 97, slug: 'imperata-red-baron', name: "Imperata 'Red Baron'", latinName: 'Imperata cylindrica \'Red Baron\'', category: 'perene', categories: ['perene'],
-    price: 0, showPrice: false, image: '/images/imperata-red-baron.jpg', images: ['/images/imperata-red-baron.jpg'],
+    price: 0, showPrice: false, image: '/images/imperata-red-baron.webp', images: ['/images/imperata-red-baron.webp'],
     imageCredit: 'Foto: Keisotyo, Wikimedia Commons (CC BY-SA 3.0)',
     seoTitle: "Imperata 'Red Baron' – prodaja sadnica, cena na upit",
     metaDescription: "Imperata 'Red Baron' – prodaja sadnica, ukrasna trava sa krvavocrvenim vrhovima. Cena na upit, dostava širom Srbije.",
@@ -1920,7 +1920,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 98, slug: 'visterija', relatedBlogSlug: 'visterija-sadnja-nega-cvetanje-pergola', name: 'Visterija', latinName: 'Wisteria sinensis', category: 'siblje', categories: ['siblje'],
-    price: 0, showPrice: false, image: '/images/visterija.jpg', images: ['/images/visterija.jpg'],
+    price: 0, showPrice: false, image: '/images/visterija.webp', images: ['/images/visterija.webp'],
     imageCredit: 'Foto: Schnobby, Wikimedia Commons (CC BY-SA 3.0)',
     seoTitle: 'Visterija – prodaja sadnica, cena na upit',
     metaDescription: 'Visterija – prodaja sadnica, snažna puzavica sa mirisnim ljubičastim cvetnim grozdovima za pergole i ograde. Cena na upit, dostava širom Srbije.',
@@ -1931,7 +1931,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 99, slug: 'stipa', name: 'Stipa', latinName: 'Stipa tenuissima', category: 'perene', categories: ['perene'],
-    price: 0, showPrice: false, image: '/images/stipa.jpg', images: ['/images/stipa.jpg'],
+    price: 0, showPrice: false, image: '/images/stipa.webp', images: ['/images/stipa.webp'],
     imageCredit: 'Foto: Forest and Kim Starr, Wikimedia Commons (CC BY 3.0 US)',
     seoTitle: 'Stipa – prodaja sadnica, cena na upit',
     metaDescription: 'Stipa – prodaja sadnica, nežna ukrasna trava sa finim perastim vlatima za svaku baštu. Cena na upit, dostava širom Srbije.',
@@ -1942,7 +1942,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 100, slug: 'loptasta-tuja', relatedBlogSlug: 'tuja-smaragd-sadnja-i-nega', name: 'Loptasta tuja', latinName: 'Thuja occidentalis \'Danica\'', category: 'cetinari', categories: ['cetinari'],
-    price: 0, showPrice: false, image: '/images/loptasta-tuja.jpg', images: ['/images/loptasta-tuja.jpg'],
+    price: 0, showPrice: false, image: '/images/loptasta-tuja.webp', images: ['/images/loptasta-tuja.webp'],
     imageCredit: 'Foto: Agnieszka Kwiecień, Nova, Wikimedia Commons (CC BY-SA 4.0)',
     seoTitle: 'Loptasta tuja – prodaja sadnica, cena na upit',
     metaDescription: 'Loptasta tuja – prodaja sadnica, kompaktna tuja prirodno loptastog oblika za ivičenje i akcente. Cena na upit, dostava širom Srbije.',
@@ -1953,7 +1953,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 101, slug: 'galiardija', name: 'Galiardija', latinName: 'Gaillardia × grandiflora', category: 'perene', categories: ['perene'],
-    price: 0, showPrice: false, image: '/images/galiardija.jpg', images: ['/images/galiardija.jpg'],
+    price: 0, showPrice: false, image: '/images/galiardija.webp', images: ['/images/galiardija.webp'],
     imageCredit: 'Foto: Matt Lavin, Wikimedia Commons (CC BY-SA 2.0)',
     seoTitle: 'Galiardija – prodaja sadnica, cena na upit',
     metaDescription: 'Galiardija – prodaja sadnica, dugo cvetajuća perena crveno-žutih cvetova za sunčane rabate. Cena na upit, dostava širom Srbije.',
@@ -1964,7 +1964,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 102, slug: 'zebrina', name: 'Zebrina', latinName: 'Miscanthus sinensis \'Zebrinus\'', category: 'perene', categories: ['perene'],
-    price: 0, showPrice: false, image: '/images/zebrina.jpg', images: ['/images/zebrina.jpg'],
+    price: 0, showPrice: false, image: '/images/zebrina.webp', images: ['/images/zebrina.webp'],
     imageCredit: 'Foto: Daderot, Wikimedia Commons (CC0)',
     seoTitle: 'Zebrina – prodaja sadnica, cena na upit',
     metaDescription: 'Zebrina – prodaja sadnica, ukrasna trava sa žutim prugama na listu za upečatljiv akcenat. Cena na upit, dostava širom Srbije.',
@@ -1975,7 +1975,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 103, slug: 'mishantus', name: 'Mishantus', latinName: 'Miscanthus sinensis', category: 'perene', categories: ['perene'],
-    price: 0, showPrice: false, image: '/images/mishantus.jpg', images: ['/images/mishantus.jpg'],
+    price: 0, showPrice: false, image: '/images/mishantus.webp', images: ['/images/mishantus.webp'],
     imageCredit: 'Foto: Daderot, Wikimedia Commons (CC0 1.0)',
     seoTitle: 'Mishantus – prodaja sadnica, cena na upit',
     metaDescription: 'Mishantus – prodaja sadnica, visoka ukrasna trava sa srebrnastim perjanicama u jesen. Cena na upit, dostava širom Srbije.',
@@ -1986,7 +1986,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 104, slug: 'ruzmarin', relatedBlogSlug: 'ruzmarin-sadnja-nega-prezimljavanje', name: 'Ruzmarin', latinName: 'Rosmarinus officinalis', category: 'mediteranske', categories: ['mediteranske'],
-    price: 0, showPrice: false, image: '/images/ruzmarin.jpg', images: ['/images/ruzmarin.jpg'],
+    price: 0, showPrice: false, image: '/images/ruzmarin.webp', images: ['/images/ruzmarin.webp'],
     imageCredit: 'Foto: Fausta Samaritani, Wikimedia Commons (CC BY-SA 4.0)',
     seoTitle: 'Ruzmarin – prodaja sadnica, cena na upit',
     metaDescription: 'Ruzmarin – prodaja sadnica, mirisno mediteransko zimzeleno šiblje, dekorativno i kulinarsko. Cena na upit, dostava širom Srbije.',
@@ -1997,7 +1997,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 105, slug: 'plava-jela', relatedBlogSlug: 'plava-jela-sadnja-nega', name: 'Plava jela', latinName: 'Abies concolor', category: 'cetinari', categories: ['cetinari'],
-    price: 0, showPrice: false, image: '/images/plava-jela.jpg', images: ['/images/plava-jela.jpg'],
+    price: 0, showPrice: false, image: '/images/plava-jela.webp', images: ['/images/plava-jela.webp'],
     imageCredit: 'Foto: Crusier, Wikimedia Commons (CC BY 3.0)',
     seoTitle: 'Plava jela – prodaja sadnica, cena na upit',
     metaDescription: 'Plava jela – prodaja sadnica, impozantan četinar srebrnasto-plavih iglica, i novogodišnja jelka. Cena na upit, dostava širom Srbije.',
@@ -2008,7 +2008,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 106, slug: 'arizonski-cempres', relatedBlogSlug: 'arizonski-cempres-sadnja-nega-ziva-ograda', name: 'Arizonski čempres', latinName: 'Cupressus arizonica', category: 'cetinari', categories: ['cetinari', 'ziva-ograda'],
-    price: 0, showPrice: false, image: '/images/arizonski-cempres.jpg', images: ['/images/arizonski-cempres.jpg'],
+    price: 0, showPrice: false, image: '/images/arizonski-cempres.webp', images: ['/images/arizonski-cempres.webp'],
     imageCredit: 'Foto: Chris M, Wikimedia Commons (CC BY 2.0)',
     seoTitle: 'Arizonski čempres – prodaja sadnica, cena na upit',
     metaDescription: 'Arizonski čempres – prodaja sadnica, brzorastući četinar sivkasto-plavih iglica, odličan za živu ogradu. Cena na upit, dostava širom Srbije.',
@@ -2019,7 +2019,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 107, slug: 'evonimus', name: 'Evonimus', latinName: 'Euonymus japonicus', category: 'siblje', categories: ['siblje', 'ziva-ograda'],
-    price: 0, showPrice: false, image: '/images/evonimus.jpg', images: ['/images/evonimus.jpg'],
+    price: 0, showPrice: false, image: '/images/evonimus.webp', images: ['/images/evonimus.webp'],
     imageCredit: 'Foto: Javier Martin, Wikimedia Commons (Public domain)',
     seoTitle: 'Evonimus – prodaja sadnica, cena na upit',
     metaDescription: 'Evonimus – prodaja sadnica, gusto zimzeleno šiblje za niske žive ograde i bordure. Cena na upit, dostava širom Srbije.',
@@ -2030,7 +2030,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 108, slug: 'lejlandi-spirala', relatedBlogSlug: 'lejlandi-sadnja-i-nega', name: 'Lejlandi spirala', latinName: 'Cupressus × leylandii', category: 'cetinari', categories: ['cetinari'],
-    price: 0, showPrice: false, image: '/images/lejlandispirala.jpeg', images: ['/images/lejlandispirala.jpeg'],
+    price: 0, showPrice: false, image: '/images/lejlandispirala.webp', images: ['/images/lejlandispirala.webp'],
     seoTitle: 'Lejlandi spirala – prodaja sadnica, cena na upit',
     metaDescription: 'Lejlandi spirala – prodaja sadnica, brzorastući četinar formiran u dekorativni spiralni oblik. Cena na upit, dostava širom Srbije.',
     description: 'Isti brzorastući lejlandi četinar, ali ručno formiran u elegantan spiralni oblik — upečatljiv dekorativni akcenat za ulaz ili terasu.',
@@ -2040,7 +2040,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 109, slug: 'arizonski-cempres-spirala', relatedBlogSlug: 'arizonski-cempres-sadnja-nega-ziva-ograda', name: 'Arizonski čempres spirala', latinName: 'Cupressus arizonica', category: 'cetinari', categories: ['cetinari'],
-    price: 0, showPrice: false, image: '/images/arizonski-cempres-spirala.jpg', images: ['/images/arizonski-cempres-spirala.jpg'],
+    price: 0, showPrice: false, image: '/images/arizonski-cempres-spirala.webp', images: ['/images/arizonski-cempres-spirala.webp'],
     imageCredit: 'Foto: Paul F. Kisak, Wikimedia Commons (CC BY-SA 4.0)',
     seoTitle: 'Arizonski čempres spirala – prodaja sadnica, cena na upit',
     metaDescription: 'Arizonski čempres spirala – prodaja sadnica, dekorativno formiran četinar u spiralni oblik. Cena na upit, dostava širom Srbije.',
@@ -2051,7 +2051,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 110, slug: 'pom-pom', relatedBlogSlug: 'pom-pom-siblje-oblikovanje-nega', name: 'Pom pom', category: 'siblje', categories: ['siblje'],
-    price: 0, showPrice: false, image: '/images/pom-pom.jpg', images: ['/images/pom-pom.jpg'],
+    price: 0, showPrice: false, image: '/images/pom-pom.webp', images: ['/images/pom-pom.webp'],
     imageCredit: 'Foto: Radler59, Wikimedia Commons (CC BY-SA 4.0)',
     seoTitle: 'Pom pom – prodaja sadnica, cena na upit',
     metaDescription: 'Pom pom – prodaja sadnica, šiblje orezano u prepoznatljiv pom pom oblik za moderno dvorište. Cena na upit, dostava širom Srbije.',
@@ -2062,7 +2062,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 111, slug: 'nandina', name: 'Nandina', latinName: 'Nandina domestica', category: 'siblje', categories: ['siblje'],
-    price: 0, showPrice: false, image: '/images/nandina.jpg', images: ['/images/nandina.jpg'],
+    price: 0, showPrice: false, image: '/images/nandina.webp', images: ['/images/nandina.webp'],
     imageCredit: 'Foto: Dalgial, Wikimedia Commons (CC BY-SA 3.0)',
     seoTitle: 'Nandina – prodaja sadnica, cena na upit',
     metaDescription: 'Nandina – prodaja sadnica, šiblje sa crvenkastim listom i upečatljivim bobicama tokom zime. Cena na upit, dostava širom Srbije.',
@@ -2073,7 +2073,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 112, slug: 'vrba', relatedBlogSlug: 'vrba-placuca-sadnja-nega', name: 'Vrba', latinName: 'Salix babylonica', category: 'liscari', categories: ['liscari'],
-    price: 0, showPrice: false, image: '/images/vrba.jpg', images: ['/images/vrba.jpg'],
+    price: 0, showPrice: false, image: '/images/vrba.webp', images: ['/images/vrba.webp'],
     imageCredit: 'Foto: Ket, Wikimedia Commons (CC BY-SA 4.0)',
     seoTitle: 'Vrba – prodaja sadnica, cena na upit',
     metaDescription: 'Vrba – prodaja sadnica, žalosna vrba visećih grana za obale i veće travnjake. Cena na upit, dostava širom Srbije.',
@@ -2084,7 +2084,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 113, slug: 'dud', relatedBlogSlug: 'dud-sadnja-nega', name: 'Dud', latinName: 'Morus alba', category: 'liscari', categories: ['liscari'],
-    price: 0, showPrice: false, image: '/images/dud.jpg', images: ['/images/dud.jpg'],
+    price: 0, showPrice: false, image: '/images/dud.webp', images: ['/images/dud.webp'],
     imageCredit: 'Foto: Chhe, Wikimedia Commons (Public domain)',
     seoTitle: 'Dud – prodaja sadnica, cena na upit',
     metaDescription: 'Dud – prodaja sadnica, izdržljivo brzorastuće drvo za hlad i slatke plodove. Cena na upit, dostava širom Srbije.',
@@ -2095,7 +2095,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 114, slug: 'kedar', relatedBlogSlug: 'kedar-sadnja-nega-plavi-atlas-kedar', name: 'Kedar', latinName: 'Cedrus atlantica \'Glauca\'', category: 'cetinari', categories: ['cetinari'],
-    price: 0, showPrice: false, image: '/images/kedar.jpg', images: ['/images/kedar.jpg'],
+    price: 0, showPrice: false, image: '/images/kedar.webp', images: ['/images/kedar.webp'],
     imageCredit: 'Foto: Tangopaso, Wikimedia Commons (Public domain)',
     seoTitle: 'Kedar – prodaja sadnica, cena na upit',
     metaDescription: 'Kedar – prodaja sadnica, veličanstven četinar sa plavo-srebrnim iglicama za velika dvorišta. Cena na upit, dostava širom Srbije.',
@@ -2106,7 +2106,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 115, slug: 'stubasta-zlatna-tisa', relatedBlogSlug: 'tisa-sadnja-nega-ziva-ograda-vekovima', name: 'Stubasta zlatna tisa', latinName: 'Taxus baccata \'Standishii\'', category: 'cetinari', categories: ['cetinari'],
-    price: 0, showPrice: false, image: '/images/stubasta-zlatna-tisa.jpg', images: ['/images/stubasta-zlatna-tisa.jpg'],
+    price: 0, showPrice: false, image: '/images/stubasta-zlatna-tisa.webp', images: ['/images/stubasta-zlatna-tisa.webp'],
     imageCredit: 'Foto: Rudolphous, Wikimedia Commons (CC BY-SA 4.0)',
     seoTitle: 'Stubasta zlatna tisa – prodaja sadnica, cena na upit',
     metaDescription: 'Stubasta zlatna tisa – prodaja sadnica, uska tisa zlatnožutih iglica za vertikalne akcente. Cena na upit, dostava širom Srbije.',
@@ -2117,7 +2117,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 116, slug: 'lejlandi-tri-lopte', relatedBlogSlug: 'lejlandi-sadnja-i-nega', name: 'Lejlandi tri lopte', latinName: 'Cupressus × leylandii', category: 'cetinari', categories: ['cetinari'],
-    price: 0, showPrice: false, image: '/images/lejlanditrilopte.jpeg', images: ['/images/lejlanditrilopte.jpeg'],
+    price: 0, showPrice: false, image: '/images/lejlanditrilopte.webp', images: ['/images/lejlanditrilopte.webp'],
     seoTitle: 'Lejlandi tri lopte – prodaja sadnica, cena na upit',
     metaDescription: 'Lejlandi tri lopte – prodaja sadnica, dekorativno formiran četinar u obliku tri lopte na stablu. Cena na upit, dostava širom Srbije.',
     description: 'Lejlandi četinar ručno formiran u tri zaokružene lopte jedna iznad druge — stilizovan, skulpturalan akcenat za ulaz ili terasu.',
@@ -2127,7 +2127,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 117, slug: 'arizonski-cempres-na-stapu', relatedBlogSlug: 'arizonski-cempres-sadnja-nega-ziva-ograda', name: 'Arizonski čempres na štapu', latinName: 'Cupressus arizonica', category: 'cetinari', categories: ['cetinari'],
-    price: 0, showPrice: false, image: '/images/arizonanastapu.jpeg', images: ['/images/arizonanastapu.jpeg'],
+    price: 0, showPrice: false, image: '/images/arizonanastapu.webp', images: ['/images/arizonanastapu.webp'],
     seoTitle: 'Arizonski čempres na štapu – prodaja sadnica, cena na upit',
     metaDescription: 'Arizonski čempres na štapu – prodaja sadnica, stablašica sa loptastom krošnjom za simetrične zasade. Cena na upit, dostava širom Srbije.',
     description: 'Arizonski čempres formiran kao stablašica — gusta loptasta krošnja na visokom, golom stablu, elegantan akcenat za simetrične zasade uz ulaz.',
@@ -2137,7 +2137,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 118, slug: 'cikas-palma', relatedBlogSlug: 'cikas-palma-nega-saksija-prezimljavanje', name: 'Cikas palma', latinName: 'Cycas revoluta', category: 'mediteranske', categories: ['mediteranske'],
-    price: 0, showPrice: false, image: '/images/cikaspalma.jpeg', images: ['/images/cikaspalma.jpeg'],
+    price: 0, showPrice: false, image: '/images/cikaspalma.webp', images: ['/images/cikaspalma.webp'],
     seoTitle: 'Cikas palma – prodaja, cena na upit',
     metaDescription: 'Cikas palma – prodaja, egzotična biljka nalik palmi sa tamnozelenim perastim lišćem. Cena na upit, dostava širom Srbije.',
     description: 'Egzotična biljka nalik palmi, sa tamnozelenim, krutim perastim lišćem raspoređenim u prepoznatljivu rozetu — upečatljiv akcenat za terase i saksije.',
@@ -2147,7 +2147,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 119, slug: 'magnolija-zimzelena', relatedBlogSlug: 'magnolija-grandiflora-sadnja-i-nega', name: 'Magnolija zimzelena', latinName: 'Magnolia grandiflora', category: 'liscari', categories: ['liscari'],
-    price: 0, showPrice: false, image: '/images/magnoliazimzelena.jpeg', images: ['/images/magnoliazimzelena.jpeg'],
+    price: 0, showPrice: false, image: '/images/magnoliazimzelena.webp', images: ['/images/magnoliazimzelena.webp'],
     seoTitle: 'Magnolija zimzelena – prodaja sadnica, cena na upit',
     metaDescription: 'Magnolija zimzelena – prodaja sadnica, zimzelena magnolija sa krupnim mirisnim cvetovima. Cena na upit, dostava širom Srbije.',
     description: 'Zimzelena magnolija krupnih, sjajnih listova i mirisnih belih cvetova koji krase dvorište tokom cele godine.',
@@ -2157,7 +2157,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
   },
   {
     id: 120, slug: 'magnolija-listopadna', relatedBlogSlug: 'magnolija-soulangeana-sadnja-nega-cvetanje', name: 'Magnolija listopadna', latinName: 'Magnolia × soulangeana', category: 'liscari', categories: ['liscari'],
-    price: 0, showPrice: false, image: '/images/WhatsApp Image 2026-01-03 at 19.52.34.jpeg', images: ['/images/WhatsApp Image 2026-01-03 at 19.52.34.jpeg'],
+    price: 0, showPrice: false, image: '/images/WhatsApp Image 2026-01-03 at 19.52.34.webp', images: ['/images/WhatsApp Image 2026-01-03 at 19.52.34.webp'],
     seoTitle: 'Magnolija listopadna – prodaja sadnica, cena na upit',
     metaDescription: 'Magnolija listopadna – prodaja sadnica, listopadna magnolija sa krupnim prolećnim cvetovima nalik tulipanima. Cena na upit, dostava širom Srbije.',
     description: 'Listopadna magnolija koja se u ranom proleću, pre nego što joj se pojavi lišće, prekrije krupnim cvetovima nalik tulipanima — za razliku od zimzelene magnolije, u jesen gubi lišće.',

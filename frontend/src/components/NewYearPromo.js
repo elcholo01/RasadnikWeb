@@ -9,7 +9,7 @@ const TREES = [
   {
     slug: 'zelena-smrca',
     name: 'Zelena smrča',
-    image: '/images/zelena-smrca.jpg',
+    image: '/images/zelena-smrca.webp',
     badge: 'Klasična jelka',
     badgeClass: 'ny-badge-green',
     sizes: [
@@ -22,7 +22,7 @@ const TREES = [
   {
     slug: 'plava-smrca',
     name: 'Plava smrča',
-    image: '/images/WhatsApp Image 2026-01-04 at 19.50.56.jpeg',
+    image: '/images/WhatsApp Image 2026-01-04 at 19.50.56.webp',
     badge: 'Premium izbor',
     badgeClass: 'ny-badge-gold',
     sizes: [

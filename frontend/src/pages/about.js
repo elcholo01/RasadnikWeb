@@ -15,9 +15,9 @@ const About = () => {
         <meta property="og:title" content="O nama – Rasadnik Tilija" />
         <meta property="og:description" content="Rasadnik Tilija je porodična firma iz Pločice sa 15+ godina iskustva u uzgoju i prodaji sadnica. Kvalitetne biljke, stručni savet i dostava širom Srbije." />
         <meta property="og:url" content="https://rasadniktilija.rs/about" />
-        <meta property="og:image" content="https://rasadniktilija.rs/images/logo.png" />
+        <meta property="og:image" content="https://rasadniktilija.rs/images/logo.webp" />
         <meta name="twitter:card" content="summary" />
-        <meta name="twitter:image" content="https://rasadniktilija.rs/images/logo.png" />
+        <meta name="twitter:image" content="https://rasadniktilija.rs/images/logo.webp" />
       </Head>
       <div className="about-page" style={{ background: 'linear-gradient(135deg, #e0f2f1 0%, #f9fbe7 100%)', minHeight: '100vh' }}>
         <section className="hero-small">
@@ -30,7 +30,7 @@ const About = () => {
         <section className="section" style={{ background: '#fff', borderRadius: 18, boxShadow: '0 8px 32px rgba(44,62,80,0.08)', maxWidth: 1000, margin: '0 auto 48px auto', padding: '48px 40px', border: '1px solid rgba(46,125,50,0.1)' }}>
           <div className="container" style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 56, justifyContent: 'center' }}>
             <div style={{ flex: '1 1 280px', minWidth: 240, textAlign: 'center', padding: '20px' }}>
-              <img src="/images/logoeraser.png" alt="Logo Rasadnik Tilija" style={{ maxWidth: '280px', width: '100%', height: 'auto', display: 'block' }} />
+              <img src="/images/logoeraser.webp" alt="Logo Rasadnik Tilija" style={{ maxWidth: '280px', width: '100%', height: 'auto', display: 'block' }} />
             </div>
             <div style={{ flex: '2 1 380px', minWidth: 280, textAlign: 'center', padding: '0 20px' }}>
               <h2 style={{ color: '#2e7d32', fontWeight: 700, marginBottom: 24, fontSize: '2rem' }}>{t('about.ourStory')}</h2>

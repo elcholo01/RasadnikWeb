@@ -105,9 +105,9 @@ const VeleprodajaSadnica = () => {
         <meta property="og:title" content="Veleprodaja sadnica – B2B saradnja za firme | Rasadnik Tilija" />
         <meta property="og:description" content="Veleprodaja sadnica za garden centre, pejzažne arhitekte, hotele i investitore. Nabavka u većim količinama, dostava širom Srbije i sadnja na terenu." />
         <meta property="og:url" content="https://rasadniktilija.rs/veleprodaja-sadnica" />
-        <meta property="og:image" content="https://rasadniktilija.rs/images/logo.png" />
+        <meta property="og:image" content="https://rasadniktilija.rs/images/logo.webp" />
         <meta name="twitter:card" content="summary" />
-        <meta name="twitter:image" content="https://rasadniktilija.rs/images/logo.png" />
+        <meta name="twitter:image" content="https://rasadniktilija.rs/images/logo.webp" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
           '@context': 'https://schema.org',
           '@type': 'BreadcrumbList',
