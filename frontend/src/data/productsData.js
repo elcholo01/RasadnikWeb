@@ -10,6 +10,7 @@ export const products = [
     categories: ['cetinari', 'ziva-ograda'],
     price: 300,
     showPrice: true,
+    hedgeSpacingM: 0.6,
     image: '/images/tujavelika.jpeg',
     sizes: [
       { label: '0.5–0.7 m (kontejnerska)', price: 300 },
@@ -36,11 +37,16 @@ export const products = [
     richContent: `Thuja occidentalis 'Smaragd' odlikuje se uskim, piramidalnim rastom koji ne gubi formu ni bez redovnog rezanja, što je čini idealnom za graničnu sadnju. Sadi se u jesen (oktobar–novembar) ili rano proleće (mart–april), na razmaku 60–80 cm za gustu živu ogradu. Naraste do 4–5 metara i podnosi mraz do -25°C — savršeno za sve klimatske zone Srbije. Rasadnik Tilija, u Pločici kod Kovina, nudi je u svim visinama uz dostavu i sadnju širom Srbije.
 
 Na raspolaganju je čitav niz veličina — od manjih kontejnerskih sadnica (0,5–0,7 m) za budžetsku sadnju, do velikih formiranih primeraka (i preko 2,5 m) za trenutan efekat guste ograde. Naručivanje ide jednostavno telefonom ili preko kontakt forme — dogovaramo količinu, termin i, po želji, sadnju na terenu bilo gde u Srbiji.`,
+    extraContent: `<h3>Koju visinu izabrati</h3><p>Manje sadnice (0,5–0,7 m) su najekonomičnije rešenje ako imate strpljenja — ogradi treba 2-3 sezone da se potpuno sklopi. Za brži efekat birajte sadnice od 1,2 m naviše; primerci od 1,8 m i više već deluju kao gotov zid.</p><h3>Tuja ili nešto drugo?</h3><p>Ako vam je prioritet brzina rasta, <a href="/sadnice/lejlandi">lejlandi</a> naraste i do 100 cm godišnje naspram 20–35 cm kod tuje. Ako želite lišćarsku ogradu umesto četinarske, pogledajte <a href="/sadnice/lovor-visnja">lovor višnju</a> — širi, gušći žbun koji dobro podnosi i senku.</p>`,
     relatedBlogSlug: 'tuja-smaragd-sadnja-i-nega',
     productFaq: [
       { q: 'Koje veličine tuje smaragd su dostupne?', a: 'Nudimo tuju smaragd od manjih kontejnerskih sadnica (0,5–0,7 m) do velikih formiranih primeraka (2,7–3 m i više). Cena raste sa visinom — pogledajte tabelu cena iznad ili nas kontaktirajte za tačnu ponudu.' },
       { q: 'Da li vršite dostavu i sadnju?', a: 'Da, dostavljamo tuje širom Srbije i, po dogovoru, vršimo i profesionalnu sadnju na vašoj lokaciji.' },
       { q: 'Koliki je minimalni broj sadnica za porudžbinu?', a: 'Nema minimuma — prodajemo pojedinačne sadnice, ali i kompletne žive ograde od nekoliko stotina komada.' },
+      { q: 'Koliko tuja smaragd raste godišnje?', a: 'U proseku 20–35 cm godišnje, u zavisnosti od uslova zemljišta i zalivanja.' },
+      { q: 'Na kom razmaku treba saditi tuju smaragd?', a: 'Za gustu živu ogradu preporučujemo 60 cm između sadnica; za nešto rastresitiju ogradu razmak može ići i do 80 cm.' },
+      { q: 'Da li tuja smaragd podnosi orezivanje?', a: 'Da, iako zadržava urednu piramidalnu formu i bez rezanja. Lako orezivanje jednom godišnje dodatno pojačava gustinu.' },
+      { q: 'Koliko sadnica mi treba za ogradu dužine 20 metara?', a: 'Pri razmaku od 60 cm, to je oko 34 sadnice — pogledajte tabelu troškova žive ograde iznad za tačan proračun po visini.' },
     ],
     inStock: true,
     details: {
@@ -226,11 +232,16 @@ Na raspolaganju je čitav niz veličina — od manjih kontejnerskih sadnica (0,5
     metaDescription: 'Katalpa – prodaja sadnica, brzorastuće ukrasno drvo sa krupnim listovima i mirisnim belim cvetovima. Cena od 4.500 RSD, dostava širom Srbije.',
     description: 'Impresivno ukrasno drvo ogromnih srceolikih listova i mirisnih belih cvetova — pravi gust hlad već posle nekoliko sezona i unosi poseban šarm u svako dvorište.',
     richContent: `Catalpa bignonioides brzo raste — do 50 cm godišnje — i vremenom dostiže i do 4 metra visine, cvetajući bujno i mirisno tokom juna. Postoji i u formi na štapu (pendula), kompaktnoj dekoraciji idealnoj za manja dvorišta. Sadi se u proleće, na osunčanom mestu u plodnu zemlju. Rasadnik Tilija nudi katalpu u svim veličinama, uz dostavu i sadnju.`,
+    extraContent: `<h3>Koju formu izabrati</h3><p>Standardna katalpa izrasta u veliko drvo širine krošnje, idealno za hlad u većem dvorištu. Katalpa na štapu (forma pendula) ima kompaktnu, kupolastu krošnju i bolje se uklapa u manja dvorišta ili kao soliter pored terase.</p><h3>Katalpa ili nešto drugo?</h3><p>Ako tražite brže rastuće drvo za hlad, pogledajte <a href="/sadnice/crveni-hrast">crveni hrast</a>, koji takođe brzo raste i razvija impozantnu krošnju. Za jesenju promenu boje lišća umesto letnjeg cvetanja, pogledajte <a href="/sadnice/likvidambar">likvidambar</a>.</p>`,
     relatedBlogSlug: 'katalpa-sadnja-i-nega',
     productFaq: [
       { q: 'Koje forme katalpe su dostupne?', a: 'Nudimo standardnu katalpu (drvo do 4 m) i katalpu na štapu (formu pendula) sa kompaktnom, kupolastom krošnjom za manja dvorišta.' },
       { q: 'Kolika je cena katalpe?', a: 'Cena počinje od 4.500 RSD, u zavisnosti od veličine i forme sadnice.' },
       { q: 'Da li vršite dostavu i sadnju?', a: 'Da, dostavljamo i, po dogovoru, sadimo katalpu na vašoj lokaciji širom Srbije.' },
+      { q: 'Koliko brzo katalpa raste?', a: 'Brzo za listopadno drvo — i do 50 cm godišnje u povoljnim uslovima.' },
+      { q: 'Kada katalpa cveta?', a: 'Tokom juna, kada se pokriva krupnim, mirisnim belim cvetovima u grozdovima.' },
+      { q: 'Da li je katalpa pogodna za manje dvorište?', a: 'Standardna forma traži više prostora zbog široke krošnje, ali katalpa na štapu (forma pendula) ima kompaktnu krošnju i lako se uklapa i u manje dvorište.' },
+      { q: 'Da li koren katalpe ugrožava temelje ili instalacije?', a: 'Preporučujemo sadnju na razumnoj udaljenosti od objekata i instalacija, kao i kod svakog drveta srednje do velike veličine.' },
     ],
     inStock: true,
     details: {
@@ -283,6 +294,7 @@ Na raspolaganju je čitav niz veličina — od manjih kontejnerskih sadnica (0,5
     categories: ['liscari', 'ziva-ograda'],
     price: 400,
     showPrice: true,
+    hedgeSpacingM: 0.65,
     image: '/images/lovorvisnja.jpeg',
     sizes: [
       { label: '40–80 cm (kontejnerska)', price: 400 },
@@ -304,11 +316,16 @@ Na raspolaganju je čitav niz veličina — od manjih kontejnerskih sadnica (0,5
     richContent: `Prunus laurocerasus, u narodu poznat kao lovor višnja, najtraženija je biljka za guste žive ograde u Srbiji. Raste brzo — 40 do 60 cm godišnje — i lako se oblikuje rezanjem dva puta godišnje. Sadi se na razmaku 50–80 cm, u proleće ili jesen, i podnosi mraz do -20°C, gradske uslove, zagađenje i senku podjednako dobro. U poređenju sa tujom, nudi širi i gušći žbun sa sjajnim, tamnozelenim lišćem.
 
 Sadnice su dostupne od 30 cm do 2 metra visine — birate između pristupačnije opcije za strpljiviju sadnju ili krupnijih primeraka za trenutan efekat guste ograde. Za porudžbinu nas kontaktirajte telefonom ili preko sajta: dogovaramo količinu prema dužini ograde, termin sadnje i dostavu bilo gde u Srbiji, uz mogućnost profesionalne sadnje na terenu.`,
+    extraContent: `<h3>Koju visinu izabrati</h3><p>Manje sadnice (40–80 cm) su najpristupačnije, ali ogradi treba 2-3 sezone da se sklopi. Busenovi od 80–120 cm daju gustu ogradu već prve sezone, dok primerci od 1,5–2 m pružaju gotovo odmah punu privatnost.</p><h3>Lovor višnja ili nešto drugo?</h3><p>Ako tražite brže rastuću, četinarsku ogradu, pogledajte <a href="/sadnice/lejlandi">lejlandi</a> — naraste i do 100 cm godišnje. Za nižu, formalniju ogradu sa upečatljivo crvenim mladim lišćem, pogledajte <a href="/sadnice/fotinija-red-robin">fotiniju Red Robin</a>.</p>`,
     relatedBlogSlug: 'lovor-visnja-sadnja-i-nega',
     productFaq: [
       { q: 'Koje veličine lovor višnje su dostupne?', a: 'Sadnice su dostupne od 30 cm do 2 metra visine, u zavisnosti od trenutne ponude u rasadniku.' },
       { q: 'Da li vršite dostavu i sadnju širom Srbije?', a: 'Da, organizujemo dostavu i, po želji, sadnju na terenu na bilo kojoj lokaciji u Srbiji.' },
       { q: 'Kako da naručim veću količinu za kompletnu živu ogradu?', a: 'Pozovite nas ili pošaljite upit preko kontakt forme sa dužinom vaše ograde — predložićemo tačan broj sadnica i cenu.' },
+      { q: 'Koliko lovor višnja raste godišnje?', a: 'Brzo — u proseku 40 do 60 cm godišnje, uz redovno zalivanje prve dve sezone nakon sadnje.' },
+      { q: 'Na kom razmaku treba saditi lovor višnju?', a: 'Za gustu živu ogradu preporučujemo 50–80 cm između sadnica, zavisno od toga koliko brzo želite da se ograda sklopi.' },
+      { q: 'Da li lovor višnja podnosi senku?', a: 'Da, bolje od većine zimzelenih žbunova za živu ogradu — dobro raste i na delimično osenčenim mestima.' },
+      { q: 'Koliko sadnica mi treba za ogradu dužine 20 metara?', a: 'Pri razmaku od 65 cm, to je oko 31 sadnica — pogledajte tabelu troškova žive ograde iznad za tačan proračun po visini.' },
     ],
     inStock: true,
     details: {
@@ -329,6 +346,7 @@ Sadnice su dostupne od 30 cm do 2 metra visine — birate između pristupačnije
     categories: ['liscari', 'ziva-ograda'],
     price: 200,
     showPrice: true,
+    hedgeSpacingM: 0.6,
     sizes: [
       { label: '30 cm (kontejnerska)', price: 200 },
       { label: '40–60 cm (kontejnerska)', price: 400 },
@@ -350,11 +368,16 @@ Sadnice su dostupne od 30 cm do 2 metra visine — birate između pristupačnije
     richContent: `Photinia × fraseri 'Red Robin' raste 30 do 50 cm godišnje i lako se oblikuje, formirajući živu ogradu visine 1–2 metra. Sadi se u proleće ili jesen i podnosi mraz do -15°C. U Rasadniku Tilija dostupna je uz dostavu i sadnju na celoj teritoriji Srbije.
 
 Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u više veličina — cena zavisi od visine, javite nam se za trenutnu ponudu i dostupnost. Naručivanje ide jednostavno preko telefona ili kontakt forme, a organizujemo dostavu i sadnju na terenu širom Srbije.`,
+    extraContent: `<h3>Koju visinu izabrati</h3><p>Sadnice od 30–40 cm su najpristupačnije za nižu, formalnu ogradu, dok busenovi od 1,5–2 m daju gotovo trenutnu privatnost uz veću početnu investiciju.</p><h3>Fotinija ili nešto drugo?</h3><p>Za veću otpornost na mraz i širi, gušći žbun pogledajte <a href="/sadnice/lovor-visnja">lovor višnju</a>. Za najbržu moguću ogradu, četinarski <a href="/sadnice/lejlandi">lejlandi</a> raste i do 100 cm godišnje.</p>`,
     relatedBlogSlug: 'fotinija-red-robin-sadnja-i-nega',
     productFaq: [
       { q: 'Koje veličine fotinije Red Robin su dostupne?', a: 'Nudimo sadnice u više veličina, u zavisnosti od trenutne ponude — javite nam se za tačnu dostupnost i cenu.' },
       { q: 'Da li nudite i fotiniju na štapu (soliter formu)?', a: 'Da, pored standardne žbunaste forme za živu ogradu, dostupna je i fotinija na štapu kao efektan soliter za dvorište.' },
       { q: 'Da li vršite dostavu i sadnju?', a: 'Da, dostavljamo i, po dogovoru, sadimo fotiniju na vašoj lokaciji širom Srbije.' },
+      { q: 'Koliko fotinija Red Robin raste godišnje?', a: 'U proseku 30 do 50 cm godišnje, uz najintenzivniji rast u proleće kada izbacuje karakteristične crvene mlade listove.' },
+      { q: 'Na kom razmaku treba saditi fotiniju za živu ogradu?', a: 'Za gustu ogradu preporučujemo oko 60 cm između sadnica.' },
+      { q: 'Zašto fotinija gubi crvenu boju lišća?', a: 'Crvena boja je karakteristika mladih, svežih izbojaka — starije lišće prirodno prelazi u tamnozelenu. Redovno orezivanje podstiče nove crvene izbojke tokom cele sezone.' },
+      { q: 'Koliko sadnica mi treba za ogradu dužine 20 metara?', a: 'Pri razmaku od 60 cm, to je oko 34 sadnice — pogledajte tabelu troškova žive ograde iznad za tačan proračun po visini.' },
     ],
     inStock: true,
     details: {
@@ -1067,6 +1090,7 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
     categories: ['cetinari', 'ziva-ograda'],
     price: 500,
     showPrice: true,
+    hedgeSpacingM: 0.7,
     sizes: [
       { label: '50 cm', price: 500 },
       { label: '1.2–1.3 m', price: 1500 },
@@ -1087,11 +1111,16 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
     richContent: `Cupressus × leylandii, hibridni čempres poznat kao lejlandi, naraste i do 60–100 cm godišnje, formirajući kompaktnu zidanu ogradu već posle nekoliko sezona. Odlično zaklanja od pogleda, buke i vetra. Sadi se na razmaku 60–80 cm, u proleće ili jesen, i podnosi mraz do -20°C. Oblikuje se rezanjem jednom godišnje. Rasadnik Tilija nudi ga u svim visinama, uz dostavu i sadnju širom Srbije.
 
 Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i praćenje brzog rasta, do krupnijih primeraka za gotovo trenutnu privatnost. Cena zavisi od visine, javite nam se za ponudu. Naručivanje ide jednostavno telefonom ili preko kontakt forme na sajtu, a organizujemo dostavu i sadnju na terenu širom Srbije.`,
+    extraContent: `<h3>Koju visinu izabrati</h3><p>Sadnice od 50 cm su najekonomičnije i prate brz rast lejlandija, dok primerci od 2 m i više daju gotovo trenutnu privatnost, uz veću početnu investiciju.</p><h3>Lejlandi ili nešto drugo?</h3><p>Ako vam brzina rasta nije prioritet i želite manje održavanja, pogledajte <a href="/sadnice/tuja-smaragd">tuju smaragd</a>. Za lišćarsku alternativu sa gušćim, širim žbunom, pogledajte <a href="/sadnice/lovor-visnja">lovor višnju</a>.</p>`,
     relatedBlogSlug: 'lejlandi-sadnja-i-nega',
     productFaq: [
       { q: 'Koje veličine lejlandija su dostupne?', a: 'Nudimo lejlandi u više visina, od mlađih sadnica do krupnijih primeraka za brz efekat. Cena zavisi od visine — javite nam se za ponudu.' },
       { q: 'Koliko sadnica mi treba za moju ogradu?', a: 'Zavisi od željene gustine — pošaljite nam dužinu ograde i predložićemo tačan broj sadnica i razmak.' },
       { q: 'Da li vršite dostavu i sadnju?', a: 'Da, dostavljamo i, po dogovoru, vršimo sadnju na terenu širom Srbije.' },
+      { q: 'Koliko lejlandi raste godišnje?', a: 'Vrlo brzo — 60 do 100 cm godišnje, što ga čini najbržim izborom za živu ogradu u našoj ponudi.' },
+      { q: 'Na kom razmaku treba saditi lejlandi?', a: 'Za gustu ogradu preporučujemo 60–80 cm između sadnica.' },
+      { q: 'Da li lejlandi zahteva često orezivanje?', a: 'Zbog brzog rasta, orezivanje jednom godišnje je dovoljno da zadrži željenu visinu i gustinu ograde.' },
+      { q: 'Koliko sadnica mi treba za ogradu dužine 20 metara?', a: 'Pri razmaku od 70 cm, to je oko 29 sadnica — pogledajte tabelu troškova žive ograde iznad za tačan proračun po visini.' },
     ],
     inStock: true,
     details: {

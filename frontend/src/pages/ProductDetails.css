@@ -415,6 +415,80 @@
   color: #333;
 }
 
+/* Hedge cost table */
+.hedge-cost-section {
+  margin: 28px 0;
+}
+
+.hedge-cost-section h3 {
+  margin: 0 0 8px 0;
+}
+
+.hedge-cost-note {
+  font-size: 0.88rem;
+  color: #666;
+  margin: 0 0 12px 0;
+}
+
+.hedge-cost-section .table-wrapper {
+  overflow-x: auto;
+  border-radius: 10px;
+  border: 1px solid #e8f5e9;
+}
+
+.hedge-cost-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.hedge-cost-table th,
+.hedge-cost-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+  font-variant-numeric: tabular-nums;
+}
+
+.hedge-cost-table th {
+  color: #2e7d32;
+  font-weight: 600;
+  background: #f0f7f0;
+  white-space: nowrap;
+}
+
+.hedge-cost-table tr:nth-child(even) td {
+  background: #fafafa;
+}
+
+.hedge-cost-table tr:last-child th,
+.hedge-cost-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Extra SEO content (height guidance, alternatives) */
+.product-extra-content {
+  margin: 28px 0;
+  color: #444;
+  font-size: 0.97rem;
+  line-height: 1.7;
+}
+
+.product-extra-content h3 {
+  margin: 0 0 8px 0;
+  color: #1b5e20;
+}
+
+.product-extra-content p {
+  margin: 0 0 14px 0;
+}
+
+.product-extra-content a {
+  color: #2e7d32;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
 /* Trust badges */
 .trust-badges {
   display: flex;

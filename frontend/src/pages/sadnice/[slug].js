@@ -68,6 +68,20 @@ const ProductDetails = ({ product }) => {
     ))
     .slice(0, 4);
   const faq = product.productFaq || DEFAULT_ORDER_FAQ;
+  const hedgeCostRows = (product.hedgeSpacingM && product.sizes) ? (() => {
+    const pricedSizes = product.sizes.filter(s => s.price);
+    const sampleSizes = pricedSizes.length > 3
+      ? [pricedSizes[0], pricedSizes[Math.floor((pricedSizes.length - 1) / 2)], pricedSizes[pricedSizes.length - 1]]
+      : pricedSizes;
+    return [10, 20, 50].map(length => {
+      const plantCount = Math.ceil(length / product.hedgeSpacingM);
+      return {
+        length,
+        plantCount,
+        costs: sampleSizes.map(s => ({ label: s.label, total: plantCount * s.price }))
+      };
+    });
+  })() : null;
   const productImages = product.images && product.images.length > 0 ? product.images : [product.image];
   const priceText = product.showPrice ? ` | Cena od ${product.price.toLocaleString()} RSD` : '';
   const descAlreadyHasName = product.description.toLowerCase().startsWith(product.name.toLowerCase());
@@ -350,6 +364,43 @@ const ProductDetails = ({ product }) => {
                   </table>
                 </div>
               </div>
+            )}
+
+            {hedgeCostRows && (
+              <div className="hedge-cost-section">
+                <h3>Koliko košta živa ograda od {product.name.toLowerCase()}</h3>
+                <p className="hedge-cost-note">
+                  Proračun je okvirni, na razmaku od {Math.round(product.hedgeSpacingM * 100)} cm između sadnica — broj sadnica je zaokružen naviše (dužina ograde podeljena razmakom). Cena dostave i sadnje nije uračunata.
+                </p>
+                <div className="table-wrapper">
+                  <table className="hedge-cost-table">
+                    <thead>
+                      <tr>
+                        <th>Dužina ograde</th>
+                        <th>Broj sadnica</th>
+                        {hedgeCostRows[0].costs.map((c, i) => (
+                          <th key={i}>{c.label}</th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {hedgeCostRows.map((row, i) => (
+                        <tr key={i}>
+                          <td>{row.length} m</td>
+                          <td>{row.plantCount} kom</td>
+                          {row.costs.map((c, j) => (
+                            <td key={j}>{c.total.toLocaleString()} RSD</td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            )}
+
+            {product.extraContent && (
+              <div className="product-extra-content" dangerouslySetInnerHTML={{ __html: product.extraContent }} />
             )}
 
             <div className="product-faq">
