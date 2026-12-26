@@ -116,7 +116,75 @@ protiv Google-ovih smernica i rizikuje penalizaciju). Ako uvedeš recenzije na
 sajt (npr. prikaz par komentara kupaca na strani proizvoda), javi mi — tada
 može i odgovarajuća structured data.
 
-## 5. Slike preko 150 KB (Korak 6 — još nije urađeno)
+## 5. Slike — Korak 6 urađen, 51 slika ipak ostaje preko 150 KB
 
-Korak 6 (optimizacija slika) tek sledi — lista svih slika preko 150 KB biće
-dodata ovde pre nego što se bilo šta konvertuje/zameni.
+Sve slike preko 150 KB (167 ukupno) konvertovane su u WebP, sa smanjenjem sa
+111 MB na 27 MB (-76%). Originali (jpg/jpeg/png) nisu obrisani.
+
+Za 51 sliku nisam uspeo da stignem ispod 150 KB bez vidljivog gubitka
+kvaliteta (detaljne fotografije bilja koje se slabo kompresuju) — ostavljene
+su na širini oko 1000px i kvalitetu 68%, i dalje znatno manje nego original,
+ali iznad cilja od 150 KB:
+
+- taxus.webp (557 KB, bilo 792 KB)
+- stubasta-zlatna-tisa.webp (492 KB, bilo 702 KB)
+- simsir.webp (454 KB, bilo 585 KB)
+- cvetajuci-jasen.webp (449 KB, bilo 652 KB)
+- indijskijorgovan.webp (420 KB, bilo 2615 KB)
+- crni-bor-brepo.webp (391 KB, bilo 724 KB)
+- kedar.webp (383 KB, bilo 575 KB)
+- krupnolisna-lipa.webp (342 KB, bilo 536 KB)
+- zebrina.webp (341 KB, bilo 558 KB)
+- lovorrazgranati.webp (319 KB, bilo 564 KB)
+- tulipanovo-drvo.webp (313 KB, bilo 496 KB)
+- javor-secerac.webp (311 KB, bilo 429 KB)
+- WhatsApp Image 2025-12-30 at 14.15.33.webp (297 KB, bilo 552 KB)
+- vrba.webp (288 KB, bilo 1115 KB)
+- lejlanditrilopte.webp (280 KB, bilo 466 KB)
+- palmalepeza.webp (274 KB, bilo 455 KB)
+- puzavice1.webp (274 KB, bilo 295 KB)
+- lovormarakana.webp (269 KB, bilo 946 KB)
+- brezazagaleriju.webp (268 KB, bilo 443 KB)
+- visterija.webp (263 KB, bilo 476 KB)
+- 588721729_18509882257068689_6717567260362003079_n.webp (259 KB, bilo 372 KB)
+- biljkezagaleriju.webp (256 KB, bilo 430 KB)
+- tujavelika_stara.webp (246 KB, bilo 478 KB)
+- magnoliazimzelena.webp (236 KB, bilo 415 KB)
+- plava-jela.webp (232 KB, bilo 477 KB)
+- 486679551_18465391054068689_5399905233392503403_n.webp (231 KB, bilo 359 KB)
+- WhatsApp Image 2026-01-03 at 19.52.34.webp (229 KB, bilo 472 KB)
+- italijanskicempres.webp (222 KB, bilo 375 KB)
+- zelena-smrca.webp (218 KB, bilo 370 KB)
+- platanlikvidambar.webp (212 KB, bilo 370 KB)
+- magnoliazimzelenazagaleriju.webp (206 KB, bilo 371 KB)
+- beli-bor.webp (205 KB, bilo 372 KB)
+- gaura.webp (201 KB, bilo 238 KB)
+- carex-morrowi-ice-dance-perena.webp (197 KB, bilo 248 KB)
+- himalajski-bor.webp (195 KB, bilo 350 KB)
+- 68271.webp (192 KB, bilo 333 KB)
+- arizonski-cempres.webp (189 KB, bilo 268 KB)
+- tujezagaleriju.webp (186 KB, bilo 343 KB)
+- Astilba sp. perena.webp (184 KB, bilo 239 KB)
+- lovorvisnja.webp (183 KB, bilo 346 KB)
+- bastenskijorgovan.webp (182 KB, bilo 233 KB)
+- WhatsApp Image 2025-12-30 at 20.53.06.webp (181 KB, bilo 334 KB)
+- crvena-sljiva.webp (177 KB, bilo 347 KB)
+- lonicerantida1.webp (169 KB, bilo 291 KB)
+- WhatsApp Image 2026-01-04 at 19.50.56.webp (167 KB, bilo 310 KB)
+- magnolija-soulangeana.webp (160 KB, bilo 208 KB)
+- imperata-red-baron.webp (159 KB, bilo 223 KB)
+- platanjavorlikvizagaleriju.webp (157 KB, bilo 293 KB)
+- sedum-hybridum-pojedinacna-slika.webp (157 KB, bilo 249 KB)
+- Ophiopogon japonicus ukrasna trava.webp (156 KB, bilo 237 KB)
+- Festuca glauca- plava trava.webp (156 KB, bilo 231 KB)
+
+Ako želiš da ipak idu ispod 150 KB, mogu dodatno da ih smanjim, ali
+vizuelni kvalitet (oštrina, detalji) će dodatno opasti — trenutno
+stanje je kompromis koji sam procenio kao razuman. Javi mi ako želiš
+drugačije.
+
+Usput: pronađen i ispravljen pre-postojeći bug gde next/image optimizer
+nije mogao da obradi fajlove sa zagradama/zarezima/apostrofima u imenu
+(vraćao grešku 400 čak i za originalne slike, pre bilo kakve izmene u ovoj
+sesiji) — 6 slika (Božur x2, Hemerocalis, Iris, Carex, Kniphophia, "Isto
+sedum hybridum") preimenovano u ASCII-bezbedne nazive da se ovo zaobiđe.
