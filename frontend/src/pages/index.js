@@ -62,6 +62,7 @@ const Home = () => {
           "url": "https://rasadniktilija.rs",
           "telephone": "+381638870837",
           "image": "https://rasadniktilija.rs/images/logo.png",
+          "sameAs": ["https://www.instagram.com/prodaja__sadnica/"],
           "address": {
             "@type": "PostalAddress",
             "streetAddress": "Miloša Crnjanskog 34",

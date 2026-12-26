@@ -122,22 +122,37 @@ const ProductDetails = ({ product }) => {
         <meta property="og:image" content={`https://rasadniktilija.rs${product.image}`} />
         <meta name="twitter:image" content={`https://rasadniktilija.rs${product.image}`} />
         <meta property="og:url" content={`https://rasadniktilija.rs/sadnice/${product.slug}`} />
-        {product.showPrice && (
-          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "Product",
-            "name": product.name,
-            "description": product.richContent || product.description,
-            "image": `https://rasadniktilija.rs${product.image}`,
-            "offers": {
-              "@type": "Offer",
-              "price": product.price,
-              "priceCurrency": "RSD",
-              "availability": "https://schema.org/InStock",
-              "seller": { "@type": "Organization", "name": "Rasadnik Tilija" }
-            }
-          })}} />
-        )}
+        {product.showPrice && (() => {
+          const pricedSizes = product.sizes ? product.sizes.filter(s => s.price) : null;
+          const offers = (pricedSizes && pricedSizes.length > 1)
+            ? {
+                "@type": "AggregateOffer",
+                "priceCurrency": "RSD",
+                "lowPrice": Math.min(...pricedSizes.map(s => s.price)),
+                "highPrice": Math.max(...pricedSizes.map(s => s.price)),
+                "offerCount": pricedSizes.length,
+                "availability": "https://schema.org/InStock"
+              }
+            : {
+                "@type": "Offer",
+                "price": product.price,
+                "priceCurrency": "RSD",
+                "availability": "https://schema.org/InStock",
+                "seller": { "@type": "Organization", "name": "Rasadnik Tilija" }
+              };
+          return (
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Product",
+              "name": product.name,
+              "description": product.richContent || product.description,
+              "image": `https://rasadniktilija.rs${product.image}`,
+              "url": `https://rasadniktilija.rs/sadnice/${product.slug}`,
+              "brand": { "@type": "Brand", "name": "Rasadnik Tilija" },
+              "offers": offers
+            })}} />
+          );
+        })()}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
