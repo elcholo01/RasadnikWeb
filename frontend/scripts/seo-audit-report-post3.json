@@ -1,0 +1,3625 @@
+{
+  "summary": {
+    "label": "post3-korak2",
+    "timestamp": "2026-12-26T16:56:45.073Z",
+    "totalUrls": 205,
+    "statusBreakdown": {
+      "200": 205
+    },
+    "pagesWithErrors": [],
+    "pagesWithWarnings": [],
+    "duplicateTitles": [],
+    "duplicateDescriptions": [],
+    "inboundLinkCountsToPriorityPages": {
+      "/sadnice/ziva-ograda": {
+        "count": 18,
+        "from": [
+          "/",
+          "/blog/fotinija-ili-lejlandi-ziva-ograda-poredjenje",
+          "/blog/pirakanta-sadnja-nega-bobice-ziva-ograda",
+          "/blog/vrba-placuca-sadnja-nega",
+          "/blog/jablan-topola-sadnja-nega",
+          "/blog/javori-za-dvoriste-vrste-i-izbor",
+          "/blog/crvena-sljiva-pissardii-sadnja-nega",
+          "/blog/arizonski-cempres-sadnja-nega-ziva-ograda",
+          "/blog/tisa-sadnja-nega-ziva-ograda-vekovima",
+          "/blog/simsir-zuti-listovi-moljac-nega",
+          "/blog/bambus-da-li-je-invazivan-sadnja-nega",
+          "/blog/italijanski-cempres-sadnja-nega-mraz",
+          "/blog/zasto-tuja-zuti-i-susi-se",
+          "/blog/lejlandi-sadnja-i-nega",
+          "/blog/fotinija-red-robin-sadnja-i-nega",
+          "/blog/lovor-visnja-sadnja-i-nega",
+          "/blog/tuja-smaragd-sadnja-i-nega",
+          "/blog/najbrza-ziva-ograda-srbija"
+        ]
+      },
+      "/sadnice/lovor-visnja": {
+        "count": 51,
+        "from": [
+          "/",
+          "/products",
+          "/sadnice/tuja-smaragd",
+          "/sadnice/katalpa",
+          "/sadnice/magnolija-grandiflora",
+          "/sadnice/fotinija-red-robin",
+          "/sadnice/bambus",
+          "/sadnice/lejlandi",
+          "/sadnice/japanski-javor",
+          "/sadnice/japanska-tresnja",
+          "/sadnice/japanska-tresnja-royal-burgundy",
+          "/sadnice/albicija",
+          "/sadnice/krupnolisna-lipa",
+          "/sadnice/sitnolisna-lipa",
+          "/sadnice/srebrna-lipa",
+          "/sadnice/crveni-hrast",
+          "/sadnice/likvidambar",
+          "/sadnice/liriodendron",
+          "/sadnice/javor-crimson-king",
+          "/sadnice/magnolija-soulangeana",
+          "/sadnice/crvena-sljiva",
+          "/sadnice/crveni-javor",
+          "/sadnice/platan",
+          "/sadnice/kuglasti-bagrem",
+          "/sadnice/breza",
+          "/sadnice/cvetajuci-jasen",
+          "/sadnice/stubasti-grab",
+          "/sadnice/javor-secerac",
+          "/sadnice/judino-drvo",
+          "/sadnice/javor-mlec",
+          "/sadnice/japanska-jabuka",
+          "/sadnice/jablan",
+          "/sadnice/evonimus",
+          "/sadnice/vrba",
+          "/sadnice/dud",
+          "/sadnice/magnolija-zimzelena",
+          "/sadnice/magnolija-listopadna",
+          "/sadnice/ziva-ograda",
+          "/sadnice/ziva-ograda",
+          "/sadnice/liscari",
+          "/blog/pirakanta-sadnja-nega-bobice-ziva-ograda",
+          "/blog/vrba-placuca-sadnja-nega",
+          "/blog/tisa-sadnja-nega-ziva-ograda-vekovima",
+          "/blog/simsir-zuti-listovi-moljac-nega",
+          "/blog/zasto-tuja-zuti-i-susi-se",
+          "/blog/fotinija-red-robin-sadnja-i-nega",
+          "/blog/lovor-visnja-sadnja-i-nega",
+          "/blog/lovor-visnja-sadnja-i-nega",
+          "/blog/lovor-visnja-sadnja-i-nega",
+          "/blog/tuja-smaragd-sadnja-i-nega",
+          "/blog/najbrza-ziva-ograda-srbija"
+        ]
+      },
+      "/sadnice/tuja-smaragd": {
+        "count": 44,
+        "from": [
+          "/",
+          "/products",
+          "/sadnice/tisa",
+          "/sadnice/crni-bor",
+          "/sadnice/thuja-orientalis",
+          "/sadnice/plava-smrca",
+          "/sadnice/juniperus-horizontalis",
+          "/sadnice/bor-na-stapu",
+          "/sadnice/lovor-visnja",
+          "/sadnice/fotinija-red-robin",
+          "/sadnice/lejlandi",
+          "/sadnice/lejlandi",
+          "/sadnice/italijanski-cempres",
+          "/sadnice/beli-bor",
+          "/sadnice/zelena-smrca",
+          "/sadnice/aris",
+          "/sadnice/himalajski-bor",
+          "/sadnice/bor-krivulj",
+          "/sadnice/crni-bor-brepo",
+          "/sadnice/loptasta-tuja",
+          "/sadnice/plava-jela",
+          "/sadnice/arizonski-cempres",
+          "/sadnice/evonimus",
+          "/sadnice/lejlandi-spirala",
+          "/sadnice/arizonski-cempres-spirala",
+          "/sadnice/kedar",
+          "/sadnice/stubasta-zlatna-tisa",
+          "/sadnice/lejlandi-tri-lopte",
+          "/sadnice/arizonski-cempres-na-stapu",
+          "/sadnice/ziva-ograda",
+          "/sadnice/ziva-ograda",
+          "/sadnice/cetinari",
+          "/blog/jablan-topola-sadnja-nega",
+          "/blog/arizonski-cempres-sadnja-nega-ziva-ograda",
+          "/blog/tisa-sadnja-nega-ziva-ograda-vekovima",
+          "/blog/italijanski-cempres-sadnja-nega-mraz",
+          "/blog/zasto-tuja-zuti-i-susi-se",
+          "/blog/lejlandi-sadnja-i-nega",
+          "/blog/fotinija-red-robin-sadnja-i-nega",
+          "/blog/lovor-visnja-sadnja-i-nega",
+          "/blog/tuja-smaragd-sadnja-i-nega",
+          "/blog/tuja-smaragd-sadnja-i-nega",
+          "/blog/tuja-smaragd-sadnja-i-nega",
+          "/blog/najbrza-ziva-ograda-srbija"
+        ]
+      },
+      "/sadnice/fotinija-red-robin": {
+        "count": 49,
+        "from": [
+          "/",
+          "/products",
+          "/sadnice/katalpa",
+          "/sadnice/magnolija-grandiflora",
+          "/sadnice/lovor-visnja",
+          "/sadnice/bambus",
+          "/sadnice/japanski-javor",
+          "/sadnice/japanska-tresnja",
+          "/sadnice/japanska-tresnja-royal-burgundy",
+          "/sadnice/albicija",
+          "/sadnice/krupnolisna-lipa",
+          "/sadnice/sitnolisna-lipa",
+          "/sadnice/srebrna-lipa",
+          "/sadnice/crveni-hrast",
+          "/sadnice/likvidambar",
+          "/sadnice/liriodendron",
+          "/sadnice/javor-crimson-king",
+          "/sadnice/magnolija-soulangeana",
+          "/sadnice/crvena-sljiva",
+          "/sadnice/crveni-javor",
+          "/sadnice/platan",
+          "/sadnice/kuglasti-bagrem",
+          "/sadnice/breza",
+          "/sadnice/cvetajuci-jasen",
+          "/sadnice/stubasti-grab",
+          "/sadnice/javor-secerac",
+          "/sadnice/judino-drvo",
+          "/sadnice/javor-mlec",
+          "/sadnice/japanska-jabuka",
+          "/sadnice/jablan",
+          "/sadnice/vrba",
+          "/sadnice/dud",
+          "/sadnice/magnolija-zimzelena",
+          "/sadnice/magnolija-listopadna",
+          "/sadnice/ziva-ograda",
+          "/sadnice/ziva-ograda",
+          "/sadnice/liscari",
+          "/blog/fotinija-ili-lejlandi-ziva-ograda-poredjenje",
+          "/blog/javori-za-dvoriste-vrste-i-izbor",
+          "/blog/simsir-zuti-listovi-moljac-nega",
+          "/blog/bambus-da-li-je-invazivan-sadnja-nega",
+          "/blog/italijanski-cempres-sadnja-nega-mraz",
+          "/blog/lejlandi-sadnja-i-nega",
+          "/blog/fotinija-red-robin-sadnja-i-nega",
+          "/blog/fotinija-red-robin-sadnja-i-nega",
+          "/blog/fotinija-red-robin-sadnja-i-nega",
+          "/blog/fotinija-red-robin-sadnja-i-nega",
+          "/blog/tuja-smaragd-sadnja-i-nega",
+          "/blog/najbrza-ziva-ograda-srbija"
+        ]
+      },
+      "/sadnice/katalpa": {
+        "count": 46,
+        "from": [
+          "/",
+          "/products",
+          "/sadnice/magnolija-grandiflora",
+          "/sadnice/lovor-visnja",
+          "/sadnice/fotinija-red-robin",
+          "/sadnice/bambus",
+          "/sadnice/japanski-javor",
+          "/sadnice/japanska-tresnja",
+          "/sadnice/japanska-tresnja-royal-burgundy",
+          "/sadnice/albicija",
+          "/sadnice/krupnolisna-lipa",
+          "/sadnice/sitnolisna-lipa",
+          "/sadnice/srebrna-lipa",
+          "/sadnice/crveni-hrast",
+          "/sadnice/likvidambar",
+          "/sadnice/liriodendron",
+          "/sadnice/javor-crimson-king",
+          "/sadnice/magnolija-soulangeana",
+          "/sadnice/crvena-sljiva",
+          "/sadnice/crveni-javor",
+          "/sadnice/platan",
+          "/sadnice/kuglasti-bagrem",
+          "/sadnice/breza",
+          "/sadnice/cvetajuci-jasen",
+          "/sadnice/stubasti-grab",
+          "/sadnice/javor-secerac",
+          "/sadnice/judino-drvo",
+          "/sadnice/javor-mlec",
+          "/sadnice/japanska-jabuka",
+          "/sadnice/jablan",
+          "/sadnice/vrba",
+          "/sadnice/dud",
+          "/sadnice/magnolija-zimzelena",
+          "/sadnice/magnolija-listopadna",
+          "/sadnice/liscari",
+          "/blog/dud-sadnja-nega",
+          "/blog/cvetajuci-jasen-sadnja-nega",
+          "/blog/liriodendron-tulipanovo-drvo-sadnja-nega",
+          "/blog/crveni-hrast-sadnja-nega-brzorastuce-drvo",
+          "/blog/lipa-sadnja-nega-medonosna-cvet-za-caj",
+          "/blog/breza-sadnja-nega-koren-pored-kuce",
+          "/blog/likvidambar-jesenje-boje-sadnja-nega",
+          "/blog/platan-sadnja-nega-gradsko-drvo",
+          "/blog/katalpa-sadnja-i-nega",
+          "/blog/katalpa-sadnja-i-nega",
+          "/blog/katalpa-sadnja-i-nega"
+        ]
+      },
+      "/sadnice/lejlandi": {
+        "count": 18,
+        "from": [
+          "/sadnice/tuja-smaragd",
+          "/sadnice/lovor-visnja",
+          "/sadnice/fotinija-red-robin",
+          "/sadnice/ziva-ograda",
+          "/sadnice/ziva-ograda",
+          "/sadnice/cetinari",
+          "/products/4",
+          "/blog/fotinija-ili-lejlandi-ziva-ograda-poredjenje",
+          "/blog/pirakanta-sadnja-nega-bobice-ziva-ograda",
+          "/blog/crvena-sljiva-pissardii-sadnja-nega",
+          "/blog/arizonski-cempres-sadnja-nega-ziva-ograda",
+          "/blog/tisa-sadnja-nega-ziva-ograda-vekovima",
+          "/blog/bambus-da-li-je-invazivan-sadnja-nega",
+          "/blog/lejlandi-sadnja-i-nega",
+          "/blog/lejlandi-sadnja-i-nega",
+          "/blog/lejlandi-sadnja-i-nega",
+          "/blog/lovor-visnja-sadnja-i-nega",
+          "/blog/najbrza-ziva-ograda-srbija"
+        ]
+      }
+    }
+  },
+  "results": [
+    {
+      "path": "/",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Rasadnik Tilija – Sadnice u Kovinu | Živa ograda i ukrasno bilje",
+      "description": "Rasadnik Tilija u Pločici kod Kovina nudi sadnice najboljeg kvaliteta – tuja, lovor višnja, katalpa, fotinija, bambus i preko 300 vrsta drugih biljaka. Usluga sadnje i dostave za celu Srbiju.",
+      "canonical": "https://rasadniktilija.rs/",
+      "jsonLdCount": 1,
+      "jsonLdTypes": [
+        "GardenStore"
+      ],
+      "internalLinkCount": 30
+    },
+    {
+      "path": "/about",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "O nama – Rasadnik Tilija | Porodični rasadnik iz Pločice",
+      "description": "Rasadnik Tilija je porodična firma iz Pločice sa 15+ godina iskustva u uzgoju i prodaji sadnica. Kvalitetne biljke, stručni savet i dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/about",
+      "jsonLdCount": 0,
+      "jsonLdTypes": [],
+      "internalLinkCount": 13
+    },
+    {
+      "path": "/blog",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Blog – Rasadnik Tilija | Saveti o sadnicama i biljkama",
+      "description": "Stručni saveti o sadnicama, živim ogradama i ukrasnom bilju iz Rasadnika Tilija. Kako odabrati, zasaditi i negovati biljke u srpskim uslovima.",
+      "canonical": "https://rasadniktilija.rs/blog",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "ItemList",
+        "BreadcrumbList"
+      ],
+      "internalLinkCount": 77
+    },
+    {
+      "path": "/contact",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Kontakt – Rasadnik Tilija | Naručite sadnice",
+      "description": "Kontaktirajte Rasadnik Tilija za narudžbinu sadnica i upit o cenama. Telefon: 063 88 70 837. Adresa: Pločica. Dostava sadnica širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/contact",
+      "jsonLdCount": 0,
+      "jsonLdTypes": [],
+      "internalLinkCount": 13
+    },
+    {
+      "path": "/gallery",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Galerija – Rasadnik Tilija | Fotografije biljaka i rasadnika",
+      "description": "Pogledajte fotografije biljaka iz Rasadnika Tilija u Pločici – četinari, lišćari, šiblje i perene. Proverite kvalitet sadnica pre kupovine.",
+      "canonical": "https://rasadniktilija.rs/gallery",
+      "jsonLdCount": 0,
+      "jsonLdTypes": [],
+      "internalLinkCount": 13
+    },
+    {
+      "path": "/products",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Sadnice na prodaju – Rasadnik Tilija | Četinari, lišćari, perene, živa ograda",
+      "description": "Kupite sadnice iz Rasadnika Tilija – četinari, lišćari, šiblje, perene i živa ograda. 40+ vrsta po povoljnim cenama. Poručite online uz dostavu na adresu širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/products",
+      "jsonLdCount": 0,
+      "jsonLdTypes": [],
+      "internalLinkCount": 35
+    },
+    {
+      "path": "/veleprodaja-sadnica",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Veleprodaja sadnica – B2B saradnja za firme | Rasadnik Tilija",
+      "description": "Veleprodaja sadnica za garden centre, pejzažne arhitekte, hotele i investitore. Nabavka u većim količinama, dostava širom Srbije i sadnja na terenu. Zatražite ponudu.",
+      "canonical": "https://rasadniktilija.rs/veleprodaja-sadnica",
+      "jsonLdCount": 1,
+      "jsonLdTypes": [
+        "BreadcrumbList"
+      ],
+      "internalLinkCount": 14
+    },
+    {
+      "path": "/sadnice/tuja-smaragd",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Tuja Smaragd – prodaja sadnica za živu ogradu, cena od 300 RSD",
+      "description": "Tuja Smaragd – prodaja sadnica, zimzeleni četinar za gustu, urednu živu ogradu. Sadnice svih visina, cena od 300 RSD. Dostava i sadnja širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/tuja-smaragd",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 24
+    },
+    {
+      "path": "/sadnice/tisa",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Tisa – prodaja sadnica za živu ogradu, cena od 2.000 RSD",
+      "description": "Tisa – prodaja sadnica, dugovečan četinar koji odlično podnosi rezanje, idealan za formirane žive ograde. Cena od 2.000 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/tisa",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/crni-bor",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Crni bor – prodaja sadnica, cena od 800 RSD",
+      "description": "Crni bor – prodaja sadnica, robusno zimzeleno drvo otporno na vetar, sušu i gradske uslove. Cena od 800 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/crni-bor",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/thuja-orientalis",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Thuja Orientalis – prodaja sadnica, cena od 900 RSD",
+      "description": "Thuja Orientalis – prodaja sadnica, kompaktna azijska tuja za manje bašte i terase. Cena od 900 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/thuja-orientalis",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/plava-smrca",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Plava smrča – novogodišnja jelka, cena od 4.000 RSD",
+      "description": "Plava smrča – prodaja sadnica, dekorativno drvo srebrnasto-plavih iglica, savršen soliter za dvorište ili novogodišnja jelka. Cena od 4.000 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/plava-smrca",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/juniperus-horizontalis",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Juniperus Horizontalis – prodaja sadnica, cena od 400 RSD",
+      "description": "Juniperus Horizontalis – prodaja sadnica, nizak zimzeleni pokrivač tla za kosine i kamenjare. Cena od 400 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/juniperus-horizontalis",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/bor-na-stapu",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Bor na štapu – prodaja sadnica, cena od 2.500 RSD",
+      "description": "Bor na štapu – prodaja sadnica, dekorativni četinar sa okruglom krunom na jednom stablu. Cena od 2.500 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/bor-na-stapu",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/katalpa",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Katalpa – prodaja sadnica za hlad u dvorištu, cena od 4.500 RSD",
+      "description": "Katalpa – prodaja sadnica, brzorastuće ukrasno drvo sa krupnim listovima i mirisnim belim cvetovima. Cena od 4.500 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/katalpa",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 24
+    },
+    {
+      "path": "/sadnice/magnolija-grandiflora",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Magnolija Grandiflora – prodaja sadnica, cena od 1.500 RSD",
+      "description": "Magnolija Grandiflora – prodaja sadnica, jedina zimzelena magnolija sa krupnim mirisnim cvetovima. Cena od 1.500 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/magnolija-grandiflora",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/lovor-visnja",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Lovor Višnja – prodaja sadnica za živu ogradu, cena od 400 RSD",
+      "description": "Lovor višnja – prodaja sadnica, gust zimzeleni žbun za elegantnu živu ogradu, otporan na mraz i gradske uslove. Cena od 400 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/lovor-visnja",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 24
+    },
+    {
+      "path": "/sadnice/fotinija-red-robin",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Fotinija Red Robin – prodaja sadnica za živu ogradu, cena od 200 RSD",
+      "description": "Fotinija Red Robin – prodaja sadnica, zimzeleni žbun sa vatreno crvenim mladim listovima, idealan za živu ogradu. Cena od 200 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/fotinija-red-robin",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 24
+    },
+    {
+      "path": "/sadnice/pennisetum-alopecuroides",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Pennisetum alopecuroides – prodaja sadnica, cena od 400 RSD",
+      "description": "Pennisetum alopecuroides – prodaja sadnica, ukrasna trava mekih cvastova nalik lisičjem repu. Cena od 400 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/pennisetum-alopecuroides",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/bambus",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Bambus – prodaja sadnica za živu ogradu, cena od 3.500 RSD",
+      "description": "Bambus – prodaja sadnica, neinvazivna Fargesia za gustu, egzotičnu živu ogradu. Cena od 3.500 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/bambus",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/hortenzija",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Hortenzija – prodaja sadnica, cena od 400 RSD",
+      "description": "Hortenzija – prodaja sadnica, krupni kuglasti cvetovi u više boja od juna do oktobra. Cena od 400 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/hortenzija",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/brsljan",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Bršljan – prodaja sadnica, cena od 800 RSD",
+      "description": "Bršljan (Hedera helix) – prodaja sadnica, zimzelena puzavica za ograde, zidove i senkovita mesta. Cena od 800 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/brsljan",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 21
+    },
+    {
+      "path": "/sadnice/lonicera-nitida",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Lonicera Nitida – prodaja sadnica, cena od 200 RSD",
+      "description": "Lonicera Nitida – prodaja sadnica, kompaktna biljka za niske, formirane žive ograde. Cena od 200 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/lonicera-nitida",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 21
+    },
+    {
+      "path": "/sadnice/heuchera",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Heuchera – prodaja sadnica, cena od 300 RSD",
+      "description": "Heuchera – prodaja sadnica, niska perena sa lišćem u nijansama ljubičaste, srebrne i narandžaste. Cena od 300 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/heuchera",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 21
+    },
+    {
+      "path": "/sadnice/hibiskus",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Hibiskus – prodaja sadnica, cena od 400 RSD",
+      "description": "Hibiskus – prodaja sadnica, egzotični žbun krupnih cvetova, cveta od jula do oktobra. Cena od 400 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/hibiskus",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/spirea",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Spirea – prodaja sadnica, cena od 300 RSD",
+      "description": "Spirea – prodaja sadnica, dekorativni žbun bujnog cvetanja, gotovo bez potrebe za negom. Cena od 300 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/spirea",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 21
+    },
+    {
+      "path": "/sadnice/bozur",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Božur – prodaja sadnica, cena od 400 RSD",
+      "description": "Božur (Paeonia) – prodaja sadnica, raskošni mirisni cvetovi, ostaje u bašti decenijama. Cena od 400 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/bozur",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/ajuga-reptans",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Ajuga reptans – prodaja sadnica, cena od 80 RSD",
+      "description": "Ajuga reptans – prodaja sadnica, niska pokrovna perena koja brzo formira gusti tepih. Cena od 80 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/ajuga-reptans",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/astilba",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Astilba – prodaja sadnica, cena od 250 RSD",
+      "description": "Astilba – prodaja sadnica, jedna od retkih perena koja bogato cveta u senci. Cena od 250 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/astilba",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/carex-morrowi-ice-dance",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Carex morrowi &#x27;Ice Dance&#x27; – prodaja sadnica, cena od 250 RSD",
+      "description": "Carex &#x27;Ice Dance&#x27; – prodaja sadnica, zimzelena ukrasna trava dekorativna tokom cele godine. Cena od 250 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/carex-morrowi-ice-dance",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/festuca-glauca",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Festuca glauca – prodaja sadnica, cena od 500 RSD",
+      "description": "Festuca glauca (plava trava) – prodaja sadnica, minijaturna ukrasna trava za kamenjare. Cena od 500 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/festuca-glauca",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/hemerocallis",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Hemerocallis – prodaja sadnica, cena od 400 RSD",
+      "description": "Hemerocallis (dnevni ljiljan) – prodaja sadnica, dugo cveta u jarkim narandžastim i žutim tonovima. Cena od 400 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/hemerocallis",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/hosta",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Hosta – prodaja sadnica, cena od 250 RSD",
+      "description": "Hosta – prodaja sadnica, dekorativna perena za senku, listovi u nijansama zelene i žute. Cena od 250 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/hosta",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/iris-perunika",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Iris (Perunika) – prodaja sadnica, cena od 200 RSD",
+      "description": "Iris (Perunika) – prodaja sadnica, klasična vrtna lepotica koja cveta u maju i junu. Cena od 200 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/iris-perunika",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/kniphofia-uvaria",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Kniphofia uvaria – prodaja sadnica, cena od 300 RSD",
+      "description": "Kniphofia uvaria (baklja) – prodaja sadnica, egzotična perena upečatljivih narandžastih cvastova. Cena od 300 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/kniphofia-uvaria",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/ophiopogon-japonicus",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Ophiopogon japonicus – prodaja sadnica, cena od 100 RSD",
+      "description": "Ophiopogon japonicus – prodaja sadnica, niska zimzelena trava za senku i bordure. Cena od 100 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/ophiopogon-japonicus",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/physostegia-alba",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Physostegia alba – prodaja sadnica, cena od 500 RSD",
+      "description": "Physostegia alba – prodaja sadnica, visoka perena belih klasova, cveta avgust–oktobar. Cena od 500 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/physostegia-alba",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/sedum-angelina",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Sedum angelina – prodaja sadnica, cena od 400 RSD",
+      "description": "Sedum angelina – prodaja sadnica, sukulentna perena zlatno-zelenih listova za kamenjare. Cena od 400 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/sedum-angelina",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/sedum-hybridum",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Sedum hybridum – prodaja sadnica, cena od 150 RSD",
+      "description": "Sedum hybridum – prodaja sadnica, kompaktna sukulentna perena za zelene krovove i kamenjare. Cena od 150 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/sedum-hybridum",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/sedum-rupestre-blue",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Sedum rupestre &#x27;Blue&#x27; – prodaja sadnica, cena od 400 RSD",
+      "description": "Sedum rupestre &#x27;Blue&#x27; – prodaja sadnica, plavičasto-siva sukulentna perena za stenovite bašte. Cena od 400 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/sedum-rupestre-blue",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/sedum-s-watson",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Sedum S. Watson – prodaja sadnica, cena od 150 RSD",
+      "description": "Sedum S. Watson – prodaja sadnica, dekorativna sukulentna perena za kamenjare i saksije. Cena od 150 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/sedum-s-watson",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/sedum-spectabile",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Sedum spectabile – prodaja sadnica, cena od 200 RSD",
+      "description": "Sedum spectabile (debela koka) – prodaja sadnica, robusna perena koja cveta avgust–oktobar. Cena od 200 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/sedum-spectabile",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/stachys-lanata",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Stachys lanata – prodaja sadnica, cena od 120 RSD",
+      "description": "Stachys lanata (zečije uši) – prodaja sadnica, mekani srebrno-sivi listovi za bordure. Cena od 120 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/stachys-lanata",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/maslina",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Maslina – prodaja sadnica, cena od 15.000 RSD",
+      "description": "Maslina (Olea europaea) – prodaja sadnica, mediteransko zimzeleno drvo srebrno-zelenih listova. Cena od 15.000 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/maslina",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/bonsai",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Bonsai – prodaja, cena na upit",
+      "description": "Bonsai – prodaja pažljivo oblikovanih primeraka različitih vrsta, idealno za terase i enterijer. Dostava širom Srbije, cena na upit.",
+      "canonical": "https://rasadniktilija.rs/sadnice/bonsai",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/lejlandi",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Lejlandi – prodaja sadnica za živu ogradu, cena od 500 RSD",
+      "description": "Lejlandi – prodaja sadnica, najbrže rastući četinar za živu ogradu, i do 100 cm godišnje. Gust, zimzelen zid za brzu privatnost. Cena od 500 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/lejlandi",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 24
+    },
+    {
+      "path": "/sadnice/palma",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Lepezasta Palma – prodaja sadnica, cena od 12.000 RSD",
+      "description": "Lepezasta Palma – prodaja sadnica, egzotična dekorativna biljka za mediteranski stil dvorišta i terase. Cena od 12.000 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/palma",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/japanski-javor",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Japanski javor – prodaja sadnica, cena na upit",
+      "description": "Japanski javor – prodaja sadnica, elegantno ukrasno drvo fino isečenih, jesenje obojenih listova. Dostava širom Srbije, cena na upit.",
+      "canonical": "https://rasadniktilija.rs/sadnice/japanski-javor",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/indijski-jorgovan",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Indijski jorgovan – prodaja sadnica, cena od 1.500 RSD",
+      "description": "Indijski jorgovan – prodaja sadnica, mirisni ukrasni žbun koji cveta u aprilu i maju. Cena od 1.500 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/indijski-jorgovan",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 21
+    },
+    {
+      "path": "/sadnice/japanska-tresnja",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Japanska trešnja – prodaja sadnica, cena od 3.500 RSD",
+      "description": "Japanska trešnja – prodaja sadnica, ukrasno drvo bajkovitog prolećnog cvetanja. Cena od 3.500 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/japanska-tresnja",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/iberis",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Iberis – prodaja sadnica, cena od 400 RSD",
+      "description": "Iberis sempervirens – prodaja sadnica, zimzelena perena gustog belog prolećnog cvetanja. Cena od 400 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/iberis",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/crveni-malc",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Malč crveni – prodaja, džak 50l, cena od 850 RSD",
+      "description": "Malč crveni – prodaja, dekorativni malč od drvne kore koji čuva vlagu i sprečava korov. Cena od 850 RSD po džaku, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/crveni-malc",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 20
+    },
+    {
+      "path": "/sadnice/malc-borova-kora",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Malč borova kora – prodaja, džak 50l, cena od 850 RSD",
+      "description": "Malč borova kora – prodaja, prirodni malč koji blago zakiseljuje zemljište, idealan za četinare i hortenzije. Cena od 850 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/malc-borova-kora",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 20
+    },
+    {
+      "path": "/sadnice/humus",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Humus – prodaja, džak 50kg, cena od 800 RSD",
+      "description": "Humus – prodaja kvalitetnog organskog đubriva koje obogaćuje zemljište. Cena od 800 RSD po džaku, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/humus",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 20
+    },
+    {
+      "path": "/sadnice/gaura",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Gaura – prodaja sadnica, cena od 200 RSD",
+      "description": "Gaura lindheimeri – prodaja sadnica, graciozna perena belo-roze cvetova celo leto. Cena od 200 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/gaura",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/italijanski-cempres",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Italijanski čempres – prodaja sadnica, cena od 7.200 RSD",
+      "description": "Italijanski (toskanski) čempres – prodaja sadnica za mediteranski vrt, uska vertikalna forma. Cena od 7.200 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/italijanski-cempres",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/beli-bor",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Beli bor – prodaja sadnica, cena na upit",
+      "description": "Beli bor – prodaja sadnica, visok zimzeleni četinar otporan na mraz i sušu. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/beli-bor",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/zelena-smrca",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Zelena smrča – novogodišnja jelka, cena od 3.500 RSD",
+      "description": "Zelena smrča – prava novogodišnja jelka i klasičan zimzeleni četinar za dvorišta i žive ograde. Cena od 3.500 RSD, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/zelena-smrca",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "Product",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/aris",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Ariš – prodaja sadnica, cena na upit",
+      "description": "Ariš – prodaja sadnica, listopadni četinar sa zlatnožutom jesenjom bojom. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/aris",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/himalajski-bor",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Himalajski bor – prodaja sadnica, cena na upit",
+      "description": "Himalajski bor – prodaja sadnica, četinar dugih plavo-zelenih iglica. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/himalajski-bor",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/bor-krivulj",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Pinus mugo – prodaja sadnica, cena na upit",
+      "description": "Pinus mugo – prodaja sadnica, nizak, puzeći planinski bor idealan za kamenjare. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/bor-krivulj",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/crni-bor-brepo",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Crni bor &#x27;Brepo&#x27; – prodaja sadnica, cena na upit",
+      "description": "Crni bor &#x27;Brepo&#x27; – prodaja sadnica, patuljasti kompaktni četinar za male bašte. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/crni-bor-brepo",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/japanska-tresnja-royal-burgundy",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Japanska trešnja &#x27;Royal Burgundy&#x27; – prodaja sadnica, cena na upit",
+      "description": "Japanska trešnja &#x27;Royal Burgundy&#x27; – prodaja sadnica, ukrasno drvo sa tamnoljubičastim lišćem i ružičastim cvetovima. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/japanska-tresnja-royal-burgundy",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/albicija",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Albicija – prodaja sadnica, cena na upit",
+      "description": "Albicija – prodaja sadnica, egzotično drvo sa svilenkastim ružičastim cvetovima. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/albicija",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/krupnolisna-lipa",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Krupnolisna lipa – prodaja sadnica, cena na upit",
+      "description": "Krupnolisna lipa – prodaja sadnica, veliko senovito drvo mirisnih cvetova. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/krupnolisna-lipa",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/sitnolisna-lipa",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Sitnolisna lipa – prodaja sadnica, cena na upit",
+      "description": "Sitnolisna lipa – prodaja sadnica, otporno gradsko drvo za ulice, parkove i aleje. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/sitnolisna-lipa",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/srebrna-lipa",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Srebrna lipa – prodaja sadnica, cena na upit",
+      "description": "Srebrna lipa – prodaja sadnica, otporno drvo srebrnaste donje strane listova. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/srebrna-lipa",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/crveni-hrast",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Crveni hrast – prodaja sadnica, cena na upit",
+      "description": "Crveni hrast – prodaja sadnica, brzorastuće drvo sa upečatljivom jesenjom bojom. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/crveni-hrast",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/likvidambar",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Likvidambar – prodaja sadnica, cena na upit",
+      "description": "Likvidambar – prodaja sadnica, drvo zvezdastih listova sa spektakularnom jesenjom bojom. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/likvidambar",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/liriodendron",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Liriodendron (tulipanovo drvo) – prodaja sadnica, cena na upit",
+      "description": "Liriodendron (tulipanovo drvo) – prodaja sadnica, impozantno brzorastuće drvo sa cvetovima nalik tulipanu. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/liriodendron",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/javor-crimson-king",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Javor &#x27;Crimson King&#x27; – prodaja sadnica, cena na upit",
+      "description": "Javor &#x27;Crimson King&#x27; – prodaja sadnica, drvo sa tamnoljubičastim lišćem tokom cele sezone. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/javor-crimson-king",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/magnolija-soulangeana",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Magnolija Soulangeana – prodaja sadnica, cena na upit",
+      "description": "Magnolija Soulangeana – prodaja sadnica, listopadna magnolija sa krupnim prolećnim cvetovima. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/magnolija-soulangeana",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/crvena-sljiva",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Crvena šljiva – prodaja sadnica, cena na upit",
+      "description": "Crvena šljiva – prodaja sadnica, ukrasno drvo sa tamnocrvenim lišćem i prolećnim cvetovima. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/crvena-sljiva",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/crveni-javor",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Crveni javor – prodaja sadnica, cena na upit",
+      "description": "Crveni javor – prodaja sadnica, drvo sa crvenim cvetovima u proleće i vatrenom jesenjom bojom. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/crveni-javor",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/platan",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Platan – prodaja sadnica, cena na upit",
+      "description": "Platan – prodaja sadnica, veliko senovito drvo otporno na gradske uslove. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/platan",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/kuglasti-bagrem",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Kuglasti bagrem – prodaja sadnica, cena na upit",
+      "description": "Kuglasti bagrem – prodaja sadnica, drvo sa prirodno zaobljenom krošnjom bez potrebe za rezanjem. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/kuglasti-bagrem",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/breza",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Breza – prodaja sadnica, cena na upit",
+      "description": "Breza – prodaja sadnica, drvo prepoznatljive bele kore i vitkih grana. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/breza",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/cvetajuci-jasen",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Cvetajući jasen – prodaja sadnica, cena na upit",
+      "description": "Cvetajući jasen – prodaja sadnica, drvo sa mirisnim belim cvetnim metlicama u proleće. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/cvetajuci-jasen",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/stubasti-grab",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Stubasti grab – prodaja sadnica, cena na upit",
+      "description": "Stubasti grab – prodaja sadnica, uska, stubasta forma idealna za alee i žive zidove. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/stubasti-grab",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/javor-secerac",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Javor šećerac – prodaja sadnica, cena na upit",
+      "description": "Javor šećerac – prodaja sadnica, brzorastuće drvo duboko usečenih listova. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/javor-secerac",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/judino-drvo",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Judino drvo – prodaja sadnica, cena na upit",
+      "description": "Judino drvo – prodaja sadnica, mediteransko drvo sa cvetovima direktno na granama. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/judino-drvo",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/javor-mlec",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Javor mleč – prodaja sadnica, cena na upit",
+      "description": "Javor mleč – prodaja sadnica, klasično senovito drvo za dvorišta i parkove. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/javor-mlec",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/japanska-jabuka",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Japanska jabuka – prodaja sadnica, cena na upit",
+      "description": "Japanska jabuka – prodaja sadnica, ukrasno drvo sa obilnim prolećnim cvetanjem. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/japanska-jabuka",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/jablan",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Jablan – prodaja sadnica, cena na upit",
+      "description": "Jablan – prodaja sadnica, visoko, uska stubasto drvo za alee i vetrozaštitne pojaseve. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/jablan",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/bastenski-jorgovan",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Baštenski jorgovan – prodaja sadnica, cena na upit",
+      "description": "Baštenski jorgovan – prodaja sadnica, klasičan mirisni žbun za svaku baštu. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/bastenski-jorgovan",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 21
+    },
+    {
+      "path": "/sadnice/simsir",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Šimšir – prodaja sadnica, cena na upit",
+      "description": "Šimšir – prodaja sadnica, klasičan zimzeleni žbun za niske žive ograde i topijariju. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/simsir",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/pirakanta",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Pirakanta &#x27;Red Column&#x27; – prodaja sadnica, cena na upit",
+      "description": "Pirakanta &#x27;Red Column&#x27; – prodaja sadnica, bodljikav zimzeleni žbun sa crvenim bobicama. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/pirakanta",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/potentila",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Potentila – prodaja sadnica, cena na upit",
+      "description": "Potentila – prodaja sadnica, nizak žbun sa dugim periodom cvetanja od proleća do jeseni. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/potentila",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 21
+    },
+    {
+      "path": "/sadnice/ruza",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Ruža – prodaja sadnica, cena na upit",
+      "description": "Ruža – prodaja sadnica, klasična vrtna ruža u više boja i sorti. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/ruza",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/ruza-stablasica",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Ruža stablašica – prodaja sadnica, cena na upit",
+      "description": "Ruža stablašica – prodaja sadnica, ruža kalemljena na visoko stablo za elegantan akcenat. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/ruza-stablasica",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 21
+    },
+    {
+      "path": "/sadnice/kiseli-ruj",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Kiseli ruj – prodaja sadnica, cena na upit",
+      "description": "Kiseli ruj – prodaja sadnica, žbun sa spektakularnom vatrenom jesenjom bojom. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/kiseli-ruj",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 21
+    },
+    {
+      "path": "/sadnice/kariopteris",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Kariopteris – prodaja sadnica, cena na upit",
+      "description": "Kariopteris – prodaja sadnica, nizak žbun sa plavim cvetovima krajem leta. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/kariopteris",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 21
+    },
+    {
+      "path": "/sadnice/kerija",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Kerija – prodaja sadnica, cena na upit",
+      "description": "Kerija – prodaja sadnica, žbun sa žutim cvetovima i zelenim granama za zimski akcenat. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/kerija",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 21
+    },
+    {
+      "path": "/sadnice/forzicija",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Forzicija – prodaja sadnica, cena na upit",
+      "description": "Forzicija – prodaja sadnica, jedan od najranijih prolećnih žbunova sa žutim cvetovima. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/forzicija",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/biserak",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Biserak – prodaja sadnica, cena na upit",
+      "description": "Biserak – prodaja sadnica, žbun sa belim bobicama koje ostaju do zime. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/biserak",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 21
+    },
+    {
+      "path": "/sadnice/ilex",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Ilex – prodaja sadnica, cena na upit",
+      "description": "Ilex (božikovina) – prodaja sadnica, zimzeleni žbun sa bodljikavim listovima i crvenim bobicama. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/ilex",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 21
+    },
+    {
+      "path": "/sadnice/lavanda",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Lavanda – prodaja sadnica, cena na upit",
+      "description": "Lavanda – prodaja sadnica, mirisna mediteranska perena za bordure i kamenjare. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/lavanda",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/viola",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Viola – prodaja sadnica, cena na upit",
+      "description": "Viola – prodaja sadnica, niska sezonska perena za rane prolećne i jesenje boje. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/viola",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 21
+    },
+    {
+      "path": "/sadnice/muskatla",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Muškatla – prodaja sadnica, cena na upit",
+      "description": "Muškatla – prodaja sadnica, klasična balkonska biljka sa neprekidnim letnjim cvetanjem. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/muskatla",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 21
+    },
+    {
+      "path": "/sadnice/santolina",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Santolina – prodaja sadnica, cena na upit",
+      "description": "Santolina – prodaja sadnica, aromatična sivo-srebrna perena za niske bordure. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/santolina",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 21
+    },
+    {
+      "path": "/sadnice/geranium",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Geranium – prodaja sadnica, cena na upit",
+      "description": "Geranium (zdravac) – prodaja sadnica, otporna višegodišnja perena za bordure. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/geranium",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 21
+    },
+    {
+      "path": "/sadnice/imperata-red-baron",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Imperata &#x27;Red Baron&#x27; – prodaja sadnica, cena na upit",
+      "description": "Imperata &#x27;Red Baron&#x27; – prodaja sadnica, ukrasna trava sa krvavocrvenim vrhovima. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/imperata-red-baron",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 21
+    },
+    {
+      "path": "/sadnice/visterija",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Visterija – prodaja sadnica, cena na upit",
+      "description": "Visterija – prodaja sadnica, snažna puzavica sa mirisnim ljubičastim cvetnim grozdovima za pergole i ograde. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/visterija",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/stipa",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Stipa – prodaja sadnica, cena na upit",
+      "description": "Stipa – prodaja sadnica, nežna ukrasna trava sa finim perastim vlatima za svaku baštu. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/stipa",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 21
+    },
+    {
+      "path": "/sadnice/loptasta-tuja",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Loptasta tuja – prodaja sadnica, cena na upit",
+      "description": "Loptasta tuja – prodaja sadnica, kompaktna tuja prirodno loptastog oblika za ivičenje i akcente. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/loptasta-tuja",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/galiardija",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Galiardija – prodaja sadnica, cena na upit",
+      "description": "Galiardija – prodaja sadnica, dugo cvetajuća perena crveno-žutih cvetova za sunčane rabate. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/galiardija",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 21
+    },
+    {
+      "path": "/sadnice/zebrina",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Zebrina – prodaja sadnica, cena na upit",
+      "description": "Zebrina – prodaja sadnica, ukrasna trava sa žutim prugama na listu za upečatljiv akcenat. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/zebrina",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 21
+    },
+    {
+      "path": "/sadnice/mishantus",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Mishantus – prodaja sadnica, cena na upit",
+      "description": "Mishantus – prodaja sadnica, visoka ukrasna trava sa srebrnastim perjanicama u jesen. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/mishantus",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 21
+    },
+    {
+      "path": "/sadnice/ruzmarin",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Ruzmarin – prodaja sadnica, cena na upit",
+      "description": "Ruzmarin – prodaja sadnica, mirisno mediteransko zimzeleno šiblje, dekorativno i kulinarsko. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/ruzmarin",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/plava-jela",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Plava jela – prodaja sadnica, cena na upit",
+      "description": "Plava jela – prodaja sadnica, impozantan četinar srebrnasto-plavih iglica, i novogodišnja jelka. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/plava-jela",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/arizonski-cempres",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Arizonski čempres – prodaja sadnica, cena na upit",
+      "description": "Arizonski čempres – prodaja sadnica, brzorastući četinar sivkasto-plavih iglica, odličan za živu ogradu. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/arizonski-cempres",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/evonimus",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Evonimus – prodaja sadnica, cena na upit",
+      "description": "Evonimus – prodaja sadnica, gusto zimzeleno šiblje za niske žive ograde i bordure. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/evonimus",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 21
+    },
+    {
+      "path": "/sadnice/lejlandi-spirala",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Lejlandi spirala – prodaja sadnica, cena na upit",
+      "description": "Lejlandi spirala – prodaja sadnica, brzorastući četinar formiran u dekorativni spiralni oblik. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/lejlandi-spirala",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/arizonski-cempres-spirala",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Arizonski čempres spirala – prodaja sadnica, cena na upit",
+      "description": "Arizonski čempres spirala – prodaja sadnica, dekorativno formiran četinar u spiralni oblik. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/arizonski-cempres-spirala",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/pom-pom",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Pom pom – prodaja sadnica, cena na upit",
+      "description": "Pom pom – prodaja sadnica, šiblje orezano u prepoznatljiv pom pom oblik za moderno dvorište. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/pom-pom",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/nandina",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Nandina – prodaja sadnica, cena na upit",
+      "description": "Nandina – prodaja sadnica, šiblje sa crvenkastim listom i upečatljivim bobicama tokom zime. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/nandina",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 21
+    },
+    {
+      "path": "/sadnice/vrba",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Vrba – prodaja sadnica, cena na upit",
+      "description": "Vrba – prodaja sadnica, žalosna vrba visećih grana za obale i veće travnjake. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/vrba",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/dud",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Dud – prodaja sadnica, cena na upit",
+      "description": "Dud – prodaja sadnica, izdržljivo brzorastuće drvo za hlad i slatke plodove. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/dud",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/kedar",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Kedar – prodaja sadnica, cena na upit",
+      "description": "Kedar – prodaja sadnica, veličanstven četinar sa plavo-srebrnim iglicama za velika dvorišta. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/kedar",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/stubasta-zlatna-tisa",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Stubasta zlatna tisa – prodaja sadnica, cena na upit",
+      "description": "Stubasta zlatna tisa – prodaja sadnica, uska tisa zlatnožutih iglica za vertikalne akcente. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/stubasta-zlatna-tisa",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/lejlandi-tri-lopte",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Lejlandi tri lopte – prodaja sadnica, cena na upit",
+      "description": "Lejlandi tri lopte – prodaja sadnica, dekorativno formiran četinar u obliku tri lopte na stablu. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/lejlandi-tri-lopte",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/arizonski-cempres-na-stapu",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Arizonski čempres na štapu – prodaja sadnica, cena na upit",
+      "description": "Arizonski čempres na štapu – prodaja sadnica, stablašica sa loptastom krošnjom za simetrične zasade. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/arizonski-cempres-na-stapu",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/cikas-palma",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Cikas palma – prodaja, cena na upit",
+      "description": "Cikas palma – prodaja, egzotična biljka nalik palmi sa tamnozelenim perastim lišćem. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/cikas-palma",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/magnolija-zimzelena",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Magnolija zimzelena – prodaja sadnica, cena na upit",
+      "description": "Magnolija zimzelena – prodaja sadnica, zimzelena magnolija sa krupnim mirisnim cvetovima. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/magnolija-zimzelena",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/magnolija-listopadna",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Magnolija listopadna – prodaja sadnica, cena na upit",
+      "description": "Magnolija listopadna – prodaja sadnica, listopadna magnolija sa krupnim prolećnim cvetovima nalik tulipanima. Cena na upit, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/magnolija-listopadna",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 22
+    },
+    {
+      "path": "/sadnice/ziva-ograda",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Sadnice za živu ogradu – prodaja, cene i poređenje vrsta | Rasadnik Tilija",
+      "description": "Prodaja sadnica za živu ogradu – Tuja Smaragd, Lejlandi, Lovor višnja, Fotinija. Poređenje brzine rasta, gustine i cena. Dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/ziva-ograda",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "internalLinkCount": 33
+    },
+    {
+      "path": "/sadnice/cetinari",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Četinari – prodaja sadnica, cene i poređenje vrsta | Rasadnik Tilija",
+      "description": "Prodaja četinara – Tuja Smaragd, Lejlandi, Tisa, Crni bor, Plava smrča i drugi. Zimzeleni izbor za živu ogradu i solitere. Dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/cetinari",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "internalLinkCount": 41
+    },
+    {
+      "path": "/sadnice/liscari",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Lišćari – prodaja sadnica ukrasnog drveća | Rasadnik Tilija",
+      "description": "Prodaja lišćarskog drveća – Katalpa, Magnolija Grandiflora, Japanska trešnja, Japanski javor, Bambus. Sadnice za hlad i ukras. Dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/liscari",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "internalLinkCount": 50
+    },
+    {
+      "path": "/sadnice/siblje",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Ukrasno šiblje – prodaja sadnica za baštu | Rasadnik Tilija",
+      "description": "Prodaja ukrasnog šiblja – Hortenzija, Hibiskus, Spirea, Božur, Lonicera i drugi. Žbunje za cvetanje, bordure i nisku živu ogradu. Dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/siblje",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "internalLinkCount": 42
+    },
+    {
+      "path": "/sadnice/perene",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Perene (trajnice) – prodaja sadnica za baštu | Rasadnik Tilija",
+      "description": "Prodaja perena – Hosta, Sedum, Iris, Hemerocallis, Astilba i druge trajnice za sunce i senku. Posadite jednom, cvetaju svake godine. Dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/perene",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "internalLinkCount": 45
+    },
+    {
+      "path": "/sadnice/mediteranske",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Mediteranske biljke – prodaja sadnica | Rasadnik Tilija",
+      "description": "Prodaja mediteranskih biljaka – Maslina, Italijanski čempres, Palma, Bonsai. Unesite mediteranski stil u dvorište. Dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/mediteranske",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "internalLinkCount": 24
+    },
+    {
+      "path": "/sadnice/zemlja-i-malc",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Zemlja i malč – prodaja, cene po džaku | Rasadnik Tilija",
+      "description": "Prodaja malča i humusa – crveni malč, malč od borove kore, organski humus. Džakovi od 50-60 litara, dostava širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/sadnice/zemlja-i-malc",
+      "jsonLdCount": 2,
+      "jsonLdTypes": [
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "internalLinkCount": 20
+    },
+    {
+      "path": "/products/2",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Sadnice na prodaju – strana 2/10 | Rasadnik Tilija",
+      "description": "Pregled sadnica iz Rasadnika Tilija, strana 2 od 10. Četinari, lišćari, šiblje, perene i živa ograda uz dostavu širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/products/2",
+      "jsonLdCount": 0,
+      "jsonLdTypes": [],
+      "internalLinkCount": 35
+    },
+    {
+      "path": "/products/3",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Sadnice na prodaju – strana 3/10 | Rasadnik Tilija",
+      "description": "Pregled sadnica iz Rasadnika Tilija, strana 3 od 10. Četinari, lišćari, šiblje, perene i živa ograda uz dostavu širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/products/3",
+      "jsonLdCount": 0,
+      "jsonLdTypes": [],
+      "internalLinkCount": 35
+    },
+    {
+      "path": "/products/4",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Sadnice na prodaju – strana 4/10 | Rasadnik Tilija",
+      "description": "Pregled sadnica iz Rasadnika Tilija, strana 4 od 10. Četinari, lišćari, šiblje, perene i živa ograda uz dostavu širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/products/4",
+      "jsonLdCount": 0,
+      "jsonLdTypes": [],
+      "internalLinkCount": 35
+    },
+    {
+      "path": "/products/5",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Sadnice na prodaju – strana 5/10 | Rasadnik Tilija",
+      "description": "Pregled sadnica iz Rasadnika Tilija, strana 5 od 10. Četinari, lišćari, šiblje, perene i živa ograda uz dostavu širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/products/5",
+      "jsonLdCount": 0,
+      "jsonLdTypes": [],
+      "internalLinkCount": 35
+    },
+    {
+      "path": "/products/6",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Sadnice na prodaju – strana 6/10 | Rasadnik Tilija",
+      "description": "Pregled sadnica iz Rasadnika Tilija, strana 6 od 10. Četinari, lišćari, šiblje, perene i živa ograda uz dostavu širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/products/6",
+      "jsonLdCount": 0,
+      "jsonLdTypes": [],
+      "internalLinkCount": 35
+    },
+    {
+      "path": "/products/7",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Sadnice na prodaju – strana 7/10 | Rasadnik Tilija",
+      "description": "Pregled sadnica iz Rasadnika Tilija, strana 7 od 10. Četinari, lišćari, šiblje, perene i živa ograda uz dostavu širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/products/7",
+      "jsonLdCount": 0,
+      "jsonLdTypes": [],
+      "internalLinkCount": 35
+    },
+    {
+      "path": "/products/8",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Sadnice na prodaju – strana 8/10 | Rasadnik Tilija",
+      "description": "Pregled sadnica iz Rasadnika Tilija, strana 8 od 10. Četinari, lišćari, šiblje, perene i živa ograda uz dostavu širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/products/8",
+      "jsonLdCount": 0,
+      "jsonLdTypes": [],
+      "internalLinkCount": 35
+    },
+    {
+      "path": "/products/9",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Sadnice na prodaju – strana 9/10 | Rasadnik Tilija",
+      "description": "Pregled sadnica iz Rasadnika Tilija, strana 9 od 10. Četinari, lišćari, šiblje, perene i živa ograda uz dostavu širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/products/9",
+      "jsonLdCount": 0,
+      "jsonLdTypes": [],
+      "internalLinkCount": 35
+    },
+    {
+      "path": "/products/10",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Sadnice na prodaju – strana 10/10 | Rasadnik Tilija",
+      "description": "Pregled sadnica iz Rasadnika Tilija, strana 10 od 10. Četinari, lišćari, šiblje, perene i živa ograda uz dostavu širom Srbije.",
+      "canonical": "https://rasadniktilija.rs/products/10",
+      "jsonLdCount": 0,
+      "jsonLdTypes": [],
+      "internalLinkCount": 33
+    },
+    {
+      "path": "/blog/fotinija-ili-lejlandi-ziva-ograda-poredjenje",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Fotinija ili lejlandi za živu ogradu — koji je bolji izbor?<!-- --> – Rasadnik Tilija",
+      "description": "Lejlandi raste najbrže, fotinija je najšarenija. Upoređujemo brzinu rasta, izgled, otpornost na mraz i cenu, da lakše izaberete pravu biljku za svoju živu ogradu.",
+      "canonical": "https://rasadniktilija.rs/blog/fotinija-ili-lejlandi-ziva-ograda-poredjenje",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 24
+    },
+    {
+      "path": "/blog/bonsai-masline-nega-oblikovanje-prezimljavanje",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Bonsai masline – nega, oblikovanje i prezimljavanje<!-- --> – Rasadnik Tilija",
+      "description": "Maslina je jedna od najomiljenijih vrsta za bonsai zahvaljujući kvrgavom, izražajnom stablu i izdržljivosti. Objašnjavamo zalivanje, orezivanje i, najvažnije, kako je prezimiti u saksiji.",
+      "canonical": "https://rasadniktilija.rs/blog/bonsai-masline-nega-oblikovanje-prezimljavanje",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/cikas-palma-nega-saksija-prezimljavanje",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Cikas palma – nega, saksijsko gajenje i prezimljavanje<!-- --> – Rasadnik Tilija",
+      "description": "Cikas palma nije prava palma, već drevna, izuzetno sporo rastuća biljka tvrdog, perastog lišća. Objašnjavamo zalivanje, lokaciju i kako je prezimiti u našim uslovima.",
+      "canonical": "https://rasadniktilija.rs/blog/cikas-palma-nega-saksija-prezimljavanje",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/pom-pom-siblje-oblikovanje-nega",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Pom pom šiblje – oblikovanje i nega modernog stila &#x27;oblačića&#x27;<!-- --> – Rasadnik Tilija",
+      "description": "Pom pom je stil orezivanja zimzelenog šiblja u zasebne, zaokružene &quot;oblačiće&quot; zelenila na ogoljenim granama — moderan, skulpturalan akcenat za dvorište. Objašnjavamo kako se oblikuje i neguje.",
+      "canonical": "https://rasadniktilija.rs/blog/pom-pom-siblje-oblikovanje-nega",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/pirakanta-sadnja-nega-bobice-ziva-ograda",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Pirakanta – sadnja i nega bodljikavog žbuna sa jarkim bobicama<!-- --> – Rasadnik Tilija",
+      "description": "Pirakanta &#x27;Red Column&#x27; je gust, bodljikav zimzeleni žbun sa belim prolećnim cvetom i upečatljivim crveno-narandžastim bobicama koje ostaju do zime — odličan i kao sigurnosna živa ograda.",
+      "canonical": "https://rasadniktilija.rs/blog/pirakanta-sadnja-nega-bobice-ziva-ograda",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 26
+    },
+    {
+      "path": "/blog/pennisetum-alopecuroides-sadnja-nega-lisicji-rep",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Pennisetum alopecuroides (lisičji rep) – sadnja i nega ukrasne trave<!-- --> – Rasadnik Tilija",
+      "description": "Pennisetum alopecuroides, poznat kao lisičji rep, moderna je ukrasna trava mekih, dlakavih cvasti koja krasi bordure i pejzažne kompozicije od avgusta do duboke jeseni. Objašnjavamo sadnju, negu i rezidbu.",
+      "canonical": "https://rasadniktilija.rs/blog/pennisetum-alopecuroides-sadnja-nega-lisicji-rep",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/tuja-orientalis-sadnja-nega",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Tuja Orientalis – sadnja i nega kompaktne azijske tuje<!-- --> – Rasadnik Tilija",
+      "description": "Tuja Orientalis je kompaktnija, sporije rastuća alternativa tuji Smaragd — idealna kad prostor u bašti ili na terasi ne dozvoljava veliku živu ogradu. Objašnjavamo razliku između ove dve tuje, sadnju i negu.",
+      "canonical": "https://rasadniktilija.rs/blog/tuja-orientalis-sadnja-nega",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/juniperus-horizontalis-sadnja-nega-pokrivac-tla",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Juniperus Horizontalis – sadnja i nega četinara koji prekriva tlo<!-- --> – Rasadnik Tilija",
+      "description": "Juniperus Horizontalis je nizak, gusto rastući četinar koji poput tepiha prekriva kosine, kamenjare i teško dostupne delove bašte, uz gotovo nikakvu negu. Objašnjavamo sadnju, razmak i upotrebu.",
+      "canonical": "https://rasadniktilija.rs/blog/juniperus-horizontalis-sadnja-nega-pokrivac-tla",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/crni-bor-brepo-sadnja-nega",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Crni bor &#x27;Brepo&#x27; – patuljasti četinar za male bašte, kuglasta forma i forma na štapu<!-- --> – Rasadnik Tilija",
+      "description": "Crni bor &#x27;Brepo&#x27; je patuljasti kultivar crnog bora koji zadržava svu njegovu izdržljivost u mnogo manjem formatu — nudimo ga u kuglastoj formi i kao stablašicu (bor na štapu). Objašnjavamo razliku i negu.",
+      "canonical": "https://rasadniktilija.rs/blog/crni-bor-brepo-sadnja-nega",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 24
+    },
+    {
+      "path": "/blog/beli-bor-sadnja-nega",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Beli bor – sadnja i nega izdržljivog četinara za velika dvorišta<!-- --> – Rasadnik Tilija",
+      "description": "Beli bor je visoko, otporno zimzeleno drvo prepoznatljive narandžasto-sive kore, koje podnosi sušu, vetar i siromašna zemljišta bolje od većine četinara. Objašnjavamo sadnju, negu i gde mu je mesto.",
+      "canonical": "https://rasadniktilija.rs/blog/beli-bor-sadnja-nega",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/zelena-smrca-sadnja-nega-novogodisnja-jelka",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Zelena smrča – sadnja, nega i tradicionalna novogodišnja jelka<!-- --> – Rasadnik Tilija",
+      "description": "Zelena smrča je klasična, gusta tamnozelena jelka iz detinjstva — tradicionalni izbor za Novu godinu i odličan materijal za visoku živu ogradu. Objašnjavamo sadnju, negu i razliku u odnosu na plavu smrču.",
+      "canonical": "https://rasadniktilija.rs/blog/zelena-smrca-sadnja-nega-novogodisnja-jelka",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/aris-sadnja-nega-listopadni-cetinar",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Ariš – sadnja i nega jedinog listopadnog četinara u našoj ponudi<!-- --> – Rasadnik Tilija",
+      "description": "Ariš je neobičan četinar koji, za razliku od ostalih, u jesen žuti i gubi iglice, da bi se svakog proleća ponovo zazelenio. Objašnjavamo sadnju, negu i zašto je odlično rešenje za upečatljivu jesenju boju.",
+      "canonical": "https://rasadniktilija.rs/blog/aris-sadnja-nega-listopadni-cetinar",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/himalajski-bor-sadnja-nega",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Himalajski bor – sadnja i nega četinara dugih, svilenkastih iglica<!-- --> – Rasadnik Tilija",
+      "description": "Himalajski bor prepoznatljiv je po dugim, mekim, plavo-zelenim iglicama koje vise u elegantnim pramenovima — upečatljiv soliter za veće dvorište ili park. Objašnjavamo sadnju i negu.",
+      "canonical": "https://rasadniktilija.rs/blog/himalajski-bor-sadnja-nega",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/bor-krivulj-pinus-mugo-sadnja-nega",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Bor krivulj (Pinus mugo) – sadnja i nega niskog planinskog bora<!-- --> – Rasadnik Tilija",
+      "description": "Bor krivulj je nizak, gusto razgranat planinski bor koji raste u širinu umesto u visinu — savršen za kamenjare, kosine i manje bašte. Objašnjavamo sadnju, negu i upotrebu.",
+      "canonical": "https://rasadniktilija.rs/blog/bor-krivulj-pinus-mugo-sadnja-nega",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/plava-jela-sadnja-nega",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Plava jela – sadnja i nega mekih, neubodljivih plavih iglica<!-- --> – Rasadnik Tilija",
+      "description": "Plava jela je impozantan četinar srebrnasto-plavih, mekih iglica i pravilne piramidalne krošnje — tradicionalan izbor za novogodišnju jelku, a za razliku od plave smrče, iglice joj nisu oštre. Objašnjavamo sadnju i negu.",
+      "canonical": "https://rasadniktilija.rs/blog/plava-jela-sadnja-nega",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/vrba-placuca-sadnja-nega",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Vrba plačuća – sadnja i nega drveta za obale i velika dvorišta<!-- --> – Rasadnik Tilija",
+      "description": "Vrba plačuća je prepoznatljivo drvo visećih grana koje traži vlagu i prostor. Objašnjavamo gde je saditi, kako je negovati i zašto treba paziti na rastojanje od kuće i instalacija.",
+      "canonical": "https://rasadniktilija.rs/blog/vrba-placuca-sadnja-nega",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 25
+    },
+    {
+      "path": "/blog/dud-sadnja-nega",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Dud – sadnja i nega izdržljivog drveta za hlad i plodove<!-- --> – Rasadnik Tilija",
+      "description": "Dud je brzorastuće, izdržljivo drvo koje pruža gust hlad i slatke plodove uz minimalnu negu. Objašnjavamo sadnju, negu i na šta obratiti pažnju ako ga sadite uz dvorište ili ulaz.",
+      "canonical": "https://rasadniktilija.rs/blog/dud-sadnja-nega",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 24
+    },
+    {
+      "path": "/blog/jablan-topola-sadnja-nega",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Jablan (italijanska topola) – brzorastuća zaštita od vetra i pogleda<!-- --> – Rasadnik Tilija",
+      "description": "Jablan je visoko, usko drvo koje najbrže od svih stvara živu ogradu ili vetrozaštitni pojas. Objašnjavamo sadnju, razmak i zašto treba paziti na rastojanje od kuće.",
+      "canonical": "https://rasadniktilija.rs/blog/jablan-topola-sadnja-nega",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 25
+    },
+    {
+      "path": "/blog/japanska-jabuka-malus-floribunda-sadnja-nega",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Japanska jabuka – obilno prolećno cvetanje za manja dvorišta<!-- --> – Rasadnik Tilija",
+      "description": "Japanska jabuka je ukrasno drvo koje se u proleće prekrije obiljem ružičasto-belih cvetova. Objašnjavamo sadnju, negu i zašto je odličan izbor za manje dvorište.",
+      "canonical": "https://rasadniktilija.rs/blog/japanska-jabuka-malus-floribunda-sadnja-nega",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/cvetajuci-jasen-sadnja-nega",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Cvetajući jasen – retkost među jasenovima, mirisno prolećno cvetanje<!-- --> – Rasadnik Tilija",
+      "description": "Cvetajući jasen je, za razliku od većine jasenova, drvo koje se u proleće prekrije mirisnim belim cvetnim metlicama. Objašnjavamo sadnju, negu i zašto je dobar izbor za manje dvorište.",
+      "canonical": "https://rasadniktilija.rs/blog/cvetajuci-jasen-sadnja-nega",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 24
+    },
+    {
+      "path": "/blog/oblikovana-drveca-male-dvoriste-bagrem-grab",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Kuglasti bagrem i stubasti grab – oblikovana drveca za male dvorišta<!-- --> – Rasadnik Tilija",
+      "description": "Kuglasti bagrem i stubasti grab su dva drveta prirodno uskog ili zaobljenog oblika, bez potrebe za agresivnim rezanjem. Objašnjavamo kada je koje bolji izbor za manji prostor.",
+      "canonical": "https://rasadniktilija.rs/blog/oblikovana-drveca-male-dvoriste-bagrem-grab",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 24
+    },
+    {
+      "path": "/blog/javori-za-dvoriste-vrste-i-izbor",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Javori za dvorište – crveni javor, javor mleč i javor šećerac<!-- --> – Rasadnik Tilija",
+      "description": "Crveni javor, javor mleč i javor šećerac su tri popularna javora za srpska dvorišta i parkove, svaki sa svojom prednošću. Pomažemo vam da izaberete onaj koji odgovara vašem prostoru.",
+      "canonical": "https://rasadniktilija.rs/blog/javori-za-dvoriste-vrste-i-izbor",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 28
+    },
+    {
+      "path": "/blog/crvena-sljiva-pissardii-sadnja-nega",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Crvena šljiva (Pissardii) – ukrasno drvo tamnocrvenog lišća<!-- --> – Rasadnik Tilija",
+      "description": "Crvena šljiva Pissardii nosi tamnocrveno, skoro ljubičasto lišće tokom cele sezone, a u rano proleće i nežne cvetove. Objašnjavamo sadnju, negu i gde joj je mesto u dvorištu.",
+      "canonical": "https://rasadniktilija.rs/blog/crvena-sljiva-pissardii-sadnja-nega",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 25
+    },
+    {
+      "path": "/blog/liriodendron-tulipanovo-drvo-sadnja-nega",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Liriodendron (tulipanovo drvo) – impozantno drvo za velike prostore<!-- --> – Rasadnik Tilija",
+      "description": "Liriodendron, poznat i kao tulipanovo drvo, jedno je od najviših listopadnih drveća sa neobičnim lišćem i cvetovima nalik tulipanu. Objašnjavamo kome je namenjeno i kako se sadi.",
+      "canonical": "https://rasadniktilija.rs/blog/liriodendron-tulipanovo-drvo-sadnja-nega",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 24
+    },
+    {
+      "path": "/blog/albicija-sadnja-nega-cvetanje",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Albicija – egzotično drvo svilenkastih cvetova za srpska dvorišta<!-- --> – Rasadnik Tilija",
+      "description": "Albicija je egzotično drvo paprativog lišća i svilenkastih ružičastih cvasti koje leto čini posebnim. Objašnjavamo sadnju, negu i koliko dobro podnosi naše zime.",
+      "canonical": "https://rasadniktilija.rs/blog/albicija-sadnja-nega-cvetanje",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/japanska-tresnja-royal-burgundy-sadnja-nega",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Japanska trešnja &#x27;Royal Burgundy&#x27; – tamnoljubičasto lišće i prolećni cvetovi<!-- --> – Rasadnik Tilija",
+      "description": "Japanska trešnja &#x27;Royal Burgundy&#x27; nosi tamnoljubičasto, skoro crno lišće tokom cele sezone, a u proleće se prekrije ružičastim cvetovima. Objašnjavamo sadnju, negu i gde joj je mesto u dvorištu.",
+      "canonical": "https://rasadniktilija.rs/blog/japanska-tresnja-royal-burgundy-sadnja-nega",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/arizonski-cempres-sadnja-nega-ziva-ograda",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Arizonski čempres – brzorastuća alternativa lejlandiju za živu ogradu<!-- --> – Rasadnik Tilija",
+      "description": "Arizonski čempres je četinar sivkasto-plavih iglica koji brzo formira gustu živu ogradu i, za razliku od lejlandija, bolje podnosi sušu i siromašnija zemljišta. Objašnjavamo sadnju, negu i kada je bolji izbor od lejlandija.",
+      "canonical": "https://rasadniktilija.rs/blog/arizonski-cempres-sadnja-nega-ziva-ograda",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 26
+    },
+    {
+      "path": "/blog/kedar-sadnja-nega-plavi-atlas-kedar",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Kedar (plavi atlas kedar) – veličanstven četinar, ali pazite na prostor<!-- --> – Rasadnik Tilija",
+      "description": "Plavi atlas kedar je jedan od najimpozantnijih četinara koje možete posaditi — ali u zrelosti postaje ogromno drvo. Objašnjavamo koliko prostora mu je zaista potrebno, kako se sadi i u čemu se razlikuje od plave smrče i plave jele.",
+      "canonical": "https://rasadniktilija.rs/blog/kedar-sadnja-nega-plavi-atlas-kedar",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/visterija-sadnja-nega-cvetanje-pergola",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Visterija – zašto ne cveta i kako je posaditi na pergolu<!-- --> – Rasadnik Tilija",
+      "description": "Visterija je jedna od najspektakularnijih puzavica kada procveta, ali veliki broj vlasnika se žali da njihova godinama ne cveta. Objašnjavamo pravi razlog, kako je posaditi na pergolu ili ogradu i kako je orezati za cvetanje.",
+      "canonical": "https://rasadniktilija.rs/blog/visterija-sadnja-nega-cvetanje-pergola",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/ruzmarin-sadnja-nega-prezimljavanje",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Ruzmarin – sadnja, nega i kako ga prezimiti u Srbiji<!-- --> – Rasadnik Tilija",
+      "description": "Ruzmarin je mirisno mediteransko šiblje koje je i dekorativno i korisno u kuhinji, ali u oštrijim zimama Srbije zahteva zaštitu. Objašnjavamo pravilnu sadnju, negu i, najvažnije, kako ga uspešno prezimiti.",
+      "canonical": "https://rasadniktilija.rs/blog/ruzmarin-sadnja-nega-prezimljavanje",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/crni-bor-sadnja-nega-otporno-drvo",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Crni bor – najotporniji četinar za vetrovita i suva dvorišta<!-- --> – Rasadnik Tilija",
+      "description": "Crni bor podnosi vetar, sušu i gradsku prašinu bolje od gotovo svakog drugog četinara u Srbiji. Objašnjavamo zašto je odličan izbor za veća, izložena dvorišta i pošumljavanje, i kako ga pravilno posaditi.",
+      "canonical": "https://rasadniktilija.rs/blog/crni-bor-sadnja-nega-otporno-drvo",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/crveni-hrast-sadnja-nega-brzorastuce-drvo",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Crveni hrast – brzorastuće drvo sa vatreno crvenom jesenjom bojom<!-- --> – Rasadnik Tilija",
+      "description": "Crveni hrast raste znatno brže od našeg domaćeg hrasta, a u jesen se prekrije upečatljivom vatreno crvenom bojom. Objašnjavamo zašto je odličan izbor za veća dvorišta i parkove, i kako ga pravilno posaditi.",
+      "canonical": "https://rasadniktilija.rs/blog/crveni-hrast-sadnja-nega-brzorastuce-drvo",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 24
+    },
+    {
+      "path": "/blog/magnolija-soulangeana-sadnja-nega-cvetanje",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Magnolija Soulangeana – prolećno cvetanje pre nego što se pojavi list<!-- --> – Rasadnik Tilija",
+      "description": "Magnolija Soulangeana je listopadna magnolija koja se u ranom proleću, dok su grane još gole, prekrije krupnim ružičasto-belim cvetovima nalik tulipanima. Objašnjavamo razliku od zimzelene magnolije i kako je pravilno saditi.",
+      "canonical": "https://rasadniktilija.rs/blog/magnolija-soulangeana-sadnja-nega-cvetanje",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/judino-drvo-sadnja-nega-cvetanje-na-grani",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Judino drvo – cvetovi direktno na granama, bez premca u proleće<!-- --> – Rasadnik Tilija",
+      "description": "Judino drvo ima jedinstvenu osobinu — ružičasto-magenta cvetovi niču direktno iz kore grana i debla, pre nego što se pojavi list. Objašnjavamo zašto je ovo mediteransko drvo sve traženije i za srpska dvorišta.",
+      "canonical": "https://rasadniktilija.rs/blog/judino-drvo-sadnja-nega-cvetanje-na-grani",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/javor-crimson-king-sadnja-nega-boja-lista",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Javor &#x27;Crimson King&#x27; – drvo koje celo leto nosi ljubičasto lišće<!-- --> – Rasadnik Tilija",
+      "description": "Javor &#x27;Crimson King&#x27; tokom cele vegetacije nosi duboko ljubičasto-crveno lišće, umesto da tu boju pokaže tek u jesen kao većina drveća. Objašnjavamo zašto je ovo jedan od najupečatljivijih akcenata za svako dvorište.",
+      "canonical": "https://rasadniktilija.rs/blog/javor-crimson-king-sadnja-nega-boja-lista",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/lavanda-sadnja-nega-rezidba",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Lavanda – sadnja, nega i rezidba<!-- --> – Rasadnik Tilija",
+      "description": "Lavanda je mirisna mediteranska perena koja u Srbiji često propadne zbog previše vlage ili pogrešne rezidbe. Objašnjavamo kako i gde je saditi, kada orezivati i kako je provesti kroz zimu.",
+      "canonical": "https://rasadniktilija.rs/blog/lavanda-sadnja-nega-rezidba",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/bozur-sadnja-nega-zasto-ne-cveta",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Božur – sadnja, nega i zašto ne cveta<!-- --> – Rasadnik Tilija",
+      "description": "Božur je vrtna klasika koja može ostati na istom mestu i 50 godina, ali ume i godinama da ne procveta ako je pogrešno posađen. Objašnjavamo pravu dubinu sadnje, negu i najčešći razlog necvetanja.",
+      "canonical": "https://rasadniktilija.rs/blog/bozur-sadnja-nega-zasto-ne-cveta",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/tisa-sadnja-nega-ziva-ograda-vekovima",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Tisa – živa ograda koja traje generacijama<!-- --> – Rasadnik Tilija",
+      "description": "Tisa je jedan od najdugovečnijih četinara na svetu i jedina živa ograda koja uspeva i u dubokoj senci, gde tuja i čempres jedva opstaju. Objašnjavamo zašto je tisa najisplativija dugoročna investicija za vaše dvorište.",
+      "canonical": "https://rasadniktilija.rs/blog/tisa-sadnja-nega-ziva-ograda-vekovima",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 27
+    },
+    {
+      "path": "/blog/lipa-sadnja-nega-medonosna-cvet-za-caj",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Lipa – sadnja, nega i cvet koji se bere za čaj<!-- --> – Rasadnik Tilija",
+      "description": "Lipa je drvo po kom je naš rasadnik dobio ime — dugovečno, mirisno i medonosno, cenjeno vekovima zbog hlada, cveta za čaj i privlačenja pčela. Objašnjavamo razlike između krupnolisne, sitnolisne i srebrne lipe i kako ih saditi i negovati.",
+      "canonical": "https://rasadniktilija.rs/blog/lipa-sadnja-nega-medonosna-cvet-za-caj",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 26
+    },
+    {
+      "path": "/blog/forzicija-sadnja-cvetanje-orezivanje",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Forzicija – prva najava proleća: sadnja, cvetanje i orezivanje<!-- --> – Rasadnik Tilija",
+      "description": "Forzicija je žbun koji svake godine prvi javlja da je proleće stiglo — gole grane se za nekoliko dana prekriju gustim žutim cvetom, pre nego što se pojavi i jedan list. Objašnjavamo kako je saditi, negovati i, najvažnije, kada je orezati.",
+      "canonical": "https://rasadniktilija.rs/blog/forzicija-sadnja-cvetanje-orezivanje",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/palma-za-dvoriste-da-li-podnosi-mraz",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Palma za dvorište – koja vrsta podnosi mraz u Srbiji?<!-- --> – Rasadnik Tilija",
+      "description": "Palma momentalno unosi mediteranski šmek u dvorište ili terasu, ali najčešće pitanje glasi — da li uopšte može da preživi srpsku zimu? Objašnjavamo koje vrste palmi su dovoljno otporne, kako ih saditi i kako ih zaštititi tokom hladnih meseci.",
+      "canonical": "https://rasadniktilija.rs/blog/palma-za-dvoriste-da-li-podnosi-mraz",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/simsir-zuti-listovi-moljac-nega",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Šimšir žuti i suši se? Moljac, bolesti i pravilna nega<!-- --> – Rasadnik Tilija",
+      "description": "Šimšir je decenijama bio najpouzdanija živa ograda u srpskim dvorištima — dok se nije pojavio šimširov moljac. Objašnjavamo kako prepoznati moljca i gljivične bolesti, zašto listovi žute i kako pravilno negovati i orezati šimšir.",
+      "canonical": "https://rasadniktilija.rs/blog/simsir-zuti-listovi-moljac-nega",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 26
+    },
+    {
+      "path": "/blog/japanska-tresnja-sakura-cvetanje-sadnja",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Japanska trešnja (sakura) – cvetanje, sadnja i nega<!-- --> – Rasadnik Tilija",
+      "description": "Japanska trešnja je drvo čije prolećno cvetanje pretvara dvorište u prizor vredan japanskih bašti — nekoliko nedelja bele ili roze bujice cveta pre nego što se razviju listovi. Objašnjavamo kada cveta, kako je saditi i negovati.",
+      "canonical": "https://rasadniktilija.rs/blog/japanska-tresnja-sakura-cvetanje-sadnja",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/breza-sadnja-nega-koren-pored-kuce",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Breza – sadnja, nega i da li joj koren šteti temeljima<!-- --> – Rasadnik Tilija",
+      "description": "Breza je jedno od najprepoznatljivijih drveta u srpskim dvorištima, zahvaljujući beloj kori i vitkim granama — ali i tema stalnih nedoumica oko toga koliko daleko od kuće treba da bude posađena. Objašnjavamo sve, od sadnje do rezidbe.",
+      "canonical": "https://rasadniktilija.rs/blog/breza-sadnja-nega-koren-pored-kuce",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 24
+    },
+    {
+      "path": "/blog/ruza-sadnja-nega-rezidba-zastita-zimi",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Ruža – sadnja, nega, rezidba i zaštita zimi<!-- --> – Rasadnik Tilija",
+      "description": "Ruža je najtraženija baštenska biljka u Srbiji — ali i jedna od najčešće pogrešno orezanih i negovanih. Objašnjavamo kada i kako orezati ružu, zašto ne cveta i kako je zaštititi preko zime.",
+      "canonical": "https://rasadniktilija.rs/blog/ruza-sadnja-nega-rezidba-zastita-zimi",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/plava-smrca-sadnja-nega-cena",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Plava smrča – sadnja, nega i zašto joj iglice žute<!-- --> – Rasadnik Tilija",
+      "description": "Plava smrča je jedan od najtraženijih soliterskih četinara u srpskim dvorištima, zahvaljujući upečatljivoj srebrnasto-plavoj boji iglica koja ne bledi tokom godine. Objašnjavamo kako je posaditi, negovati i prepoznati najčešće probleme.",
+      "canonical": "https://rasadniktilija.rs/blog/plava-smrca-sadnja-nega-cena",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/japanski-javor-sadnja-nega-polusenka",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Japanski javor – sadnja, nega i zašto suše listovi<!-- --> – Rasadnik Tilija",
+      "description": "Japanski javor je jedno od najelegantnijih ukrasnih drveta za manja dvorišta, poznato po finom, isečenom lišću koje se u jesen oboji u vatrene nijanse. Objašnjavamo gde ga posaditi, kako ga negovati i zašto mu listovi često suše na ivicama.",
+      "canonical": "https://rasadniktilija.rs/blog/japanski-javor-sadnja-nega-polusenka",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/likvidambar-jesenje-boje-sadnja-nega",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Likvidambar – drvo sa najlepšom jesenjom bojom: sadnja i nega<!-- --> – Rasadnik Tilija",
+      "description": "Likvidambar je ukrasno drvo zvezdastih listova koje se u jesen obasjaju kombinacijom crvene, narandžaste, žute i ljubičaste boje — jedna od najefektnijih jesenjih paleta među svim drvećem. Objašnjavamo zašto je boja tako intenzivna i kako ga pravilno saditi i negovati.",
+      "canonical": "https://rasadniktilija.rs/blog/likvidambar-jesenje-boje-sadnja-nega",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 24
+    },
+    {
+      "path": "/blog/platan-sadnja-nega-gradsko-drvo",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Platan – sadnja, nega i zašto je najotpornije drvo za senku<!-- --> – Rasadnik Tilija",
+      "description": "Platan podnosi zagađenje, vrućinu i siromašno gradsko zemljište bolje od većine drugog drveća, a daje ogromnu, dugotrajnu senku. Objašnjavamo koliko prostora mu zapravo treba i kako ga pravilno posaditi i negovati.",
+      "canonical": "https://rasadniktilija.rs/blog/platan-sadnja-nega-gradsko-drvo",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 24
+    },
+    {
+      "path": "/blog/malc-za-baste-vrste-primena-cena",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Malč za baštu – vrste, cena i kako ga pravilno postaviti<!-- --> – Rasadnik Tilija",
+      "description": "Malč čuva vlagu u zemlji i do 30%, sprečava korov i štiti koren biljaka — ali koji tip odabrati i koliko vam zapravo treba? Objašnjavamo razliku između crvenog malča, malča od borove kore i humusa, kako se postavlja i po kojoj ceni ga nudimo.",
+      "canonical": "https://rasadniktilija.rs/blog/malc-za-baste-vrste-primena-cena",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 25
+    },
+    {
+      "path": "/blog/bambus-da-li-je-invazivan-sadnja-nega",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Bambus za živu ogradu – da li je invazivan i kako ga saditi u Srbiji<!-- --> – Rasadnik Tilija",
+      "description": "Bambus zvuči primamljivo za brzu, gustu ogradu — ali skoro svako prvo pomisli &quot;hoće li mi preplaviti dvorište&quot;. Odgovor zavisi od vrste. Objašnjavamo razliku između invazivnog i bezbednog bambusa, koju vrstu mi gajimo i zašto, i kako ga saditi i negovati.",
+      "canonical": "https://rasadniktilija.rs/blog/bambus-da-li-je-invazivan-sadnja-nega",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 26
+    },
+    {
+      "path": "/blog/italijanski-cempres-sadnja-nega-mraz",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Italijanski (toskanski) čempres – da li podnosi srpske zime: sadnja, nega i zašto se suši<!-- --> – Rasadnik Tilija",
+      "description": "Italijanski čempres unosi mediteranski, toskanski šmek u dvorište — ali najveće pitanje kod nas je da li preživljava zimu. Saznajte tačnu granicu mraza, gde ga saditi da bude bezbedan, i zašto grane žute ili se suše (najčešće nije mraz, nego voda).",
+      "canonical": "https://rasadniktilija.rs/blog/italijanski-cempres-sadnja-nega-mraz",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 26
+    },
+    {
+      "path": "/blog/zasto-tuja-zuti-i-susi-se",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Zašto tuja žuti i suši se — kako da prepoznate pravi uzrok (i da li je normalno)<!-- --> – Rasadnik Tilija",
+      "description": "Tuja požutela ili osušila vrhove grana? Pre nego što posumnjate na bolest, proverite da li je reč o potpuno normalnoj jesenjoj promeni iglica. U ovom vodiču pokazujemo kako da prepoznate šest najčešćih uzroka žućenja i sušenja tuje — od zimske opekotine do grinja — i tačno šta da uradite za svaki.",
+      "canonical": "https://rasadniktilija.rs/blog/zasto-tuja-zuti-i-susi-se",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 24
+    },
+    {
+      "path": "/blog/magnolija-grandiflora-sadnja-i-nega",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Magnolija Grandiflora – jedina zimzelena magnolija: sadnja, nega i zašto ne cveta<!-- --> – Rasadnik Tilija",
+      "description": "Magnolija Grandiflora ne cveta iako je zdrava i lepa? Najčešće je razlog jednostavan — mladost biljke. Saznajte kada prva magnolija procveta, zašto gubi pojedinačne listove (i kad je to normalno), kako je saditi i negovati.",
+      "canonical": "https://rasadniktilija.rs/blog/magnolija-grandiflora-sadnja-i-nega",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/hibiskus-zasto-ne-cveta-nega",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Hibiskus – zašto gubi pupoljke i ne cveta: kompletan vodič<!-- --> – Rasadnik Tilija",
+      "description": "Hibiskus gubi pupoljke pre cvetanja? Kriv je gotovo uvek stres — neredovno zalivanje, nagle promene temperature ili premalo sunca. Saznajte pravi uzrok, kada rezati, koliko sunca i vode treba, i da li podnosi srpske zime.",
+      "canonical": "https://rasadniktilija.rs/blog/hibiskus-zasto-ne-cveta-nega",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/katalpa-sadnja-i-nega",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Katalpa – brzorastuće drvo za hlad u dvorištu: sadnja i nega<!-- --> – Rasadnik Tilija",
+      "description": "Katalpa je brzorastuće ukrasno drvo sa ogromnim listovima i mirisnim belim cvetovima – savršeno za hlad u dvorištu. Saznajte kada i kako je saditi i šta je katalpa na štapu za manja dvorišta.",
+      "canonical": "https://rasadniktilija.rs/blog/katalpa-sadnja-i-nega",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/lejlandi-sadnja-i-nega",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Lejlandi – najbrža živa ograda u Srbiji: sadnja, nega i orezivanje<!-- --> – Rasadnik Tilija",
+      "description": "Lejlandi je apsolutni šampion brzine rasta – i do 100 cm godišnje. Saznajte kada i kako ga saditi, koji razmak je optimalan za gustu ogradu, kako ga orezivati i na šta paziti da vam ne preraste dvorište.",
+      "canonical": "https://rasadniktilija.rs/blog/lejlandi-sadnja-i-nega",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 26
+    },
+    {
+      "path": "/blog/perene-za-bastu-srbija",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Perene za baštu – posadite jednom, uživajte godinama: kompletan vodič<!-- --> – Rasadnik Tilija",
+      "description": "Posadite jednom – uživajte decenijama. Perene su biljke koje prezimljuju i vraćaju se svake sezone sve bujnije. Saznajte koje trajnice odabrati za sunce, senku i suva mesta u srpskim baštama, kada ih saditi i kako kombinovati za cvetanje od maja do oktobra.",
+      "canonical": "https://rasadniktilija.rs/blog/perene-za-bastu-srbija",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/maslina-uzgoj-sadnja-prezimljavanje-srbija",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Maslina u Srbiji – uzgoj, sadnja i prezimljavanje: kompletan vodič<!-- --> – Rasadnik Tilija",
+      "description": "Može li maslina da preživi srpsku zimu? Koje sorte su najotpornije na mraz? Sve o uzgoju maslina u Srbiji — sadnja, nega, prezimljavanje u saksiji i na otvorenom, i gde kupiti zdrave sadnice.",
+      "canonical": "https://rasadniktilija.rs/blog/maslina-uzgoj-sadnja-prezimljavanje-srbija",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/hortenzija-nega-rezidba-cvetanje",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Hortenzija – zašto ne cveta i kako to popraviti: kompletan vodič<!-- --> – Rasadnik Tilija",
+      "description": "Hortenzija ne cveta? Kriva je gotovo uvek pogrešna rezidba. Saznajte kada i kako rezati hortenziju, kako negovati, kako promeniti boju cvetova i kako je zaštititi zimi — sve na jednom mestu.",
+      "canonical": "https://rasadniktilija.rs/blog/hortenzija-nega-rezidba-cvetanje",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 23
+    },
+    {
+      "path": "/blog/fotinija-red-robin-sadnja-i-nega",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Fotinija Red Robin – sadnja, nega i oblikovanje: kompletan vodič<!-- --> – Rasadnik Tilija",
+      "description": "Fotinija Red Robin je zimzeleni žbun s vatreno crvenim listovima koji krasi baštu tokom cele godine. Saznajte kako je pravilno posaditi, negovati i oblikovati — od sadnje do rezidbe.",
+      "canonical": "https://rasadniktilija.rs/blog/fotinija-red-robin-sadnja-i-nega",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 27
+    },
+    {
+      "path": "/blog/lovor-visnja-sadnja-i-nega",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Lovor Višnja – sadnja, nega i brzina rasta: kompletan vodič<!-- --> – Rasadnik Tilija",
+      "description": "Lovor višnja raste i do 60 cm godišnje i ostaje zimzelena cele godine. Saznajte kada je saditi, koji razmak koristiti i kako je negovati za gustu, zdravu ogradu.",
+      "canonical": "https://rasadniktilija.rs/blog/lovor-visnja-sadnja-i-nega",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 26
+    },
+    {
+      "path": "/blog/tuja-smaragd-sadnja-i-nega",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Tuja Smaragd – Sve što treba da znate o sadnji i nezi<!-- --> – Rasadnik Tilija",
+      "description": "Tuja Smaragd je najpopularnija ogradna biljka u Srbiji. Saznajte kada i kako je saditi, koji razmak je optimalan, kako je negovati i zašto je toliko tražena — sve na jednom mestu.",
+      "canonical": "https://rasadniktilija.rs/blog/tuja-smaragd-sadnja-i-nega",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 26
+    },
+    {
+      "path": "/blog/najbrza-ziva-ograda-srbija",
+      "status": 200,
+      "errors": [],
+      "warnings": [],
+      "h1Count": 1,
+      "title": "Koja živa ograda je najbrža za rast u Srbiji?<!-- --> – Rasadnik Tilija",
+      "description": "Planirate živu ogradu, ali ne znate koja biljka raste najbrže? Uporedili smo 5 najpopularnijih vrsta u Srbiji — sa brzinom rasta, cenom i savetom za svaki tip dvorišta.",
+      "canonical": "https://rasadniktilija.rs/blog/najbrza-ziva-ograda-srbija",
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "internalLinkCount": 26
+    }
+  ]
+}
