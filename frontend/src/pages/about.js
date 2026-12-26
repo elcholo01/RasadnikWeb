@@ -9,11 +9,11 @@ const About = () => {
     <>
       <Head>
         <title>O nama – Rasadnik Tilija | Porodični rasadnik iz Pločice</title>
-        <meta name="description" content="Rasadnik Tilija je porodična firma iz Pločice sa 15+ godina iskustva u uzgoju i prodaji sadnica. Kvalitetne biljke, stručni savet i dostava širom Srbije." />
+        <meta name="description" content="Rasadnik Tilija je porodična firma iz Pločice sa 30+ godina iskustva u uzgoju i prodaji sadnica. Kvalitetne biljke, stručni savet i dostava širom Srbije." />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href="https://rasadniktilija.rs/about" />
         <meta property="og:title" content="O nama – Rasadnik Tilija" />
-        <meta property="og:description" content="Rasadnik Tilija je porodična firma iz Pločice sa 15+ godina iskustva u uzgoju i prodaji sadnica. Kvalitetne biljke, stručni savet i dostava širom Srbije." />
+        <meta property="og:description" content="Rasadnik Tilija je porodična firma iz Pločice sa 30+ godina iskustva u uzgoju i prodaji sadnica. Kvalitetne biljke, stručni savet i dostava širom Srbije." />
         <meta property="og:url" content="https://rasadniktilija.rs/about" />
         <meta property="og:image" content="https://rasadniktilija.rs/images/logo.webp" />
         <meta name="twitter:card" content="summary" />
