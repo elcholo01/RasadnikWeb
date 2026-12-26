@@ -370,6 +370,7 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
   {
     id: 11,
     slug: 'pennisetum-alopecuroides',
+    relatedBlogSlug: 'pennisetum-alopecuroides-sadnja-nega-lisicji-rep',
     name: 'Pennisetum alopecuroides', latinName: 'Pennisetum alopecuroides',
     category: 'siblje',
     categories: ['siblje'],
@@ -1039,6 +1040,7 @@ Sadnice su spremne za odmah sadnju u živu ogradu ili kao soliter u dvorištu, u
   {
     id: 38,
     slug: 'bonsai',
+    relatedBlogSlug: 'bonsai-masline-nega-oblikovanje-prezimljavanje',
     name: 'Bonsai',
     category: 'mediteranske',
     categories: ['mediteranske'],
@@ -1710,7 +1712,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
     details: { height: 'Dostupne sve visine, odlično podnosi rezanje', sunlight: 'Sunce do senka', watering: 'Umereno zalivanje', soil: 'Dobro drenirana zemlja', hardiness: 'Otporan na mraz do -20°C' }
   },
   {
-    id: 82, slug: 'pirakanta', name: "Pirakanta 'Red Column'", latinName: 'Pyracantha coccinea \'Red Column\'', category: 'siblje', categories: ['siblje'],
+    id: 82, slug: 'pirakanta', relatedBlogSlug: 'pirakanta-sadnja-nega-bobice-ziva-ograda', name: "Pirakanta 'Red Column'", latinName: 'Pyracantha coccinea \'Red Column\'', category: 'siblje', categories: ['siblje'],
     price: 0, showPrice: false, image: '/images/pirakanta.jpg', images: ['/images/pirakanta.jpg'],
     imageCredit: 'Foto: noebse, Wikimedia Commons (CC BY-SA 2.5)',
     seoTitle: "Pirakanta 'Red Column' – prodaja sadnica, cena na upit",
@@ -2019,7 +2021,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
     details: { height: 'Dostupne različite visine', sunlight: 'Puno sunce', watering: 'Malo zalivanje', soil: 'Dobro drenirana zemlja', hardiness: 'Otporan na mraz do -20°C' }
   },
   {
-    id: 110, slug: 'pom-pom', name: 'Pom pom', category: 'siblje', categories: ['siblje'],
+    id: 110, slug: 'pom-pom', relatedBlogSlug: 'pom-pom-siblje-oblikovanje-nega', name: 'Pom pom', category: 'siblje', categories: ['siblje'],
     price: 0, showPrice: false, image: '/images/pom-pom.jpg', images: ['/images/pom-pom.jpg'],
     imageCredit: 'Foto: Radler59, Wikimedia Commons (CC BY-SA 4.0)',
     seoTitle: 'Pom pom – prodaja sadnica, cena na upit',
@@ -2105,7 +2107,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
     details: { height: 'Dostupne različite visine', sunlight: 'Puno sunce', watering: 'Malo do umereno zalivanje', soil: 'Dobro drenirana zemlja', hardiness: 'Otporna na mraz do -20°C' }
   },
   {
-    id: 118, slug: 'cikas-palma', name: 'Cikas palma', latinName: 'Cycas revoluta', category: 'mediteranske', categories: ['mediteranske'],
+    id: 118, slug: 'cikas-palma', relatedBlogSlug: 'cikas-palma-nega-saksija-prezimljavanje', name: 'Cikas palma', latinName: 'Cycas revoluta', category: 'mediteranske', categories: ['mediteranske'],
     price: 0, showPrice: false, image: '/images/cikaspalma.jpeg', images: ['/images/cikaspalma.jpeg'],
     seoTitle: 'Cikas palma – prodaja, cena na upit',
     metaDescription: 'Cikas palma – prodaja, egzotična biljka nalik palmi sa tamnozelenim perastim lišćem. Cena na upit, dostava širom Srbije.',

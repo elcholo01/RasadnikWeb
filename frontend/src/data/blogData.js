@@ -1,5 +1,273 @@
 const blogPosts = [
   {
+    id: 63,
+    slug: 'bonsai-masline-nega-oblikovanje-prezimljavanje',
+    title: 'Bonsai masline – nega, oblikovanje i prezimljavanje',
+    excerpt: 'Maslina je jedna od najomiljenijih vrsta za bonsai zahvaljujući kvrgavom, izražajnom stablu i izdržljivosti. Objašnjavamo zalivanje, orezivanje i, najvažnije, kako je prezimiti u saksiji.',
+    date: '2026-12-26',
+    readTime: '6 min',
+    category: 'Mediteranske biljke',
+    image: '/images/Bonsai.jpeg',
+    relatedSlugs: ['maslina-uzgoj-sadnja-prezimljavanje-srbija', 'lavanda-sadnja-nega-rezidba', 'bozur-sadnja-nega-zasto-ne-cveta'],
+    faq: [
+      {
+        q: 'Zašto je maslina tako popularna za bonsai?',
+        a: 'Maslina prirodno razvija kvrgavo, izvijeno stablo sa izraženom korom već u mladosti, što joj daje "star" izgled karakterističan za bonsai, a uz to je izuzetno izdržljiva i dugovečna biljka koja dobro podnosi orezivanje i oblikovanje.'
+      },
+      {
+        q: 'Koliko često se zaliva bonsai maslina?',
+        a: 'Maslina ne voli presušivanje supstrata do kraja, ali ni stalno vlažnu zemlju — zalivajte kada se gornji sloj supstrata osuši na dodir, i izbegavajte da saksija stoji u vodi, jer je trulež korena najveći rizik.'
+      },
+      {
+        q: 'Kako se prezimljava bonsai maslina?',
+        a: 'Iako maslina posađena u zemlji dobro podnosi blage mrazeve, koren u maloj saksiji je mnogo izloženiji hladnoći. Bonsai masline je najbolje preko zime skloniti na hladno, ali bezmrazno mesto (nezagrejana garaža, staklena bašta, zaštićena terasa) kada temperature padnu ispod oko -5°C.'
+      },
+      {
+        q: 'Kada se orezuje i žica bonsai maslina?',
+        a: 'Orezivanje radi oblikovanja najbolje je raditi krajem zime ili ranog proleća, pre kretanja nove vegetacije, dok se žičanje mlađih grana može raditi tokom cele vegetacione sezone, uz redovnu kontrolu da žica ne ureze u koru.'
+      },
+      {
+        q: 'Da li bonsai maslina cveta i rađa plodove?',
+        a: 'Da, odrasli primerci mogu cvetati i formirati sitne, simbolične plodove, mada je glavni fokus bonsai forme na obliku stabla i krošnje, a ne na rodu.'
+      },
+    ],
+    content: `
+      <p><strong>Maslina</strong> (Olea europaea) spada među najtraženije vrste za bonsai — njeno prirodno kvrgavo, izvijeno stablo i sitno, srebrnasto lišće deluju "staro" i izraženo već kod relativno mladih primeraka, a uz to je izuzetno izdržljiva i dugovečna biljka koja dobro podnosi redovno oblikovanje.</p>
+
+      <h2>Zašto je maslina odličan izbor za bonsai</h2>
+      <ul>
+        <li><strong>Izražajno stablo</strong> — kvrgava kora i izvijen rast deluju zrelo i "staro" već rano</li>
+        <li><strong>Izdržljivost</strong> — dobro podnosi sušu, sunce i povremene greške u nezi</li>
+        <li><strong>Dugovečnost</strong> — maslina može da živi i razvija se decenijama u istoj saksiji</li>
+        <li><strong>Sitno, mediteransko lišće</strong> — srebrnasto-zelena boja uklapa se u svaki enterijer ili terasu</li>
+      </ul>
+
+      <h2>Zalivanje i lokacija</h2>
+      <p>Bonsai maslina voli puno sunca — najbolje napolju na terasi ili u dvorištu tokom tople polovine godine. Zalivajte tek kada se gornji sloj supstrata osuši na dodir; najčešća greška je prezalivanje, jer koren u plitkoj bonsai saksiji ne podnosi stalno vlažnu, zbijenu zemlju.</p>
+
+      <h2>Orezivanje i oblikovanje</h2>
+      <p>Oblikovanje rezanjem radi se krajem zime ili ranog proleća, pre nego što krene nova vegetacija, dok se fino žičanje mladih grana može raditi tokom cele sezone rasta. Žicu redovno proveravajte kako ne bi urasla u koru.</p>
+
+      <h2>Prezimljavanje — najvažniji korak</h2>
+      <p>Ovde se bonsai maslina razlikuje od masline posađene u zemlji: dok odrasla maslina u zemljištu dobro podnosi blaže mrazeve, koren u maloj saksiji je mnogo osetljiviji na hladnoću jer nema zaštitu okolne zemlje. Kada temperature padnu ispod oko -5°C, bonsai maslinu je najbolje skloniti na hladno, ali bezmrazno mesto — nezagrejanu garažu, staklenu baštu ili dobro zaštićenu terasu — i vratiti napolje kada prođu jaki mrazevi.</p>
+
+      <h2>Gde kupiti bonsai maslinu u Srbiji?</h2>
+      <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi pažljivo oblikovane bonsai primerke, uz dostavu širom Srbije — <a href="/sadnice/bonsai">pogledajte ponudu bonsaija i zatražite cenu</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
+    `,
+  },
+  {
+    id: 62,
+    slug: 'cikas-palma-nega-saksija-prezimljavanje',
+    title: 'Cikas palma – nega, saksijsko gajenje i prezimljavanje',
+    excerpt: 'Cikas palma nije prava palma, već drevna, izuzetno sporo rastuća biljka tvrdog, perastog lišća. Objašnjavamo zalivanje, lokaciju i kako je prezimiti u našim uslovima.',
+    date: '2026-12-26',
+    readTime: '5 min',
+    category: 'Mediteranske biljke',
+    image: '/images/cikaspalma.jpeg',
+    relatedSlugs: ['palma-za-dvoriste-da-li-podnosi-mraz', 'maslina-uzgoj-sadnja-prezimljavanje-srbija', 'hibiskus-zasto-ne-cveta-nega'],
+    faq: [
+      {
+        q: 'Da li je cikas palma prava palma?',
+        a: 'Ne — iako liči na palmu, Cycas revoluta pripada drevnoj grupi cikasa (gimnosperme, slične po poreklu četinarima), a ne pravim palmama. Naziv "palma" se zadržao zbog spoljašnje sličnosti.'
+      },
+      {
+        q: 'Da li cikas palma podnosi mraz u Srbiji?',
+        a: 'Ne podnosi jak mraz — kod nas se gaji isključivo u saksiji koja se zimi unosi u zatvoren, svetao i hladniji prostor ili dobro štiti na mestu zaštićenom od mraza.'
+      },
+      {
+        q: 'Koliko sporo raste cikas palma?',
+        a: 'Izuzetno sporo — razvoj novog kruga lišća ume da potraje i po godinu dana ili duže, zbog čega su veći, stariji primerci znatno skuplji.'
+      },
+      {
+        q: 'Koliko često se zaliva?',
+        a: 'Umereno — sačekajte da se supstrat osuši pre sledećeg zalivanja. Cikas palma bolje podnosi povremenu sušu nego stalno vlažnu, zbijenu zemlju koja dovodi do truljenja korena.'
+      },
+      {
+        q: 'Gde se cikas palma najbolje gaji kod nas?',
+        a: 'Najčešće se gaji u saksiji na terasi ili u zaštićenom delu dvorišta tokom tople polovine godine, uz obavezno sklanjanje ili dobru zaštitu pre prvih jesenjih mrazeva.'
+      },
+    ],
+    content: `
+      <p><strong>Cikas palma</strong> (Cycas revoluta), iako po izgledu podseća na palmu, pripada mnogo starijoj grupi biljaka — cikasima. Prepoznatljiva je po tvrdom, sjajnom, tamnozelenom perastom lišću raspoređenom u rozetu oko nižeg, debelog stabla, i izuzetno sporom rastu zbog kog stariji primerci imaju i visoku ukrasnu vrednost.</p>
+
+      <h2>Zašto posaditi cikas palmu</h2>
+      <ul>
+        <li><strong>Egzotičan, skulpturalan izgled</strong> — tvrdo, perasto lišće u urednoj rozeti</li>
+        <li><strong>Pogodna za saksije</strong> — idealna za terase, ulaze i zatvorene prostore</li>
+        <li><strong>Izuzetna dugovečnost</strong> — uz minimalnu negu živi i razvija se decenijama</li>
+        <li><strong>Malo zahteva u letnjim mesecima</strong> — nezahtevna kada je napolju, na suncu</li>
+      </ul>
+
+      <h2>Sadnja, lokacija i zalivanje</h2>
+      <p>Cikas palma traži puno sunca do blage polusenke i dobro ocediteno zemljište ili supstrat za saksijsko bilje. Zalivajte umereno, tek kada se supstrat delimično osuši — stalno vlažna zemlja brzo dovodi do truljenja korena, dok kratkotrajnu sušu podnosi bez problema.</p>
+
+      <h2>Prezimljavanje</h2>
+      <p>Najvažniji deo nege kod nas je prezimljavanje — cikas palma ne podnosi jak mraz, pa je sa dolaskom prvih hladnijih noći potrebno saksiju uneti u svetao, hladniji ali bezmrazan prostor (zastakljena terasa, hodnik, garaža sa prozorom) i vratiti napolje tek kada prođu mrazevi.</p>
+
+      <h2>Gde kupiti cikas palmu u Srbiji?</h2>
+      <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi cikas palmu uz dostavu širom Srbije — <a href="/sadnice/cikas-palma">pogledajte cikas palmu i zatražite ponudu</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
+    `,
+  },
+  {
+    id: 61,
+    slug: 'pom-pom-siblje-oblikovanje-nega',
+    title: "Pom pom šiblje – oblikovanje i nega modernog stila 'oblačića'",
+    excerpt: 'Pom pom je stil orezivanja zimzelenog šiblja u zasebne, zaokružene "oblačiće" zelenila na ogoljenim granama — moderan, skulpturalan akcenat za dvorište. Objašnjavamo kako se oblikuje i neguje.',
+    date: '2026-12-26',
+    readTime: '5 min',
+    category: 'Šiblje',
+    image: '/images/pom-pom.jpg',
+    relatedSlugs: ['oblikovana-drveca-male-dvoriste-bagrem-grab', 'simsir-zuti-listovi-moljac-nega', 'tisa-sadnja-nega-ziva-ograda-vekovima'],
+    faq: [
+      {
+        q: 'Koje biljke se najčešće oblikuju u pom pom stil?',
+        a: 'Najčešće se koriste gusto, sitnolisno zimzeleno šiblje koje dobro podnosi rezanje — šimšir, ilex (japanski božikovina), tisa i slične vrste, u zavisnosti od konkretnog primerka koji nudimo.'
+      },
+      {
+        q: 'Koliko često se pom pom šiblje orezuje?',
+        a: 'Radi održavanja čiste, zaokružene forme svakog "oblačića", rezanje je potrebno 1-2 puta godišnje, obično u kasno proleće i, po potrebi, ponovo krajem leta.'
+      },
+      {
+        q: 'Da li je teško održavati pom pom oblik?',
+        a: 'Održavanje je jednostavnije nego samo formiranje — pošto je osnovna struktura već postavljena, dovoljno je redovno plitko orezivanje da se oblik zadrži, bez potrebe za složenijim intervencijama.'
+      },
+      {
+        q: 'Da li se pom pom oblik kupuje gotov ili se sam formira?',
+        a: 'Mi nudimo već formirane, odrasle primerke sa jasno postavljenom strukturom "oblačića" — samostalno formiranje od mlade biljke obično traje više godina strpljivog rezanja.'
+      },
+      {
+        q: 'Koliko je pom pom šiblje otporno na mraz?',
+        a: 'Zavisi od vrste na kojoj je oblik formiran — zimzelene vrste koje najčešće koristimo za pom pom formu dobro podnose zime u celoj Srbiji.'
+      },
+    ],
+    content: `
+      <p><strong>Pom pom</strong> je stil formiranja zimzelenog šiblja u kojem se krošnja orezivanjem deli na nekoliko odvojenih, zaokruženih "oblačića" zelenila, raspoređenih na ogoljenim granama. Rezultat je moderan, skulpturalan izgled koji dvorištu ili ulazu daje negovan, dizajnerski karakter.</p>
+
+      <h2>Zašto izabrati pom pom šiblje</h2>
+      <ul>
+        <li><strong>Moderan, upečatljiv izgled</strong> — izdvaja se od klasičnih, neoblikovanih zasada</li>
+        <li><strong>Kompaktna forma</strong> — pogodna i za manje bašte, saksije i simetrične zasade</li>
+        <li><strong>Već formirani primerci</strong> — osnovna struktura je gotova, ostaje samo održavanje</li>
+        <li><strong>Zimzeleno rešenje</strong> — izgled zadržava tokom cele godine</li>
+      </ul>
+
+      <h2>Gde ga saditi?</h2>
+      <p>Pom pom forma najbolje dolazi do izražaja kao akcenat uz ulaz, stazu ili terasu, pojedinačno ili u simetričnim parovima. Sadi se na suncu do polusenke, u dobro drenirano zemljište, slično zahtevima vrste na kojoj je oblik formiran.</p>
+
+      <h2>Nega i orezivanje</h2>
+      <p>Pošto je osnovna struktura "oblačića" već formirana, nega se uglavnom svodi na redovno, plitko orezivanje 1-2 puta godišnje radi održavanja čistih kontura — obično u kasno proleće, uz eventualno dodatno doterivanje krajem leta. Redovno umereno zalivanje, naročito prve sezone nakon sadnje, pomaže biljci da se dobro ukoreni.</p>
+
+      <h2>Gde kupiti pom pom šiblje u Srbiji?</h2>
+      <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi već formirano pom pom šiblje, uz dostavu i sadnju širom Srbije — <a href="/sadnice/pom-pom">pogledajte ponudu i zatražite cenu</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
+    `,
+  },
+  {
+    id: 60,
+    slug: 'pirakanta-sadnja-nega-bobice-ziva-ograda',
+    title: 'Pirakanta – sadnja i nega bodljikavog žbuna sa jarkim bobicama',
+    excerpt: "Pirakanta 'Red Column' je gust, bodljikav zimzeleni žbun sa belim prolećnim cvetom i upečatljivim crveno-narandžastim bobicama koje ostaju do zime — odličan i kao sigurnosna živa ograda.",
+    date: '2026-12-26',
+    readTime: '5 min',
+    category: 'Šiblje',
+    image: '/images/pirakanta.jpg',
+    relatedSlugs: ['najbrza-ziva-ograda-srbija', 'tisa-sadnja-nega-ziva-ograda-vekovima', 'malc-za-baste-vrste-primena-cena'],
+    faq: [
+      {
+        q: 'Da li je pirakanta zimzelena biljka?',
+        a: 'Da, Pyracantha coccinea \'Red Column\' zadržava sjajno, tamnozeleno lišće tokom cele godine.'
+      },
+      {
+        q: 'Kada pirakanta cveta i kada nosi bobice?',
+        a: 'Cveta belo u proleće, a sitne, sjajne crveno-narandžaste bobice formiraju se tokom leta i ostaju na granama duboko u jesen i zimu, sve dok ih ne pojedu ptice.'
+      },
+      {
+        q: 'Da li je pirakanta dobra za sigurnosnu živu ogradu?',
+        a: 'Da — gusto razgranata i obilno trnovita, pirakanta je odličan prirodni "bodljikavi zid" koji otežava prolaz, uz dekorativan cvet i bobice.'
+      },
+      {
+        q: 'Kada se pirakanta orezuje?',
+        a: 'Najbolje je orezivati posle cvetanja, u kasno proleće ili ranije leto, kako se ne bi uklonili budući pupoljci za bobice; lakše oblikovanje moguće je i tokom cele godine.'
+      },
+      {
+        q: 'Koliko je pirakanta otporna na mraz?',
+        a: 'Otporna je na mraz do oko -20°C, što je dovoljno za veći deo Srbije.'
+      },
+    ],
+    content: `
+      <p><strong>Pirakanta 'Red Column'</strong> (Pyracantha coccinea) gust je, bodljikav zimzeleni žbun koji u proleće nosi obilje belog cveta, a leti i jesen krase ga sjajne crveno-narandžaste bobice koje dugo ostaju na granama — sve do kasne zime, kada ih pojedu ptice. Zahvaljujući gustom rastu i trnju, jedan je od najboljih izbora za prirodnu sigurnosnu ogradu.</p>
+
+      <h2>Zašto posaditi pirakantu</h2>
+      <ul>
+        <li><strong>Celogodišnja dekorativnost</strong> — zimzeleno lišće, prolećni cvet i jesenje-zimske bobice</li>
+        <li><strong>Prirodna sigurnosna ograda</strong> — gusto trnje otežava prolaz i penjanje preko ograde</li>
+        <li><strong>Privlači ptice</strong> — bobice su važan izvor hrane tokom zime</li>
+        <li><strong>Nezahtevna</strong> — dobro podnosi sušu i siromašnija zemljišta kada se ukoreni</li>
+      </ul>
+
+      <h2>Sadnja i upotreba</h2>
+      <p>Pirakanta se sadi na punom suncu, u dobro drenirano zemljište, bilo kao pojedinačan akcenat, bilo u nizu za gustu, bodljikavu živu ogradu — na razmaku od oko 50-80 cm za brzo zatvaranje reda.</p>
+
+      <h2>Nega i orezivanje</h2>
+      <p>Nakon sadnje je potrebno redovno zalivanje dok se ne ukoreni; odrasla biljka dobro podnosi sušu. Orezivanje je najbolje raditi posle cvetanja, u kasno proleće, kako bi se zadržao što veći broj budućih bobica, mada se oblik može doterivati i tokom cele godine ako je prioritet gusta živa ograda, a ne obilje ploda.</p>
+
+      <h2>Gde kupiti pirakantu u Srbiji?</h2>
+      <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi pirakantu uz dostavu i sadnju širom Srbije — <a href="/sadnice/pirakanta">pogledajte pirakantu i zatražite ponudu</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
+    `,
+  },
+  {
+    id: 59,
+    slug: 'pennisetum-alopecuroides-sadnja-nega-lisicji-rep',
+    title: 'Pennisetum alopecuroides (lisičji rep) – sadnja i nega ukrasne trave',
+    excerpt: 'Pennisetum alopecuroides, poznat kao lisičji rep, moderna je ukrasna trava mekih, dlakavih cvasti koja krasi bordure i pejzažne kompozicije od avgusta do duboke jeseni. Objašnjavamo sadnju, negu i rezidbu.',
+    date: '2026-12-26',
+    readTime: '5 min',
+    category: 'Šiblje',
+    image: '/images/Pennisetum1.jpeg',
+    relatedSlugs: ['perene-za-bastu-srbija', 'lavanda-sadnja-nega-rezidba', 'malc-za-baste-vrste-primena-cena'],
+    faq: [
+      {
+        q: 'Kada cveta Pennisetum alopecuroides?',
+        a: 'Karakteristične, mekane, dlakave cvasti nalik lisičjem repu pojavljuju se od avgusta i ostaju dekorativne do duboko u jesen, a često i preko zime ako se ne odreže.'
+      },
+      {
+        q: 'Kako i kada se reže lisičji rep?',
+        a: 'Suvi busen se seče do pri zemlje krajem zime ili ranog proleća, pre kretanja nove vegetacije — tokom jeseni i zime busen se po pravilu ostavlja jer sama trava i suve cvasti dodatno krase baštu.'
+      },
+      {
+        q: 'Da li je Pennisetum alopecuroides invazivan?',
+        a: 'Ne — za razliku od pojedinih trava koje se šire podzemnim izdancima, ovo je trava koja formira zbijen busen i širi se vrlo sporo, pa je bezbedna za sadnju u bordurama.'
+      },
+      {
+        q: 'Na kom razmaku se sadi?',
+        a: 'Zavisno od željenog efekta, sadi se na razmaku od oko 40-60 cm za mase busenja koje se vremenom spajaju u gust pojas.'
+      },
+      {
+        q: 'Koliko je otporan na mraz?',
+        a: 'Otporan je na mraz do oko -20°C, što je dovoljno za veći deo Srbije.'
+      },
+    ],
+    content: `
+      <p><strong>Pennisetum alopecuroides</strong>, poznat i kao lisičji rep, moderna je ukrasna trava koja formira guste busene visine 60-90 cm, sa mekim, dlakavim cvastima nalik repu lisice. Cveta od avgusta do oktobra, unoseći pokret i teksturu u baštu u periodu kada većina cvetnica već prolazi.</p>
+
+      <h2>Zašto posaditi lisičji rep</h2>
+      <ul>
+        <li><strong>Dugo cvetanje</strong> — dekorativne cvasti od avgusta do duboke jeseni</li>
+        <li><strong>Moderan, teksturiran izgled</strong> — odličan u kombinaciji sa perenama i drugim travama</li>
+        <li><strong>Nije invazivan</strong> — raste u zbijenom busenu, ne širi se agresivno</li>
+        <li><strong>Nezahtevan</strong> — otporan na sušu, uz minimalno održavanje</li>
+      </ul>
+
+      <h2>Sadnja</h2>
+      <p>Sadi se na punom suncu, u dobro drenirano zemljište, u proleće ili ranu jesen. Za gušći, spojeni efekat sadite na razmaku od 40-60 cm; za pojedinačne akcente u borduri dovoljan je i veći razmak.</p>
+
+      <h2>Nega i rezidba</h2>
+      <p>Prve sezone je potrebno redovno zalivanje dok se busen ne ukoreni; nakon toga Pennisetum dobro podnosi sušu i zalivanje je potrebno samo u dužim sušnim periodima. Suvi busen i cvasti najbolje je ostaviti preko zime — dodatno krase baštu i štite srce busena od mraza — a odseći ih do pri zemlje krajem zime ili ranog proleća, pre kretanja nove vegetacije.</p>
+
+      <h2>Gde kupiti Pennisetum alopecuroides u Srbiji?</h2>
+      <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi lisičji rep uz dostavu širom Srbije — <a href="/sadnice/pennisetum-alopecuroides">pogledajte ponudu i zatražite cenu</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
+    `,
+  },
+  {
     id: 58,
     slug: 'tuja-orientalis-sadnja-nega',
     title: 'Tuja Orientalis – sadnja i nega kompaktne azijske tuje',
