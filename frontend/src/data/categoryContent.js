@@ -14,6 +14,33 @@ const categoryContent = {
 <p><strong>Ako želite širi, gušći žbun sa sjajnim lišćem</strong> — Lovor višnja i Fotinija Red Robin su lišćarske alternative četinarima: gušće su, bolje podnose senku i grad, a Fotinija dodatno ima vatreno crvene mlade listove. Obe kreću od 400 RSD.</p>
 <p><strong>Za nižu, formalniju ogradu</strong> (do metar visine) — pogledajte Lonicera Nitida u kategoriji šiblja, odlično podnosi česta rezanja.</p>
 
+<h2>Poređenje svih vrsta za živu ogradu</h2>
+<div class="table-wrapper">
+<table>
+  <thead>
+    <tr><th>Biljka</th><th>Brzina rasta</th><th>Razmak sadnje</th><th>Cena od</th><th>Otpornost na mraz</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><a href="/sadnice/lejlandi">Lejlandi</a></td><td>Vrlo brzo — 60–100 cm/god</td><td>60–80 cm</td><td>500 RSD</td><td>-20°C</td></tr>
+    <tr><td><a href="/sadnice/arizonski-cempres">Arizonski čempres</a></td><td>Brzo — 40–60 cm/god</td><td>60–80 cm</td><td>Na upit</td><td>-20°C</td></tr>
+    <tr><td><a href="/sadnice/lovor-visnja">Lovor višnja</a></td><td>Brzo — 40–60 cm/god</td><td>50–80 cm</td><td>400 RSD</td><td>-20°C</td></tr>
+    <tr><td><a href="/sadnice/fotinija-red-robin">Fotinija Red Robin</a></td><td>Umereno — 30–50 cm/god</td><td>60 cm</td><td>200 RSD</td><td>-15°C</td></tr>
+    <tr><td><a href="/sadnice/tuja-smaragd">Tuja Smaragd</a></td><td>Umereno — 20–35 cm/god</td><td>40–80 cm</td><td>300 RSD</td><td>-25°C</td></tr>
+    <tr><td><a href="/sadnice/thuja-orientalis">Thuja Orientalis</a></td><td>Sporo</td><td>–*</td><td>900 RSD</td><td>-20°C</td></tr>
+    <tr><td><a href="/sadnice/tisa">Tisa</a></td><td>Sporo — 15–30 cm/god</td><td>50–80 cm</td><td>2.000 RSD</td><td>-20°C</td></tr>
+    <tr><td><a href="/sadnice/evonimus">Evonimus</a></td><td>Sporo do umereno</td><td>–*</td><td>Na upit</td><td>-15°C</td></tr>
+  </tbody>
+</table>
+</div>
+<p style="font-size:0.88rem;color:#666;">* Za vrste bez navedenog razmaka, pozovite nas — predložićemo tačan broj sadnica prema vašem projektu.</p>
+
+<h2>Vodič za izbor — koju vrstu odabrati</h2>
+<p><strong>Treba vam ograda što pre, bez puno čekanja?</strong> Lejlandi ili arizonski čempres (ako je zemljište suvlje ili peskovito) daju gust zid za 2-3 sezone.</p>
+<p><strong>Želite urednu, formalnu ogradu bez čestog orezivanja?</strong> Tuja Smaragd ili, za manji prostor, Thuja Orientalis.</p>
+<p><strong>Tražite nešto drugačije od zelenog zida četinara?</strong> Lovor višnja ili Fotinija Red Robin — lišćarske alternative, gušće i sa upečatljivijim lišćem.</p>
+<p><strong>Planirate ogradu koja treba da traje decenijama, uz minimalno održavanje?</strong> Tisa raste najsporije, ali podnosi rezanje bolje od bilo koje druge biljke i može trajati i preko sto godina.</p>
+<p><strong>Treba vam niža, formalnija granica ili bordura (do metar visine)?</strong> Evonimus, ili pogledajte Lonicera Nitida u kategoriji šiblja.</p>
+
 <h2>Na kom razmaku saditi</h2>
 <p>Razmak zavisi od brzine rasta i željene gustine: Tuja Smaragd 40-80 cm, Lejlandi 60-80 cm (šire za slobodnostojeće vetrobrane), Lovor višnja 50-80 cm. Za tačan broj sadnica za vašu dužinu ograde, pozovite nas — brzo izračunamo.</p>
 
