@@ -111,6 +111,7 @@ Na raspolaganju je čitav niz veličina — od manjih kontejnerskih sadnica (0,5
   {
     id: 4,
     slug: 'thuja-orientalis',
+    relatedBlogSlug: 'tuja-orientalis-sadnja-nega',
     name: 'Thuja Orientalis', latinName: 'Platycladus orientalis',
     category: 'cetinari',
     categories: ['cetinari', 'ziva-ograda'],
@@ -162,6 +163,7 @@ Na raspolaganju je čitav niz veličina — od manjih kontejnerskih sadnica (0,5
   {
     id: 6,
     slug: 'juniperus-horizontalis',
+    relatedBlogSlug: 'juniperus-horizontalis-sadnja-nega-pokrivac-tla',
     name: 'Juniperus Horizontalis', latinName: 'Juniperus horizontalis',
     category: 'cetinari',
     categories: ['cetinari'],
@@ -184,6 +186,7 @@ Na raspolaganju je čitav niz veličina — od manjih kontejnerskih sadnica (0,5
   {
     id: 19,
     slug: 'bor-na-stapu',
+    relatedBlogSlug: 'crni-bor-brepo-sadnja-nega',
     name: 'Bor na štapu',
     latinName: "Pinus nigra 'Brepo'",
     category: 'cetinari',
@@ -1364,7 +1367,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
     }
   },
   {
-    id: 50, slug: 'beli-bor', name: 'Beli bor', latinName: 'Pinus sylvestris', category: 'cetinari', categories: ['cetinari'],
+    id: 50, slug: 'beli-bor', relatedBlogSlug: 'beli-bor-sadnja-nega', name: 'Beli bor', latinName: 'Pinus sylvestris', category: 'cetinari', categories: ['cetinari'],
     price: 0, showPrice: false, image: '/images/beli-bor.jpg', images: ['/images/beli-bor.jpg'],
     imageCredit: 'Foto: Mickaël Delcey (Silverkey), Wikimedia Commons (CC BY-SA 3.0)',
     seoTitle: 'Beli bor – prodaja sadnica, cena na upit',
@@ -1375,7 +1378,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
     details: { height: 'Do 20–35 m u zrelosti', sunlight: 'Puno sunce', watering: 'Malo zalivanje', soil: 'Peskovita, siromašna zemljišta', hardiness: 'Otporan na mraz do -30°C' }
   },
   {
-    id: 51, slug: 'zelena-smrca', name: 'Zelena smrča', latinName: 'Picea abies', category: 'cetinari', categories: ['cetinari'],
+    id: 51, slug: 'zelena-smrca', relatedBlogSlug: 'zelena-smrca-sadnja-nega-novogodisnja-jelka', name: 'Zelena smrča', latinName: 'Picea abies', category: 'cetinari', categories: ['cetinari'],
     price: 3500, showPrice: true, image: '/images/zelena-smrca.jpg', images: ['/images/zelena-smrca.jpg'],
     imageCredit: 'Foto: Ivar Leidus, Wikimedia Commons (CC BY-SA 3.0 ee)',
     sizes: [
@@ -1392,7 +1395,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
     details: { height: 'Do 40 m u prirodi, niža u baštama', sunlight: 'Sunce do polusenka', watering: 'Umereno zalivanje', soil: 'Vlažna, dobro drenirana zemlja', hardiness: 'Otporna na mraz do -30°C' }
   },
   {
-    id: 52, slug: 'aris', name: 'Ariš', latinName: 'Larix decidua', category: 'cetinari', categories: ['cetinari'],
+    id: 52, slug: 'aris', relatedBlogSlug: 'aris-sadnja-nega-listopadni-cetinar', name: 'Ariš', latinName: 'Larix decidua', category: 'cetinari', categories: ['cetinari'],
     price: 0, showPrice: false, image: '/images/aris.jpg', images: ['/images/aris.jpg'],
     imageCredit: 'Foto: Dominicus Johannes Bergsma, Wikimedia Commons (CC BY-SA 4.0)',
     seoTitle: 'Ariš – prodaja sadnica, cena na upit',
@@ -1403,7 +1406,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
     details: { height: 'Do 25–45 m u zrelosti', sunlight: 'Puno sunce', watering: 'Umereno zalivanje', soil: 'Dobro drenirana zemlja', hardiness: 'Otporan na mraz do -40°C' }
   },
   {
-    id: 53, slug: 'himalajski-bor', name: 'Himalajski bor', latinName: 'Pinus wallichiana', category: 'cetinari', categories: ['cetinari'],
+    id: 53, slug: 'himalajski-bor', relatedBlogSlug: 'himalajski-bor-sadnja-nega', name: 'Himalajski bor', latinName: 'Pinus wallichiana', category: 'cetinari', categories: ['cetinari'],
     price: 0, showPrice: false, image: '/images/himalajski-bor.jpg', images: ['/images/himalajski-bor.jpg'],
     imageCredit: 'Foto: Moskenes, Wikimedia Commons (CC BY-SA 4.0)',
     seoTitle: 'Himalajski bor – prodaja sadnica, cena na upit',
@@ -1414,7 +1417,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
     details: { height: 'Do 30–50 m u zrelosti', sunlight: 'Puno sunce', watering: 'Umereno zalivanje', soil: 'Dobro drenirana zemlja', hardiness: 'Otporan na mraz do -25°C' }
   },
   {
-    id: 54, slug: 'bor-krivulj', name: 'Pinus mugo', latinName: 'Pinus mugo', category: 'cetinari', categories: ['cetinari'],
+    id: 54, slug: 'bor-krivulj', relatedBlogSlug: 'bor-krivulj-pinus-mugo-sadnja-nega', name: 'Pinus mugo', latinName: 'Pinus mugo', category: 'cetinari', categories: ['cetinari'],
     price: 0, showPrice: false, image: '/images/bor-krivulj.jpg', images: ['/images/bor-krivulj.jpg'],
     imageCredit: 'Foto: Agnieszka Kwiecień, Nova, Wikimedia Commons (CC BY 2.5)',
     seoTitle: 'Pinus mugo – prodaja sadnica, cena na upit',
@@ -1425,7 +1428,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
     details: { height: '1–3 m (niska, puzeća forma)', sunlight: 'Puno sunce', watering: 'Malo zalivanje', soil: 'Peskovita, siromašna zemljišta', hardiness: 'Otporan na mraz do -30°C' }
   },
   {
-    id: 55, slug: 'crni-bor-brepo', name: "Crni bor 'Brepo'", latinName: 'Pinus nigra \'Brepo\'', category: 'cetinari', categories: ['cetinari'],
+    id: 55, slug: 'crni-bor-brepo', relatedBlogSlug: 'crni-bor-brepo-sadnja-nega', name: "Crni bor 'Brepo'", latinName: 'Pinus nigra \'Brepo\'', category: 'cetinari', categories: ['cetinari'],
     price: 0, showPrice: false, image: '/images/crni-bor-brepo.jpg', images: ['/images/crni-bor-brepo.jpg'],
     imageCredit: 'Foto: Stefan.lefnaer, Wikimedia Commons (CC BY-SA 4.0)',
     seoTitle: "Crni bor 'Brepo' – prodaja sadnica, cena na upit",
@@ -1907,7 +1910,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
     details: { height: 'Do 50–60 cm', sunlight: 'Puno sunce', watering: 'Malo zalivanje, otporna na sušu', soil: 'Dobro drenirana, i siromašna zemljišta', hardiness: 'Otporna na mraz do -15°C' }
   },
   {
-    id: 100, slug: 'loptasta-tuja', name: 'Loptasta tuja', latinName: 'Thuja occidentalis \'Danica\'', category: 'cetinari', categories: ['cetinari'],
+    id: 100, slug: 'loptasta-tuja', relatedBlogSlug: 'tuja-smaragd-sadnja-i-nega', name: 'Loptasta tuja', latinName: 'Thuja occidentalis \'Danica\'', category: 'cetinari', categories: ['cetinari'],
     price: 0, showPrice: false, image: '/images/loptasta-tuja.jpg', images: ['/images/loptasta-tuja.jpg'],
     imageCredit: 'Foto: Agnieszka Kwiecień, Nova, Wikimedia Commons (CC BY-SA 4.0)',
     seoTitle: 'Loptasta tuja – prodaja sadnica, cena na upit',
@@ -1962,7 +1965,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
     details: { height: 'Do 1–1,5 m', sunlight: 'Puno sunce', watering: 'Malo zalivanje, otporan na sušu', soil: 'Dobro drenirana, krečnjačka zemljišta', hardiness: 'Otporan na mraz do oko -10°C' }
   },
   {
-    id: 105, slug: 'plava-jela', name: 'Plava jela', latinName: 'Abies concolor', category: 'cetinari', categories: ['cetinari'],
+    id: 105, slug: 'plava-jela', relatedBlogSlug: 'plava-jela-sadnja-nega', name: 'Plava jela', latinName: 'Abies concolor', category: 'cetinari', categories: ['cetinari'],
     price: 0, showPrice: false, image: '/images/plava-jela.jpg', images: ['/images/plava-jela.jpg'],
     imageCredit: 'Foto: Crusier, Wikimedia Commons (CC BY 3.0)',
     seoTitle: 'Plava jela – prodaja sadnica, cena na upit',
@@ -1995,7 +1998,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
     details: { height: 'Do 2–3 m, drži se nižim rezanjem', sunlight: 'Sunce do polusenka', watering: 'Umereno zalivanje', soil: 'Dobro drenirana zemlja', hardiness: 'Otporan na mraz do -15°C' }
   },
   {
-    id: 108, slug: 'lejlandi-spirala', name: 'Lejlandi spirala', latinName: 'Cupressus × leylandii', category: 'cetinari', categories: ['cetinari'],
+    id: 108, slug: 'lejlandi-spirala', relatedBlogSlug: 'lejlandi-sadnja-i-nega', name: 'Lejlandi spirala', latinName: 'Cupressus × leylandii', category: 'cetinari', categories: ['cetinari'],
     price: 0, showPrice: false, image: '/images/lejlandispirala.jpeg', images: ['/images/lejlandispirala.jpeg'],
     seoTitle: 'Lejlandi spirala – prodaja sadnica, cena na upit',
     metaDescription: 'Lejlandi spirala – prodaja sadnica, brzorastući četinar formiran u dekorativni spiralni oblik. Cena na upit, dostava širom Srbije.',
@@ -2005,7 +2008,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
     details: { height: 'Dostupne različite visine', sunlight: 'Puno sunce', watering: 'Umereno zalivanje', soil: 'Dobro drenirana zemlja', hardiness: 'Otporan na mraz do -25°C' }
   },
   {
-    id: 109, slug: 'arizonski-cempres-spirala', name: 'Arizonski čempres spirala', latinName: 'Cupressus arizonica', category: 'cetinari', categories: ['cetinari'],
+    id: 109, slug: 'arizonski-cempres-spirala', relatedBlogSlug: 'arizonski-cempres-sadnja-nega-ziva-ograda', name: 'Arizonski čempres spirala', latinName: 'Cupressus arizonica', category: 'cetinari', categories: ['cetinari'],
     price: 0, showPrice: false, image: '/images/arizonski-cempres-spirala.jpg', images: ['/images/arizonski-cempres-spirala.jpg'],
     imageCredit: 'Foto: Paul F. Kisak, Wikimedia Commons (CC BY-SA 4.0)',
     seoTitle: 'Arizonski čempres spirala – prodaja sadnica, cena na upit',
@@ -2071,7 +2074,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
     details: { height: 'Do 15–25 m u zrelosti', sunlight: 'Puno sunce', watering: 'Malo do umereno zalivanje', soil: 'Dobro drenirana zemlja', hardiness: 'Otporan na mraz do -20°C' }
   },
   {
-    id: 115, slug: 'stubasta-zlatna-tisa', name: 'Stubasta zlatna tisa', latinName: 'Taxus baccata \'Standishii\'', category: 'cetinari', categories: ['cetinari'],
+    id: 115, slug: 'stubasta-zlatna-tisa', relatedBlogSlug: 'tisa-sadnja-nega-ziva-ograda-vekovima', name: 'Stubasta zlatna tisa', latinName: 'Taxus baccata \'Standishii\'', category: 'cetinari', categories: ['cetinari'],
     price: 0, showPrice: false, image: '/images/stubasta-zlatna-tisa.jpg', images: ['/images/stubasta-zlatna-tisa.jpg'],
     imageCredit: 'Foto: Rudolphous, Wikimedia Commons (CC BY-SA 4.0)',
     seoTitle: 'Stubasta zlatna tisa – prodaja sadnica, cena na upit',
@@ -2082,7 +2085,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
     details: { height: 'Sporo raste, do 1–1,5 m za 10 godina', sunlight: 'Sunce do polusenka', watering: 'Umereno zalivanje', soil: 'Dobro drenirana zemlja', hardiness: 'Otporna na mraz do -25°C' }
   },
   {
-    id: 116, slug: 'lejlandi-tri-lopte', name: 'Lejlandi tri lopte', latinName: 'Cupressus × leylandii', category: 'cetinari', categories: ['cetinari'],
+    id: 116, slug: 'lejlandi-tri-lopte', relatedBlogSlug: 'lejlandi-sadnja-i-nega', name: 'Lejlandi tri lopte', latinName: 'Cupressus × leylandii', category: 'cetinari', categories: ['cetinari'],
     price: 0, showPrice: false, image: '/images/lejlanditrilopte.jpeg', images: ['/images/lejlanditrilopte.jpeg'],
     seoTitle: 'Lejlandi tri lopte – prodaja sadnica, cena na upit',
     metaDescription: 'Lejlandi tri lopte – prodaja sadnica, dekorativno formiran četinar u obliku tri lopte na stablu. Cena na upit, dostava širom Srbije.',
@@ -2092,7 +2095,7 @@ Sadnice su dostupne u više visina — od manjih za ekonomičniju sadnju i prać
     details: { height: 'Dostupne različite visine', sunlight: 'Puno sunce', watering: 'Umereno zalivanje', soil: 'Dobro drenirana zemlja', hardiness: 'Otporan na mraz do -20°C' }
   },
   {
-    id: 117, slug: 'arizonski-cempres-na-stapu', name: 'Arizonski čempres na štapu', latinName: 'Cupressus arizonica', category: 'cetinari', categories: ['cetinari'],
+    id: 117, slug: 'arizonski-cempres-na-stapu', relatedBlogSlug: 'arizonski-cempres-sadnja-nega-ziva-ograda', name: 'Arizonski čempres na štapu', latinName: 'Cupressus arizonica', category: 'cetinari', categories: ['cetinari'],
     price: 0, showPrice: false, image: '/images/arizonanastapu.jpeg', images: ['/images/arizonanastapu.jpeg'],
     seoTitle: 'Arizonski čempres na štapu – prodaja sadnica, cena na upit',
     metaDescription: 'Arizonski čempres na štapu – prodaja sadnica, stablašica sa loptastom krošnjom za simetrične zasade. Cena na upit, dostava širom Srbije.',

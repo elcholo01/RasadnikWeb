@@ -1,5 +1,482 @@
 const blogPosts = [
   {
+    id: 58,
+    slug: 'tuja-orientalis-sadnja-nega',
+    title: 'Tuja Orientalis – sadnja i nega kompaktne azijske tuje',
+    excerpt: 'Tuja Orientalis je kompaktnija, sporije rastuća alternativa tuji Smaragd — idealna kad prostor u bašti ili na terasi ne dozvoljava veliku živu ogradu. Objašnjavamo razliku između ove dve tuje, sadnju i negu.',
+    date: '2026-12-26',
+    readTime: '5 min',
+    category: 'Četinari',
+    image: '/images/WhatsApp Image 2026-01-03 at 19.53.27.jpeg',
+    relatedSlugs: ['tuja-smaragd-sadnja-i-nega', 'zasto-tuja-zuti-i-susi-se', 'najbrza-ziva-ograda-srbija'],
+    faq: [
+      {
+        q: 'Koja je razlika između tuje Orientalis i tuje Smaragd?',
+        a: 'Tuja Orientalis (Platycladus orientalis) je u stvari drugi rod — grančice su raspoređene u uspravnim, lepezastim ravnima umesto u pljosnatim mladarima kao kod Smaragda, raste sporije i ostaje kompaktnija, pa je bolji izbor kad nema mesta za veliku živu ogradu.'
+      },
+      {
+        q: 'Koliko naraste tuja Orientalis?',
+        a: 'Zavisno od uslova, u proseku dostiže 2-4 m visine — znatno manje i sporije od tuje Smaragd, koja lako preraste 4-5 m.'
+      },
+      {
+        q: 'Da li tuja Orientalis podnosi senku?',
+        a: 'Najbolje boji i najgušće raste na punom suncu; u dubljoj senci krošnja redi i gubi kompaktnost.'
+      },
+      {
+        q: 'Da li se tuja Orientalis orezuje?',
+        a: 'Prirodno zadržava urednu, vertikalnu siluetu, ali podnosi rezanje ako želite da je održavate u manjoj, formalnoj formi.'
+      },
+      {
+        q: 'Koliko je otporna na mraz?',
+        a: 'Otporna je na mraz do oko -20 do -25°C, što je dovoljno za sve krajeve Srbije.'
+      },
+    ],
+    content: `
+      <p><strong>Tuja Orientalis</strong> (Platycladus orientalis) deluje na prvi pogled slično poznatoj tuji Smaragd, ali je u pitanju poseban rod — sočno zelene, uspravne grančice raspoređene u lepezastim ravnima daju joj gušći, kompaktniji izgled, uz znatno sporiji rast. Zato je odličan izbor tamo gde tuja Smaragd jednostavno zauzima previše prostora.</p>
+
+      <h2>Zašto posaditi tuju Orientalis</h2>
+      <ul>
+        <li><strong>Kompaktan rast</strong> — ostaje manja i gušća, pogodna za male bašte, terase i saksije</li>
+        <li><strong>Sporiji rast</strong> — ređe orezivanje, manje održavanja tokom godina</li>
+        <li><strong>Zimzelena cele godine</strong> — sočno zelena boja, kod nekih sorti blago bronzana zimi</li>
+        <li><strong>Otporna na mraz</strong> — bez problema podnosi zime širom Srbije</li>
+      </ul>
+
+      <h2>Tuja Orientalis ili tuja Smaragd — šta izabrati?</h2>
+      <p>Ako vam je potrebna visoka, gusta živa ograda koja brzo zatvara pogled, tuja Smaragd ostaje bolji izbor. Ako je prostor ograničen — uz terasu, stazu ili u saksiji — tuja Orientalis ostaje uredna i kompaktna bez čestog orezivanja i godinama kasnije.</p>
+
+      <h2>Sadnja i nega</h2>
+      <p>Sadi se na punom suncu, u dobro drenirano, umereno plodno zemljište, u jesen ili rano proleće. Prve sezone je potrebno redovno zalivanje dok se koren ne razvije; kasnije je dovoljno zalivanje tokom dužih sušnih perioda. Rezidba nije neophodna, ali se dobro podnosi ako želite održavati manju, formalnu formu.</p>
+
+      <h2>Gde kupiti tuju Orientalis u Srbiji?</h2>
+      <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi tuju Orientalis uz dostavu i sadnju širom Srbije — <a href="/sadnice/thuja-orientalis">pogledajte tuju Orientalis i zatražite ponudu</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
+    `,
+  },
+  {
+    id: 57,
+    slug: 'juniperus-horizontalis-sadnja-nega-pokrivac-tla',
+    title: 'Juniperus Horizontalis – sadnja i nega četinara koji prekriva tlo',
+    excerpt: 'Juniperus Horizontalis je nizak, gusto rastući četinar koji poput tepiha prekriva kosine, kamenjare i teško dostupne delove bašte, uz gotovo nikakvu negu. Objašnjavamo sadnju, razmak i upotrebu.',
+    date: '2026-12-26',
+    readTime: '5 min',
+    category: 'Četinari',
+    image: '/images/juniperushorizontalis.jpeg',
+    relatedSlugs: ['bor-krivulj-pinus-mugo-sadnja-nega', 'malc-za-baste-vrste-primena-cena', 'lavanda-sadnja-nega-rezidba'],
+    faq: [
+      {
+        q: 'Koliko prostora zauzima Juniperus Horizontalis?',
+        a: 'Raste u širinu, ne u visinu — jedna sadnica vremenom prekrije i 1,5-2 m u prečniku, dok ostaje niska, obično ispod 20-30 cm.'
+      },
+      {
+        q: 'Na kom razmaku se sadi kao pokrivač tla?',
+        a: 'Za brzo zatvaranje površine sadi se na razmaku od oko 60-80 cm, imajući u vidu da će se krošnje vremenom spojiti.'
+      },
+      {
+        q: 'Da li zahteva orezivanje?',
+        a: 'Ne — prirodno zadržava nizak, rasprostrt oblik i gotovo nikada nije potrebno orezivanje, osim uklanjanja pokoje suve grančice.'
+      },
+      {
+        q: 'Da li podnosi sušu?',
+        a: 'Da, odlično podnosi sušu i siromašna zemljišta kada se jednom ukoreni, što ga čini idealnim za kosine i kamenjare bez navodnjavanja.'
+      },
+      {
+        q: 'Koliko je otporan na mraz?',
+        a: 'Veoma je otporan, podnosi mraz i ispod -25°C, pa je pogodan za ceo teritoriju Srbije.'
+      },
+    ],
+    content: `
+      <p><strong>Juniperus Horizontalis</strong> nizak je, gusto razgranat četinar rasprostrtog, puzećeg rasta — umesto u visinu, grana se u širinu i poput zelenog tepiha prekriva tlo. Zimzelen je tokom cele godine i spada u najmanje zahtevne biljke za kosine, kamenjare i teško dostupne delove bašte.</p>
+
+      <h2>Zašto posaditi Juniperus Horizontalis</h2>
+      <ul>
+        <li><strong>Odličan pokrivač tla</strong> — gusto prekriva površinu i sprečava rast korova</li>
+        <li><strong>Pogodan za kosine</strong> — koren drži zemljište i smanjuje eroziju</li>
+        <li><strong>Gotovo bez održavanja</strong> — ne traži orezivanje ni čestu negu</li>
+        <li><strong>Otporan na sušu i mraz</strong> — uspeva i na siromašnim, kamenitim terenima</li>
+      </ul>
+
+      <h2>Gde ga saditi?</h2>
+      <p>Najbolje se snalazi na punom suncu, na kosinama, kamenjarima, uz potporne zidove i na mestima gde je košenje trave otežano. Dobro podnosi i priobalne, vetrovite lokacije.</p>
+
+      <h2>Sadnja i nega</h2>
+      <p>Sadi se u jesen ili proleće, u dobro drenirano zemljište — ne podnosi dugotrajno zadržavanje vode u korenu. Za brzo zatvaranje površine sadnice postavljajte na razmaku od 60-80 cm. Prve sezone je potrebno redovno zalivanje dok se ne ukoreni, nakon čega je zalivanje potrebno samo u dužim sušnim periodima.</p>
+
+      <h2>Gde kupiti Juniperus Horizontalis u Srbiji?</h2>
+      <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi Juniperus Horizontalis uz dostavu širom Srbije — <a href="/sadnice/juniperus-horizontalis">pogledajte ponudu i zatražite cenu</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
+    `,
+  },
+  {
+    id: 56,
+    slug: 'crni-bor-brepo-sadnja-nega',
+    title: "Crni bor 'Brepo' – patuljasti četinar za male bašte, kuglasta forma i forma na štapu",
+    excerpt: "Crni bor 'Brepo' je patuljasti kultivar crnog bora koji zadržava svu njegovu izdržljivost u mnogo manjem formatu — nudimo ga u kuglastoj formi i kao stablašicu (bor na štapu). Objašnjavamo razliku i negu.",
+    date: '2026-12-26',
+    readTime: '5 min',
+    category: 'Četinari',
+    image: '/images/crni-bor-brepo.jpg',
+    relatedSlugs: ['crni-bor-sadnja-nega-otporno-drvo', 'bor-krivulj-pinus-mugo-sadnja-nega', 'himalajski-bor-sadnja-nega'],
+    faq: [
+      {
+        q: "Koja je razlika između standardnog crnog bora i 'Brepo' kultivara?",
+        a: "Pinus nigra 'Brepo' je patuljasti kultivar — umesto u visoko drvo, razvija se u gustu, zaobljenu krošnju visine samo 1-2 m, zadržavajući svu otpornost standardnog crnog bora."
+      },
+      {
+        q: "Šta je 'bor na štapu'?",
+        a: "To je ista 'Brepo' sorta, ali kalemljena na jedno pravo stablo, tako da gusta okrugla kruna 'lebdi' na čistom štapu — elegantan, simetričan akcenat za ulaze i terase, umesto niske kuglaste grmolike forme."
+      },
+      {
+        q: "Koliko sporo raste 'Brepo'?",
+        a: 'Veoma sporo — to je upravo razlog zašto dugo zadržava kompaktnu, urednu formu bez potrebe za rezanjem.'
+      },
+      {
+        q: 'Da li zahteva posebnu negu?',
+        a: 'Ne — kao i standardni crni bor, dobro podnosi sušu, vetar i siromašno zemljište. Forma na štapu u prvim godinama posle sadnje treba stabilan kolac dok se stablo ne učvrsti.'
+      },
+      {
+        q: 'Koliko je otporan na mraz?',
+        a: 'Veoma je otporan na mraz, poput standardnog crnog bora, i bez problema podnosi zime u celoj Srbiji.'
+      },
+    ],
+    content: `
+      <p><strong>Pinus nigra 'Brepo'</strong> je patuljasti kultivar crnog bora — zadržava svu otpornost na sušu, vetar i gradske uslove po kojoj je crni bor poznat, ali u znatno manjem, baštenskom formatu. Nudimo ga u dva oblika: kao nisku, <strong>kuglastu formu</strong> za kamenjare i male bašte, i kao <strong>stablašicu ("bor na štapu")</strong> — istu sortu kalemljenu na jedno pravo stablo, za formalniji, simetričan akcenat.</p>
+
+      <h2>Zašto posaditi 'Brepo'</h2>
+      <ul>
+        <li><strong>Kompaktna, gusta krošnja</strong> — 1-2 m, idealna gde standardni crni bor ne bi stao</li>
+        <li><strong>Veoma spor rast</strong> — dugo zadržava formu bez orezivanja</li>
+        <li><strong>Dve forme na izbor</strong> — niska kuglasta ili elegantna stablašica na štapu</li>
+        <li><strong>Izdržljivost crnog bora</strong> — podnosi sušu, vetar, siromašno zemljište i zagađen vazduh</li>
+      </ul>
+
+      <h2>Kuglasta forma ili forma na štapu?</h2>
+      <p>Kuglasta forma raste nisko, direktno iz zemlje, i odlično se uklapa u kamenjare, ivične zasade i male bašte. Forma na štapu ima istu gustu, okruglu krunu, ali podignutu na čisto, pravo stablo — zato deluje formalnije i često se sadi u paru, uz ulaze, kapije ili simetrične staze.</p>
+
+      <h2>Sadnja i nega</h2>
+      <p>Sadi se na punom suncu, u dobro drenirano zemljište — podnosi i peskovita i siromašna tla. Nakon sadnje je potrebno redovno zalivanje dok se ne ukoreni; zrele biljke dobro podnose sušu. Forma na štapu u prvim sezonama zahteva stabilan kolac radi zaštite od vetra, dok se stablo ne učvrsti. Rezidba generalno nije potrebna, osim povremenog oblikovanja krune ako želite još kompaktniji izgled.</p>
+
+      <h2>Gde kupiti 'Brepo' u Srbiji?</h2>
+      <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi crni bor 'Brepo' u obe forme, uz dostavu i sadnju širom Srbije — pogledajte <a href="/sadnice/crni-bor-brepo">kuglastu formu</a> ili <a href="/sadnice/bor-na-stapu">bor na štapu</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
+    `,
+  },
+  {
+    id: 55,
+    slug: 'beli-bor-sadnja-nega',
+    title: 'Beli bor – sadnja i nega izdržljivog četinara za velika dvorišta',
+    excerpt: 'Beli bor je visoko, otporno zimzeleno drvo prepoznatljive narandžasto-sive kore, koje podnosi sušu, vetar i siromašna zemljišta bolje od većine četinara. Objašnjavamo sadnju, negu i gde mu je mesto.',
+    date: '2026-12-26',
+    readTime: '5 min',
+    category: 'Četinari',
+    image: '/images/beli-bor.jpg',
+    relatedSlugs: ['crni-bor-sadnja-nega-otporno-drvo', 'himalajski-bor-sadnja-nega', 'bor-krivulj-pinus-mugo-sadnja-nega'],
+    faq: [
+      {
+        q: 'Koliko naraste beli bor?',
+        a: 'U zrelosti može dostići 20-30 m, sa karakterističnom, prozračnom krošnjom i prepoznatljivom narandžasto-sivom korom u gornjem delu stabla.'
+      },
+      {
+        q: 'Kakvo mu je zemljište potrebno?',
+        a: 'Veoma je nezahtevan — podnosi i siromašna, peskovita i kisela zemljišta, dokle god su dobro drenirana. Ne voli teška, glinovita tla koja zadržavaju vodu.'
+      },
+      {
+        q: 'Da li podnosi sušu?',
+        a: 'Da, odlično podnosi sušu i duge periode bez padavina, kada je jednom ukorenjen.'
+      },
+      {
+        q: 'Koliko prostora mu je potrebno?',
+        a: 'S obzirom na konačnu visinu i širinu krošnje, najbolje mu je mesto na većem imanju ili u parku, na rastojanju od najmanje 5-6 m od objekata.'
+      },
+      {
+        q: 'Koliko je otporan na mraz?',
+        a: 'Izuzetno je otporan, podnosi i jake mrazeve znatno ispod -30°C, što ga čini jednim od najotpornijih četinara.'
+      },
+    ],
+    content: `
+      <p><strong>Beli bor</strong> (Pinus sylvestris) visoko je, izdržljivo zimzeleno drvo prepoznatljivo po plavkasto-zelenim iglicama i narandžasto-sivoj, ljuspastoj kori u gornjem delu debla. Jedan je od najotpornijih četinara — podnosi sušu, siromašna zemljišta i jake mrazeve bolje od većine ukrasnog drveća.</p>
+
+      <h2>Zašto posaditi beli bor</h2>
+      <ul>
+        <li><strong>Izuzetna izdržljivost</strong> — podnosi sušu, siromašno tlo, vetar i zagađenje</li>
+        <li><strong>Prepoznatljiva kora</strong> — narandžasto-siva, ljuspasta, upečatljiva u gornjem delu stabla</li>
+        <li><strong>Izuzetna otpornost na mraz</strong> — pogodan i za najhladnije krajeve Srbije</li>
+        <li><strong>Dugovečnost</strong> — spada u dugovečnije četinare, uz minimalnu negu</li>
+      </ul>
+
+      <h2>Gde mu je mesto?</h2>
+      <p>Zbog konačne visine i širine krošnje, beli bor je najbolji izbor za veća dvorišta, imanja i parkove, kao soliter ili u manjim grupama. Nije pogodan za male gradske bašte gde nema dovoljno prostora za razvoj krošnje.</p>
+
+      <h2>Sadnja i nega</h2>
+      <p>Sadi se na punom suncu, u dobro drenirano zemljište — podnosi i peskovita i kisela tla, ali ne voli teška, vlažna i glinovita zemljišta. Nakon sadnje je potrebno redovno zalivanje prve 1-2 sezone, dok se koren ne razvije; nakon toga beli bor retko zahteva dodatno zalivanje, čak i u sušnim periodima. Rezidba nije neophodna, osim uklanjanja suvih grana.</p>
+
+      <h2>Gde kupiti beli bor u Srbiji?</h2>
+      <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi beli bor uz dostavu i sadnju širom Srbije — <a href="/sadnice/beli-bor">pogledajte beli bor i zatražite ponudu</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
+    `,
+  },
+  {
+    id: 54,
+    slug: 'zelena-smrca-sadnja-nega-novogodisnja-jelka',
+    title: 'Zelena smrča – sadnja, nega i tradicionalna novogodišnja jelka',
+    excerpt: 'Zelena smrča je klasična, gusta tamnozelena jelka iz detinjstva — tradicionalni izbor za Novu godinu i odličan materijal za visoku živu ogradu. Objašnjavamo sadnju, negu i razliku u odnosu na plavu smrču.',
+    date: '2026-12-26',
+    readTime: '6 min',
+    category: 'Četinari',
+    image: '/images/zelena-smrca.jpg',
+    relatedSlugs: ['plava-smrca-sadnja-nega-cena', 'plava-jela-sadnja-nega', 'kedar-sadnja-nega-plavi-atlas-kedar'],
+    faq: [
+      {
+        q: 'Da li je zelena smrča ista biljka kao novogodišnja jelka?',
+        a: 'Da, zelena smrča (Picea abies) je upravo vrsta koja se tradicionalno koristi kao novogodišnja jelka u Srbiji i širom Evrope, bilo kao sečeno drvo ili posađena saksijska sadnica koja se kasnije presadi u dvorište.'
+      },
+      {
+        q: 'Koja je razlika između zelene i plave smrče?',
+        a: 'Zelena smrča (Picea abies) ima tamnozelene iglice i brže raste, dok plava smrča (Picea pungens) ima prepoznatljivu srebrnasto-plavu boju i raste nešto sporije.'
+      },
+      {
+        q: 'Da li zelena smrča traži više vode od bora?',
+        a: 'Da — za razliku od borova, smrča voli vlažnije, svežije uslove i u dugim sušnim periodima je potrebno redovno zalivanje, posebno dok je mlada.'
+      },
+      {
+        q: 'Da li se zelena smrča koristi za živu ogradu?',
+        a: 'Da, zbog guste, tamnozelene krošnje odlično formira visoku, neprozirnu živu ogradu ili vetrobran, uz sadnju na razmaku od oko 1,5-2 m.'
+      },
+      {
+        q: 'Koliko je otporna na mraz?',
+        a: 'Veoma je otporna na mraz, bez problema podnosi i najhladnije zime u Srbiji.'
+      },
+    ],
+    content: `
+      <p><strong>Zelena smrča</strong> (Picea abies) klasično je zimzeleno drvo gustih, tamnozelenih iglica i pravilne piramidalne krošnje — ista vrsta koju najčešće prepoznajemo kao tradicionalnu novogodišnju jelku. Osim u saksiji za praznike, odlično se sadi i kao trajno drvo u dvorištu ili kao visoka, gusta živa ograda.</p>
+
+      <h2>Zašto posaditi zelenu smrču</h2>
+      <ul>
+        <li><strong>Prepoznatljiv, tradicionalan izgled</strong> — gusta, tamnozelena krošnja, klasična novogodišnja jelka</li>
+        <li><strong>Brz rast</strong> — brže raste od većine četinara, uključujući plavu smrču</li>
+        <li><strong>Odlična za živu ogradu</strong> — formira visok, neproziran zeleni zid</li>
+        <li><strong>Izuzetna otpornost na mraz</strong> — pogodna za sve krajeve Srbije</li>
+      </ul>
+
+      <h2>Zelena ili plava smrča?</h2>
+      <p>Zelena smrča ima tamnozelene iglice i brže raste, dok je plava smrča prepoznatljiva po srebrnasto-plavoj boji i nešto sporijem rastu. Izbor je uglavnom stvar ukusa — obe su podjednako izdržljive, mada plava smrča bolje podnosi sušu.</p>
+
+      <h2>Sadnja i nega</h2>
+      <p>Sadi se na punom suncu do polusenci, u plodno, dobro drenirano, po mogućstvu svežije i vlažnije zemljište nego što traže borovi. Nakon sadnje je potrebno redovno zalivanje prvih sezona, a u dugim sušnim letima koristi joj dodatno zalivanje i odraslu biljku, za razliku od otpornijih borova. Za živu ogradu sadi se na razmaku od 1,5-2 m.</p>
+
+      <h2>Gde kupiti zelenu smrču u Srbiji?</h2>
+      <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi zelenu smrču svih veličina, uz dostavu i sadnju širom Srbije — <a href="/sadnice/zelena-smrca">pogledajte zelenu smrču i zatražite ponudu</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
+    `,
+  },
+  {
+    id: 53,
+    slug: 'aris-sadnja-nega-listopadni-cetinar',
+    title: 'Ariš – sadnja i nega jedinog listopadnog četinara u našoj ponudi',
+    excerpt: 'Ariš je neobičan četinar koji, za razliku od ostalih, u jesen žuti i gubi iglice, da bi se svakog proleća ponovo zazelenio. Objašnjavamo sadnju, negu i zašto je odlično rešenje za upečatljivu jesenju boju.',
+    date: '2026-12-26',
+    readTime: '5 min',
+    category: 'Četinari',
+    image: '/images/aris.jpg',
+    relatedSlugs: ['likvidambar-jesenje-boje-sadnja-nega', 'zelena-smrca-sadnja-nega-novogodisnja-jelka', 'katalpa-sadnja-i-nega'],
+    faq: [
+      {
+        q: 'Da li ariš gubi iglice zimi?',
+        a: 'Da — ariš je jedan od retkih listopadnih četinara. U jesen iglice požute, poprimajući upečatljivu zlatnu boju, a zatim opadnu; svakog proleća drvo ponovo ozeleni svežim, mekim iglicama.'
+      },
+      {
+        q: 'Koliko brzo raste ariš?',
+        a: 'Raste brzo, posebno u mladosti, i u zrelosti dostiže značajnu visinu, pa mu je potrebno dovoljno prostora.'
+      },
+      {
+        q: 'Da li je ariš pogodan za male bašte?',
+        a: 'Ne najbolje — u zrelosti naraste vrlo visoko (i preko 25-30 m), pa je idealniji za veća dvorišta, imanja i parkove.'
+      },
+      {
+        q: 'Kakvo mu je zemljište i osvetljenje potrebno?',
+        a: 'Najbolje uspeva na punom suncu, u svežem, vlažnom, dobro dreniranom zemljištu.'
+      },
+      {
+        q: 'Koliko je otporan na mraz?',
+        a: 'Veoma je otporan na mraz — poreklom je sa planinskih, alpskih terena, pa bez problema podnosi i najhladnije zime u Srbiji.'
+      },
+    ],
+    content: `
+      <p><strong>Ariš</strong> (Larix decidua) je neobičan, listopadni četinar — za razliku od borova, smrči i jela, njegove meke, plavo-zelene iglice u jesen požute u upečatljivu zlatnu boju i opadnu, da bi se svakog proleća ponovo zazelenele. Brz rast i ta jedinstvena jesenja promena boje čine ga posebno atraktivnim izborom za veće bašte i parkove.</p>
+
+      <h2>Zašto posaditi ariš</h2>
+      <ul>
+        <li><strong>Upečatljiva jesenja boja</strong> — retkost među četinarima, iglice žute kao kod listopadnog drveća</li>
+        <li><strong>Brz rast</strong> — relativno brzo formira visoko, impozantno stablo</li>
+        <li><strong>Meke, nežne iglice</strong> — svetlija, prozračnija krošnja u odnosu na klasične četinare</li>
+        <li><strong>Izuzetna otpornost na mraz</strong> — poreklom sa Alpa, odličan za hladnije krajeve</li>
+      </ul>
+
+      <h2>Kome je ariš pravi izbor?</h2>
+      <p>Zbog brzog rasta i velike konačne visine, ariš je najbolji izbor za veća dvorišta, imanja i parkove, kao soliter sa dovoljno prostora da se istakne tokom cele godine — a posebno u jesen, kada menja boju.</p>
+
+      <h2>Sadnja i nega</h2>
+      <p>Sadi se na punom suncu, u sveže, vlažno, dobro drenirano zemljište — ne podnosi dobro suva i siromašna tla kao pojedini borovi. Nakon sadnje je potrebno redovno zalivanje, naročito prve 1-2 sezone, dok se koren ne razvije. Rezidba generalno nije neophodna, osim uklanjanja suvih ili oštećenih grana.</p>
+
+      <h2>Gde kupiti ariš u Srbiji?</h2>
+      <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi ariš uz dostavu i sadnju širom Srbije — <a href="/sadnice/aris">pogledajte ariš i zatražite ponudu</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
+    `,
+  },
+  {
+    id: 52,
+    slug: 'himalajski-bor-sadnja-nega',
+    title: 'Himalajski bor – sadnja i nega četinara dugih, svilenkastih iglica',
+    excerpt: 'Himalajski bor prepoznatljiv je po dugim, mekim, plavo-zelenim iglicama koje vise u elegantnim pramenovima — upečatljiv soliter za veće dvorište ili park. Objašnjavamo sadnju i negu.',
+    date: '2026-12-26',
+    readTime: '5 min',
+    category: 'Četinari',
+    image: '/images/himalajski-bor.jpg',
+    relatedSlugs: ['beli-bor-sadnja-nega', 'crni-bor-sadnja-nega-otporno-drvo', 'bor-krivulj-pinus-mugo-sadnja-nega'],
+    faq: [
+      {
+        q: 'Po čemu je himalajski bor prepoznatljiv?',
+        a: 'Po dugim (12-20 cm), mekim, plavo-zelenim iglicama koje rastu u pramenovima po pet i graciozno vise sa grana, dajući krošnji mekan, gotovo svilenkast izgled.'
+      },
+      {
+        q: 'Koliko naraste himalajski bor?',
+        a: 'U zrelosti dostiže 20-30 m, uz široku, piramidalnu krošnju, pa mu je potrebno dovoljno prostora.'
+      },
+      {
+        q: 'Da li je pogodan za manje bašte?',
+        a: 'Zbog konačne veličine bolje se uklapa u veća dvorišta i parkove, kao upečatljiv soliter, nego u male gradske bašte.'
+      },
+      {
+        q: 'Kakvo mu je zemljište potrebno?',
+        a: 'Najbolje uspeva na punom suncu, u plodnom, dobro dreniranom zemljištu, uz izvesnu zaštitu od jakih, hladnih vetrova dok je mlad.'
+      },
+      {
+        q: 'Koliko je otporan na mraz?',
+        a: 'Dobro podnosi mraz, uobičajeno do oko -20 do -25°C, što je dovoljno za veći deo Srbije.'
+      },
+    ],
+    content: `
+      <p><strong>Himalajski bor</strong> (Pinus wallichiana) upečatljiv je četinar dugih, mekih, plavo-zelenih iglica koje rastu u pramenovima po pet i graciozno vise sa grana — po tome se lako razlikuje od ostalih borova u našoj ponudi. Sa širokom, piramidalnom krošnjom predstavlja pravi akcenat za veće dvorište ili park.</p>
+
+      <h2>Zašto posaditi himalajski bor</h2>
+      <ul>
+        <li><strong>Prepoznatljive, duge iglice</strong> — mekane, plavo-zelene, vise u elegantnim pramenovima</li>
+        <li><strong>Upečatljiv soliter</strong> — izdvaja se teksturom među drugim četinarima</li>
+        <li><strong>Umeren do brz rast</strong> — relativno brzo formira impozantnu krošnju</li>
+        <li><strong>Krupne, dekorativne šišarke</strong> — duge, vitke, povijene nadole</li>
+      </ul>
+
+      <h2>Kome je himalajski bor pravi izbor?</h2>
+      <p>Zbog konačne veličine i raskošne, široke krošnje, himalajski bor najbolje izgleda u većem dvorištu ili parku, gde ima dovoljno prostora da se slobodno razvije i istakne kao soliter.</p>
+
+      <h2>Sadnja i nega</h2>
+      <p>Sadi se na punom suncu, u plodno, dobro drenirano zemljište. Mladim sadnicama koristi izvesna zaštita od jakih, hladnih vetrova dok se ne ukorene. Nakon sadnje je potrebno redovno zalivanje prve 1-2 sezone; kasnije je dovoljno zalivanje u dužim sušnim periodima. Rezidba nije neophodna, osim uklanjanja suvih grana.</p>
+
+      <h2>Gde kupiti himalajski bor u Srbiji?</h2>
+      <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi himalajski bor uz dostavu i sadnju širom Srbije — <a href="/sadnice/himalajski-bor">pogledajte himalajski bor i zatražite ponudu</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
+    `,
+  },
+  {
+    id: 51,
+    slug: 'bor-krivulj-pinus-mugo-sadnja-nega',
+    title: 'Bor krivulj (Pinus mugo) – sadnja i nega niskog planinskog bora',
+    excerpt: 'Bor krivulj je nizak, gusto razgranat planinski bor koji raste u širinu umesto u visinu — savršen za kamenjare, kosine i manje bašte. Objašnjavamo sadnju, negu i upotrebu.',
+    date: '2026-12-26',
+    readTime: '5 min',
+    category: 'Četinari',
+    image: '/images/bor-krivulj.jpg',
+    relatedSlugs: ['crni-bor-brepo-sadnja-nega', 'juniperus-horizontalis-sadnja-nega-pokrivac-tla', 'himalajski-bor-sadnja-nega'],
+    faq: [
+      {
+        q: 'Koliko naraste bor krivulj?',
+        a: 'Raste sporo i uglavnom u širinu — zavisno od sorte, ostaje nizak, od 0,5 do oko 2 m, retko viši, formirajući gust, razgranat grm.'
+      },
+      {
+        q: 'Gde se najčešće sadi?',
+        a: 'Zbog niskog, rasprostrtog rasta idealan je za kamenjare, kosine, ivične zasade i manje bašte gde visoki četinari ne bi stali.'
+      },
+      {
+        q: 'Da li zahteva orezivanje?',
+        a: 'Ne nužno — prirodno zadržava kompaktan oblik, ali ako želite usporiti rast ili ga još zgusnuti, mladi izdanci ("sveće") mogu se prikratiti u proleće.'
+      },
+      {
+        q: 'Kakvo mu je zemljište potrebno?',
+        a: 'Veoma je nezahtevan — dobro podnosi siromašna, kamenita i peskovita zemljišta, dokle god su dobro drenirana.'
+      },
+      {
+        q: 'Koliko je otporan na mraz?',
+        a: 'Izuzetno je otporan — poreklom je sa planinskih terena Evrope, pa bez problema podnosi i najhladnije zime u Srbiji.'
+      },
+    ],
+    content: `
+      <p><strong>Bor krivulj</strong> (Pinus mugo) nizak je, gusto razgranat planinski bor koji raste u širinu umesto u visinu, formirajući kompaktan, otporan grm. Poreklom sa planinskih terena Evrope, navikao je na surove uslove, pa je idealan izbor za kamenjare, kosine i manje bašte gde klasičan, visok bor ne bi stao.</p>
+
+      <h2>Zašto posaditi bor krivulj</h2>
+      <ul>
+        <li><strong>Nizak, kompaktan rast</strong> — ostaje gust grm, ne preraste u visoko drvo</li>
+        <li><strong>Idealan za kamenjare i kosine</strong> — koren pomaže stabilizaciji zemljišta</li>
+        <li><strong>Nezahtevan</strong> — podnosi siromašna, kamenita tla i sušu</li>
+        <li><strong>Izuzetna otpornost na mraz</strong> — pogodan i za najhladnije krajeve Srbije</li>
+      </ul>
+
+      <h2>Gde mu je mesto?</h2>
+      <p>Bor krivulj se najbolje uklapa u kamenjare, suve zidiće, kosine i manje bašte, kao i u veće žardinjere, gde njegov nizak, razgranat oblik dolazi do izražaja bez potrebe za čestim orezivanjem.</p>
+
+      <h2>Sadnja i nega</h2>
+      <p>Sadi se na punom suncu, u dobro drenirano zemljište — podnosi i siromašna, peskovita tla. Nakon sadnje je potrebno redovno zalivanje dok se ne ukoreni; odrasla biljka dobro podnosi sušu. Orezivanje generalno nije neophodno, osim ako želite dodatno usporiti rast ili zgusnuti krošnju prikraćivanjem mladih izdanaka u proleće.</p>
+
+      <h2>Gde kupiti bor krivulj u Srbiji?</h2>
+      <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi bor krivulj uz dostavu i sadnju širom Srbije — <a href="/sadnice/bor-krivulj">pogledajte bor krivulj i zatražite ponudu</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
+    `,
+  },
+  {
+    id: 50,
+    slug: 'plava-jela-sadnja-nega',
+    title: 'Plava jela – sadnja i nega mekih, neubodljivih plavih iglica',
+    excerpt: 'Plava jela je impozantan četinar srebrnasto-plavih, mekih iglica i pravilne piramidalne krošnje — tradicionalan izbor za novogodišnju jelku, a za razliku od plave smrče, iglice joj nisu oštre. Objašnjavamo sadnju i negu.',
+    date: '2026-12-26',
+    readTime: '5 min',
+    category: 'Četinari',
+    image: '/images/plava-jela.jpg',
+    relatedSlugs: ['plava-smrca-sadnja-nega-cena', 'zelena-smrca-sadnja-nega-novogodisnja-jelka', 'kedar-sadnja-nega-plavi-atlas-kedar'],
+    faq: [
+      {
+        q: 'Koja je razlika između plave jele i plave smrče?',
+        a: 'Obe imaju srebrnasto-plavu boju, ali plava jela (Abies concolor) ima mekane, pljosnate iglice koje nisu oštre, dok plava smrča (Picea pungens) ima oštre, bodljikave iglice — plava jela je zato bolji izbor ako u dvorištu imate decu ili kućne ljubimce.'
+      },
+      {
+        q: 'Koliko naraste plava jela?',
+        a: 'U zrelosti dostiže 15-25 m, sa pravilnom, piramidalnom krošnjom.'
+      },
+      {
+        q: 'Da li se koristi kao novogodišnja jelka?',
+        a: 'Da, zbog lepe plave boje i mekih iglica tradicionalno je jedan od omiljenih izbora za novogodišnju jelku, i kao sečeno drvo i kao saksijska sadnica za kasniju sadnju u dvorište.'
+      },
+      {
+        q: 'Kakvo joj je zemljište potrebno?',
+        a: 'Najbolje uspeva na punom suncu do polusenci, u plodnom, dobro dreniranom zemljištu; nešto je otpornija na sušu od većine jela.'
+      },
+      {
+        q: 'Koliko je otporna na mraz?',
+        a: 'Veoma je otporna na mraz, podnosi i do -30°C, što je više nego dovoljno za sve krajeve Srbije.'
+      },
+    ],
+    content: `
+      <p><strong>Plava jela</strong> (Abies concolor) impozantan je četinar srebrnasto-plavih, mekih iglica i pravilne, piramidalne krošnje. Za razliku od plave smrče, koja ima oštre, bodljikave iglice, plava jela ima pljosnate, mekane iglice koje ne bodu — što je čini posebno pogodnom za dvorišta sa decom i kućnim ljubimcima, uz istu upečatljivu plavu boju.</p>
+
+      <h2>Zašto posaditi plavu jelu</h2>
+      <ul>
+        <li><strong>Mekane, neubodljive iglice</strong> — prijatnije za dodir od plave smrče</li>
+        <li><strong>Upečatljiva srebrnasto-plava boja</strong> — ističe se tokom cele godine</li>
+        <li><strong>Pravilna, piramidalna krošnja</strong> — tradicionalan izgled novogodišnje jelke</li>
+        <li><strong>Otpornija na sušu</strong> od većine drugih vrsta jele</li>
+      </ul>
+
+      <h2>Plava jela ili plava smrča?</h2>
+      <p>Ako su u porodici mala deca ili kućni ljubimci koji se igraju po dvorištu, plava jela je prijatniji izbor zbog mekih iglica. Plava smrča, sa oštrim iglicama, bolje je rešenje tamo gde je potrebna i dodatna zaštitna funkcija žive ograde.</p>
+
+      <h2>Sadnja i nega</h2>
+      <p>Sadi se na punom suncu do polusenci, u plodno, dobro drenirano zemljište. Nakon sadnje je potrebno redovno zalivanje prve 1-2 sezone, dok se koren ne razvije; plava jela je potom nešto otpornija na sušu od ostalih jela, ali u dugim sušnim periodima i dalje koristi dodatno zalivanje. Rezidba nije neophodna, osim uklanjanja suvih grana.</p>
+
+      <h2>Gde kupiti plavu jelu u Srbiji?</h2>
+      <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi plavu jelu uz dostavu i sadnju širom Srbije — <a href="/sadnice/plava-jela">pogledajte plavu jelu i zatražite ponudu</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
+    `,
+  },
+  {
     id: 49,
     slug: 'vrba-placuca-sadnja-nega',
     title: 'Vrba plačuća – sadnja i nega drveta za obale i velika dvorišta',
