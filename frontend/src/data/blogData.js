@@ -264,6 +264,9 @@ const blogPosts = [
       <h2>Nega i orezivanje</h2>
       <p>Nakon sadnje je potrebno redovno zalivanje dok se ne ukoreni; odrasla biljka dobro podnosi sušu. Orezivanje je najbolje raditi posle cvetanja, u kasno proleće, kako bi se zadržao što veći broj budućih bobica, mada se oblik može doterivati i tokom cele godine ako je prioritet gusta živa ograda, a ne obilje ploda.</p>
 
+      <h2>Kombinacija sa drugim živim ogradama</h2>
+      <p>Pirakanta se često sadi uz druge guste zimzelene vrste — kao bodljikav pojas ispred <a href="/sadnice/lovor-visnja">sadnica lovor višnje</a> ili brzorastućeg <a href="/sadnice/lejlandi">lejlandija</a>, čime glavna ograda dobija dodatni sigurnosni sloj. Za pregled svih opcija, pogledajte <a href="/sadnice/ziva-ograda">celu ponudu sadnica za živu ogradu</a>.</p>
+
       <h2>Gde kupiti pirakantu u Srbiji?</h2>
       <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi pirakantu uz dostavu i sadnju širom Srbije — <a href="/sadnice/pirakanta">pogledajte pirakantu i zatražite ponudu</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
     `,
@@ -847,6 +850,9 @@ const blogPosts = [
       <h2>Sadnja i nega</h2>
       <p>Sadi se u proleće ili jesen, na punom suncu, u vlažnu, plodnu zemlju. Prve sezone je potrebno redovno zalivanje dok se koren ne razvije; nakon toga, ako nije u blizini vode, zalivanje treba nastaviti redovno u sušnim periodima jer vrba ne podnosi dugotrajnu sušu. Povremeno orezivanje suvih i preniskih grana održava zdravu, urednu krošnju.</p>
 
+      <h2>Privatnost u dvorištu uz vrbu</h2>
+      <p>Vrba plačuća daje divnu krošnju i hlad, ali svojom visinom ne rešava privatnost u nivou očiju. Za to je bolje uz nju ili duž ograde dodati nisku, gustu živu ogradu — na primer <a href="/sadnice/lovor-visnja">lovor višnju</a>. Pregled svih biljaka pogodnih za ovu namenu pronađite na stranici <a href="/sadnice/ziva-ograda">sadnice za živu ogradu</a>.</p>
+
       <h2>Gde kupiti vrbu u Srbiji?</h2>
       <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi sadnice vrbe plačuće uz dostavu širom Srbije. Cena je na upit — <a href="/sadnice/vrba">pogledajte vrbu i zatražite ponudu</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
     `,
@@ -900,6 +906,9 @@ const blogPosts = [
       <h2>Sadnja i nega</h2>
       <p>Sadi se u proleće ili jesen, na punom suncu, u dobro dreniranu zemlju. Prve sezone redovno zalivati dok se koren ne razvije; nakon toga dud dobro podnosi i duže sušne periode. Povremeno orezivanje viška grana održava prohodnost ispod krošnje i uredan oblik.</p>
 
+      <h2>Dud ili neko drugo drvo za hlad?</h2>
+      <p>Ako vam plodovi nisu prioritet, a želite slično brz rast i gust hlad, pogledajte i <a href="/sadnice/katalpa">katalpu</a> — brzorastuće drvo sa krupnim listovima i mirisnim cvetom.</p>
+
       <h2>Gde kupiti dud u Srbiji?</h2>
       <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi sadnice duda uz dostavu širom Srbije. Cena je na upit — <a href="/sadnice/dud">pogledajte dud i zatražite ponudu</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
     `,
@@ -952,6 +961,9 @@ const blogPosts = [
 
       <h2>Na šta obratiti pažnju</h2>
       <p>Jablan ima snažan, širok korenov sistem — ne sadite ga blizu temelja, septičkih jama, cevi ili kolovoza; bezbedno rastojanje je najmanje 10-15 m. Zbog velike konačne visine, najbolje se uklapa na granicama većih imanja, duž poljskih puteva ili kao vetrobran za voćnjake i useve, a ne kao drvo tik uz kuću.</p>
+
+      <h2>Privatnost bliže kući</h2>
+      <p>Pošto jablan zbog korena i visine ne ide tik uz kuću, za privatnost u samom dvorištu bolji izbor je niža, gušća živa ograda — na primer <a href="/sadnice/tuja-smaragd">tuja smaragd</a>. Pregled svih biljaka za tu namenu pronađite na stranici <a href="/sadnice/ziva-ograda">sadnice za živu ogradu</a>.</p>
 
       <h2>Gde kupiti jablan u Srbiji?</h2>
       <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi sadnice jablana uz dostavu širom Srbije. Cena je na upit — <a href="/sadnice/jablan">pogledajte jablan i zatražite ponudu</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
@@ -1052,6 +1064,9 @@ const blogPosts = [
 
       <h2>Sadnja i nega</h2>
       <p>Sadi se u proleće ili jesen, na punom suncu. Prilagodljiv je različitim tipovima zemljišta, uključujući siromašnija i kamenita. Prve sezone redovno zalivati dok se koren ne razvije; nakon toga zahteva malo zalivanja, samo u dugim sušnim periodima. Povremeno uklanjanje suvih grana dovoljno je za održavanje zdrave krošnje.</p>
+
+      <h2>Cvetajući jasen ili neko drugo drvo za dvorište?</h2>
+      <p>Ako tražite nešto brže rastuće za hlad, <a href="/sadnice/katalpa">katalpa</a> je odlična alternativa sa krupnim listovima i mirisnim letnjim cvetom.</p>
 
       <h2>Gde kupiti cvetajući jasen u Srbiji?</h2>
       <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi sadnice cvetajućeg jasena uz dostavu širom Srbije. Cena je na upit — <a href="/sadnice/cvetajuci-jasen">pogledajte cvetajući jasen i zatražite ponudu</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
@@ -1177,6 +1192,9 @@ const blogPosts = [
       <h2>Sadnja i nega</h2>
       <p>Sva tri javora sade se u proleće ili jesen, na suncu do polusenke, uz redovno zalivanje prve sezone dok se koren ne razvije. Nakon ukorenjivanja zahtevaju umereno zalivanje i povremeno uklanjanje suvih ili ukrštenih grana.</p>
 
+      <h2>Privatnost ispod krošnje</h2>
+      <p>Javor daje senku i visinu, ali za zaklon od pogleda u nivou ograde dobro se uklapa niža, šarena živa ograda ispod njega ili duž parcele — na primer <a href="/sadnice/fotinija-red-robin">fotinija Red Robin</a>. Pregled svih biljaka za tu namenu pronađite na stranici <a href="/sadnice/ziva-ograda">sadnice za živu ogradu</a>.</p>
+
       <h2>Gde kupiti javor u Srbiji?</h2>
       <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi sadnice sve tri vrste javora uz dostavu širom Srbije. Cena je na upit — pogledajte <a href="/sadnice/crveni-javor">crveni javor</a>, <a href="/sadnice/javor-mlec">javor mleč</a> ili <a href="/sadnice/javor-secerac">javor šećerac</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
     `,
@@ -1230,6 +1248,9 @@ const blogPosts = [
       <h2>Sadnja i nega</h2>
       <p>Sadi se u proleće ili jesen, na punom suncu — potrebno je dovoljno sunca za najintenzivniju boju lišća. Prve sezone redovno zalivati dok se koren ne razvije, nakon čega je potrebno samo umereno zalivanje. Povremeno orezivanje suvih ili ukrštenih grana održava uredan oblik.</p>
 
+      <h2>Privatnost uz soliter drvo</h2>
+      <p>Crvena šljiva je efektan akcenat, ali ne rešava privatnost dvorišta — za to iza nje ili duž ograde posadite brzorastuću živu ogradu, na primer <a href="/sadnice/lejlandi">lejlandi</a>. Pregled svih biljaka za tu namenu pronađite na stranici <a href="/sadnice/ziva-ograda">sadnice za živu ogradu</a>.</p>
+
       <h2>Gde kupiti crvenu šljivu u Srbiji?</h2>
       <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi sadnice crvene šljive uz dostavu širom Srbije. Cena je na upit — <a href="/sadnice/crvena-sljiva">pogledajte crvenu šljivu i zatražite ponudu</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
     `,
@@ -1282,6 +1303,9 @@ const blogPosts = [
 
       <h2>Sadnja i nega</h2>
       <p>Sadi se u proleće ili jesen, na punom suncu, u plodnu, vlažnu zemlju. Prve 1-2 sezone redovno zalivati dok se koren ne razvije, nakon čega je potrebno umereno do redovno zalivanje, posebno u sušnim periodima. Zahteva malo rezanja — samo uklanjanje suvih ili oštećenih grana.</p>
+
+      <h2>Nemate toliko prostora?</h2>
+      <p>Ako vam liriodendron zahteva previše mesta, <a href="/sadnice/katalpa">katalpa</a> daje sličan hlad i krupno lišće uz znatno skromniju, kompaktniju krošnju.</p>
 
       <h2>Gde kupiti liriodendron u Srbiji?</h2>
       <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi sadnice liriodendrona uz dostavu širom Srbije. Cena je na upit — <a href="/sadnice/liriodendron">pogledajte liriodendron i zatražite ponudu</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
@@ -1437,7 +1461,8 @@ const blogPosts = [
       </ul>
 
       <h2>Arizonski čempres ili lejlandi — koji izabrati?</h2>
-      <p>Ako imate plodnu zemlju sa redovnim zalivanjem i želite apsolutno najbrži rezultat, lejlandi je i dalje najbrži izbor. Ako je vaša parcela suvlja, peskovita ili nemate mogućnost čestog zalivanja leti, arizonski čempres je pouzdaniji dugoročni izbor — manje je osetljiv na sušne periode koji lejlandiju često škode.</p>
+      <p>Ako imate plodnu zemlju sa redovnim zalivanjem i želite apsolutno najbrži rezultat, <a href="/sadnice/lejlandi">lejlandi</a> je i dalje najbrži izbor. Ako je vaša parcela suvlja, peskovita ili nemate mogućnost čestog zalivanja leti, arizonski čempres je pouzdaniji dugoročni izbor — manje je osetljiv na sušne periode koji lejlandiju često škode.</p>
+      <p>Ako tražite potpuno drugačiju teksturu, <a href="/sadnice/tuja-smaragd">tuja smaragd</a> ostaje klasičan, uvek zelen izbor za živu ogradu. Za pregled svih opcija i cena, pogledajte <a href="/sadnice/ziva-ograda">celu ponudu sadnica za živu ogradu</a>.</p>
 
       <div class="table-wrapper">
       <table>
@@ -1785,6 +1810,9 @@ const blogPosts = [
         </tbody>
       </table>
       </div>
+
+      <h2>Crveni hrast ili brže rastuće drvo za hlad?</h2>
+      <p>Crveni hrast raste brzo za hrast, ali ako vam treba hlad što pre, <a href="/sadnice/katalpa">katalpa</a> stiže do pune visine još brže, uz krupno lišće i mirisan letnji cvet.</p>
 
       <h2>Gde kupiti crveni hrast u Srbiji?</h2>
       <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi sadnice crvenog hrasta uz dostavu širom Srbije. Cena je na upit u zavisnosti od veličine sadnice — <a href="/sadnice/crveni-hrast">pogledajte crveni hrast i zatražite ponudu</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
@@ -2182,6 +2210,9 @@ const blogPosts = [
       <h2>Nega i orezivanje</h2>
       <p>Zahvaljujući sporom rastu (15–30 cm godišnje), tisa zahteva orezivanje samo jednom ili dvaput godišnje — krajem marta ili krajem avgusta. Umereno zalivanje je dovoljno nakon ukorenjavanja, a biljka ne zahteva posebno đubrenje da bi dobro izgledala.</p>
 
+      <h2>Tisa ili neka brža alternativa?</h2>
+      <p>Ako vam dugovečnost nije prioritet i želite ogradu koja se zatvori za par sezona, <a href="/sadnice/tuja-smaragd">tuja smaragd</a>, <a href="/sadnice/lovor-visnja">lovor višnja</a> ili brzorastući <a href="/sadnice/lejlandi">lejlandi</a> rastu znatno brže. Za poređenje svih vrsta i njihovih cena, pogledajte <a href="/sadnice/ziva-ograda">celu ponudu sadnica za živu ogradu</a>.</p>
+
       <h2>Gde kupiti tisu u Srbiji?</h2>
       <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi sadnice tise u svim visinama, uz dostavu i mogućnost sadnje širom Srbije. Cena je od 2.000 RSD — <a href="/sadnice/tisa">pogledajte tisu i zatražite ponudu</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
     `,
@@ -2279,6 +2310,9 @@ const blogPosts = [
         </tbody>
       </table>
       </div>
+
+      <h2>Lipa ili manje zahtevno drvo za dvorište?</h2>
+      <p>Ako vam je dvorište manje ili ne želite drvo koje raste decenijama pre nego dostigne punu veličinu, <a href="/sadnice/katalpa">katalpa</a> daje gust hlad i mirisan cvet na znatno skromnijoj visini.</p>
 
       <h2>Gde kupiti lipu u Srbiji?</h2>
       <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi sve tri vrste lipe uz dostavu širom Srbije. Cena je na upit u zavisnosti od vrste i veličine sadnice — pogledajte <a href="/sadnice/krupnolisna-lipa">krupnolisnu lipu</a>, <a href="/sadnice/sitnolisna-lipa">sitnolisnu lipu</a> ili <a href="/sadnice/srebrna-lipa">srebrnu lipu</a> i zatražite ponudu, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
@@ -2546,6 +2580,9 @@ const blogPosts = [
       </table>
       </div>
 
+      <h2>Ako vam je šimšir propao — šta posaditi umesto njega?</h2>
+      <p>Ako je moljac ili gljivična bolest ozbiljno oštetila vašu ogradu, ne morate se vraćati na šimšir. <a href="/sadnice/lovor-visnja">Lovor višnja</a> ili <a href="/sadnice/fotinija-red-robin">fotinija Red Robin</a> daju gustu, zimzelenu zamenu koja nije podložna šimširovom moljcu. Za sve opcije pogledajte <a href="/sadnice/ziva-ograda">ponudu sadnica za živu ogradu</a>.</p>
+
       <h2>Gde kupiti šimšir u Srbiji?</h2>
       <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi sadnice šimšira uz dostavu širom Srbije. Cena je na upit u zavisnosti od veličine sadnice — <a href="/sadnice/simsir">pogledajte šimšir i zatražite ponudu</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
     `,
@@ -2727,6 +2764,9 @@ const blogPosts = [
         </tbody>
       </table>
       </div>
+
+      <h2>Breza ili drvo sa manje agresivnim korenom?</h2>
+      <p>Ako vam je blizina temelja ili instalacija briga, <a href="/sadnice/katalpa">katalpa</a> ima znatno umereniji korenov sistem uz sličan brz rast i gust hlad.</p>
 
       <h2>Gde kupiti brezu u Srbiji?</h2>
       <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi sadnice breze uz dostavu širom Srbije. Cena je na upit u zavisnosti od veličine sadnice — <a href="/sadnice/breza">pogledajte brezu i zatražite ponudu</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
@@ -3127,6 +3167,9 @@ const blogPosts = [
       </table>
       </div>
 
+      <h2>Likvidambar ili drvo koje brže daje hlad?</h2>
+      <p>Likvidambar je pre svega cenjen zbog jesenje boje, a ne brzine rasta. Ako vam treba hlad što pre, <a href="/sadnice/katalpa">katalpa</a> raste brže i ranije formira gustu krošnju.</p>
+
       <h2>Gde kupiti likvidambar u Srbiji?</h2>
       <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi sadnice likvidambara uz dostavu širom Srbije. Cena je na upit u zavisnosti od veličine sadnice — <a href="/sadnice/likvidambar">pogledajte likvidambar i zatražite ponudu</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
     `,
@@ -3226,6 +3269,9 @@ const blogPosts = [
         </tbody>
       </table>
       </div>
+
+      <h2>Platan ili drvo za manje dvorište?</h2>
+      <p>Platan je namenjen velikim prostorima. Za prosečno dvorište, <a href="/sadnice/katalpa">katalpa</a> daje sličan utisak gustog hlada na mnogo skromnijoj, upravljivoj visini.</p>
 
       <h2>Gde kupiti platan u Srbiji?</h2>
       <p><strong>Rasadnik Tilija</strong> u Pločici (kod Kovina) nudi sadnice platana uz dostavu širom Srbije. Cena je na upit u zavisnosti od veličine i količine — <a href="/sadnice/platan">pogledajte platan i zatražite ponudu</a>, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
@@ -3496,6 +3542,9 @@ const blogPosts = [
       <h3>Na kom razmaku saditi bambus za ogradu?</h3>
       <p>60–100 cm između sadnica za gustu, neprozirnu ogradu.</p>
 
+      <h2>Bambus ili klasična živa ograda?</h2>
+      <p>Ako vam egzotičan izgled bambusa nije neophodan, <a href="/sadnice/lejlandi">lejlandi</a> raste skoro podjednako brzo uz manje specifične uslove zemljišta, dok <a href="/sadnice/fotinija-red-robin">fotinija Red Robin</a> daje gušću, šarenu alternativu. Za pregled svih opcija, pogledajte <a href="/sadnice/ziva-ograda">celu ponudu sadnica za živu ogradu</a>.</p>
+
       <h2>Gde kupiti bambus u Srbiji?</h2>
       <p>U <strong>Rasadniku Tilija</strong> u Pločici (kod Kovina) nudimo klasterski, neinvazivni bambus (Fargesia), uz dostavu i sadnju širom Srbije. <a href="/sadnice/bambus">Naručite bambus</a> — pogledajte aktuelne cene i dostupnost, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
     `,
@@ -3626,6 +3675,9 @@ const blogPosts = [
       <h3>Koliko brzo raste?</h3>
       <p>Umereno brzo, 30–40 cm godišnje, dostižući 10–15 m visine uz vrlo usku širinu.</p>
 
+      <h2>Treba vam gušća, otpornija ograda umesto akcenta?</h2>
+      <p>Italijanski čempres je pre svega uzak, uspravan akcent, a ne gusta ograda. Za pravu, neprobojnu živu ogradu otporniju na vlažno zemljište, bolji izbor je <a href="/sadnice/tuja-smaragd">tuja smaragd</a> ili šarenija <a href="/sadnice/fotinija-red-robin">fotinija Red Robin</a>. Za sve opcije pogledajte <a href="/sadnice/ziva-ograda">ponudu sadnica za živu ogradu</a>.</p>
+
       <h2>Gde kupiti italijanski čempres u Srbiji?</h2>
       <p>U <strong>Rasadniku Tilija</strong> u Pločici (kod Kovina) nudimo italijanski čempres uz dostavu i sadnju širom Srbije. <a href="/sadnice/italijanski-cempres">Naručite italijanski čempres</a> — pogledajte aktuelnu cenu i dostupnost, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
     `,
@@ -3748,6 +3800,9 @@ const blogPosts = [
 
       <h3>Da li žuta tuja može da se spasi?</h3>
       <p>Zavisi od uzroka — zimska opekotina i grinje se uglavnom rešavaju, dok je trulež korena najozbiljniji problem. Rano prepoznavanje uzroka povećava šanse za spas.</p>
+
+      <h2>Ako ipak tražite drugu ogradu</h2>
+      <p>Ako su problemi sa tujom bili ozbiljni i razmišljate o zameni, <a href="/sadnice/lovor-visnja">lovor višnja</a> je zimzelena alternativa koja ne pati od istih bolesti korena. Za sve opcije pogledajte <a href="/sadnice/ziva-ograda">ponudu sadnica za živu ogradu</a>.</p>
 
       <h2>Gde kupiti zdrave sadnice tuje u Srbiji?</h2>
       <p>U <strong>Rasadniku Tilija</strong> u Pločici (kod Kovina) uzgajamo Tuju Smaragd u svim visinama, uz savet o sadnji i nezi i dostavu širom Srbije. <a href="/sadnice/tuja-smaragd">Naručite Tuju Smaragd</a> — pogledajte aktuelne cene, ili nas pozovite na <a href="tel:+381638870837">063 88 70 837</a>.</p>
@@ -4205,6 +4260,9 @@ const blogPosts = [
 
       <h2>Da li Lejlandi zaista može da postane problem?</h2>
       <p>Da, ali samo ako se zapusti. Lejlandi je u inostranstvu poznat po tome što je, zapušten i neorezivan godinama, znao da naraste 10–15 metara i izazove sporove sa susedima. Dobra vest je da se to lako izbegava: dovoljno je da ga orezujete jednom do dvaput godišnje počev od druge sezone sadnje. Uz redovno održavanje, Lejlandi ostaje uredna, gusta i potpuno bezbedna živa ograda željene visine — a upravo zato što raste tako brzo, greške u obliku se i najbrže isprave.</p>
+
+      <h2>Lejlandi ili neka druga živa ograda?</h2>
+      <p>Ako vam brzina nije presudna, <a href="/sadnice/tuja-smaragd">tuja smaragd</a> i <a href="/sadnice/fotinija-red-robin">fotinija Red Robin</a> rastu sporije, ali traže manje čestog orezivanja. Za pregled svih opcija, pogledajte <a href="/sadnice/ziva-ograda">celu ponudu sadnica za živu ogradu</a>.</p>
 
       <h2>Cena i gde kupiti Lejlandi u Srbiji?</h2>
       <p>U <strong>Rasadniku Tilija</strong> u Pločici (kod Kovina) nudimo Lejlandi u svim visinama — od mlađih sadnica za ekonomičnu sadnju, do krupnijih primeraka za brz efekat. Cena zavisi od visine sadnice — javite nam se za ponudu. Vršimo dostavu sadnica širom Srbije.</p>
@@ -5045,6 +5103,9 @@ const blogPosts = [
         <li><strong>Preplitka ili preduboka sadnja:</strong> koren u prvom slučaju isplivava iz zemlje, u drugom se guši. Vrh saksije uvek mora biti tačno u nivou tla.</li>
       </ul>
 
+      <h2>Fotinija ili klasična zelena ograda?</h2>
+      <p>Ako vam je prioritet jednobojna, klasična zelena ograda, <a href="/sadnice/lovor-visnja">lovor višnja</a> i <a href="/sadnice/tuja-smaragd">tuja smaragd</a> su proverene alternative. Za pregled svih opcija pogledajte <a href="/sadnice/ziva-ograda">ponudu sadnica za živu ogradu</a>.</p>
+
       <h2>Gde kupiti fotiniju Red Robin u Srbiji?</h2>
       <p>U <strong>Rasadniku Tilija</strong> u Pločici (kod Kovina) nudimo fotiniju Red Robin u svim visinama — od malih kontejnerskih sadnica (40–60 cm) do krupnih biljaka (120–150 cm) spremnih za trenutni efekat. Dostavljamo sadnice širom Srbije i pružamo besplatan savet za svaki tip dvorišta.</p>
       <p><a href="/sadnice/fotinija-red-robin">Naručite fotiniju Red Robin</a> ili nas kontaktirajte na <a href="tel:+381638870837">063 88 70 837</a>.</p>
@@ -5153,6 +5214,9 @@ const blogPosts = [
       <h2>Koliko brzo raste lovor višnja?</h2>
       <p>U proseku, zdrava lovor višnja naraste <strong>30–60 cm godišnje</strong>, zavisno od sorte, tipa tla i količine vode. Sadnica visine 80–100 cm može za 3–4 godine postati ograda od 2+ metra.</p>
 
+      <h2>Lovor višnja ili neka druga ograda?</h2>
+      <p>Ako vam treba brži rezultat, <a href="/sadnice/lejlandi">lejlandi</a> raste brže, dok je <a href="/sadnice/tuja-smaragd">tuja smaragd</a> klasičan izbor uske forme. Za pregled svih opcija pogledajte <a href="/sadnice/ziva-ograda">ponudu sadnica za živu ogradu</a>.</p>
+
       <h2>Kupite lovor višnju u Rasadniku Tilija</h2>
       <p>U <strong>Rasadniku Tilija</strong> u Pločici (kod Kovina) uvek imamo na stanju lovor višnju u različitim visinama — od 40 cm do 150+ cm sadnica. Vršimo dostavu sadnica širom Srbije.</p>
       <p>Kontaktirajte nas na <a href="tel:+381638870837">063 88 70 837</a> ili <a href="/sadnice/lovor-visnja">naručite lovor višnju</a> — pogledajte aktuelne cene i raspoloživost.</p>
@@ -5248,6 +5312,9 @@ const blogPosts = [
         <li><strong>Koliko:</strong> nikad u staro, tamno drvo — samo zeleni prirastak iz tekuće sezone</li>
       </ul>
 
+      <h2>Tuja Smaragd ili neka druga ograda?</h2>
+      <p>Ako tražite gušću, širu ogradu, <a href="/sadnice/lovor-visnja">lovor višnja</a> je zimzelena alternativa, dok <a href="/sadnice/fotinija-red-robin">fotinija Red Robin</a> daje šareniji izgled uz crvene mlade izdanke. Za pregled svih opcija pogledajte <a href="/sadnice/ziva-ograda">ponudu sadnica za živu ogradu</a>.</p>
+
       <h2>Gde kupiti Tuju Smaragd u Srbiji?</h2>
       <p>U <strong>Rasadniku Tilija</strong> u Pločici (kod Kovina) nudimo Tuju Smaragd u više visina — od manjih sadnica za ekonomičnu sadnju, do krupnih primeraka za trenutni efekat. Vršimo dostavu sadnica širom Srbije.</p>
       <p>Pozovite nas na <a href="tel:+381638870837">063 88 70 837</a> ili <a href="/sadnice/tuja-smaragd">naručite Tuju Smaragd</a> direktno na sajtu.</p>
@@ -5293,22 +5360,22 @@ const blogPosts = [
       <h2>Top 5 najbrže rastućih živih ograda u Srbiji</h2>
 
       <h3>1. Čempres Lejlandi — 60–90 cm godišnje</h3>
-      <p>Čempres Lejlandi (× <em>Cuprocyparis leylandii</em>) je apsolutni šampion brzine. Za dve do tri sezone daje gust, tamnozeleni zid koji štiti od vetra, buke i pogleda.</p>
+      <p><a href="/sadnice/lejlandi">Čempres Lejlandi</a> (× <em>Cuprocyparis leylandii</em>) je apsolutni šampion brzine. Za dve do tri sezone daje gust, tamnozeleni zid koji štiti od vetra, buke i pogleda.</p>
       <p><strong>Prednosti:</strong> neverovatno brz rast, zimzelen, izdržljiv na vetru.</p>
       <p><strong>Mana:</strong> bez redovnog orezivanja (1-2 puta godišnje) može narasti i do 20 metara.</p>
 
       <h3>2. Lovor višnja — 40–60 cm godišnje</h3>
-      <p>Lovor višnja (<em>Prunus laurocerasus</em>) je možda najpopularnija ogradna biljka u Srbiji zbog kombinacije brzog rasta, krupnih sjajnih listova i otpornosti na mraz do -20°C.</p>
+      <p><a href="/sadnice/lovor-visnja">Lovor višnja</a> (<em>Prunus laurocerasus</em>) je možda najpopularnija ogradna biljka u Srbiji zbog kombinacije brzog rasta, krupnih sjajnih listova i otpornosti na mraz do -20°C.</p>
       <p><strong>Prednosti:</strong> brz rast, krupni listovi, izuzetno otporna na mraz, ne zahteva mnogo nege.</p>
       <p><strong>Mana:</strong> zahteva više prostora u širinu (60-80 cm po biljci).</p>
 
       <h3>3. Tuja Smaragd — 20–35 cm godišnje</h3>
-      <p>Tuja Smaragd (<em>Thuja occidentalis 'Smaragd'</em>) je najpopularnija ogradna biljka u Srbiji — raste sporije, ali je savršeno uska i pravilnog oblika bez orezivanja.</p>
+      <p><a href="/sadnice/tuja-smaragd">Tuja Smaragd</a> (<em>Thuja occidentalis 'Smaragd'</em>) je najpopularnija ogradna biljka u Srbiji — raste sporije, ali je savršeno uska i pravilnog oblika bez orezivanja.</p>
       <p><strong>Prednosti:</strong> uzak habitus, uvek zelena, lako se njeguje, odlična za manje površine.</p>
       <p><strong>Mana:</strong> sporiji rast u poređenju s lovor višnjom ili čempresom Lejlandi.</p>
 
       <h3>4. Fotinija Red Robin — 30–40 cm godišnje</h3>
-      <p>Fotinija (<em>Photinia × fraseri 'Red Robin'</em>) je dekorativna ograda koja se ističe crvenim mladim listovima svakog proleća.</p>
+      <p><a href="/sadnice/fotinija-red-robin">Fotinija Red Robin</a> (<em>Photinia × fraseri 'Red Robin'</em>) je dekorativna ograda koja se ističe crvenim mladim listovima svakog proleća.</p>
       <p><strong>Prednosti:</strong> dekorativna, crveni prirast u proleće, dobra gustina.</p>
       <p><strong>Mana:</strong> manje otporna na jake mrazeve ispod -15°C.</p>
 
@@ -5335,7 +5402,7 @@ const blogPosts = [
 
       <h2>Gde kupiti sadnice za živu ogradu u Srbiji?</h2>
       <p>U <strong>Rasadniku Tilija</strong> u Pločici (kod Kovina) možete pronaći sve gore navedene vrste u različitim visinama i saksijama. Vršimo dostavu sadnica širom Srbije i pružamo stručni savet za svaki tip dvorišta i budžeta.</p>
-      <p>Kontaktirajte nas na <a href="tel:+381638870837">063 88 70 837</a> ili posetite stranicu <a href="/products">naših proizvoda</a>.</p>
+      <p>Kontaktirajte nas na <a href="tel:+381638870837">063 88 70 837</a> ili pogledajte <a href="/sadnice/ziva-ograda">celu ponudu sadnica za živu ogradu</a>.</p>
     `,
   },
 ];
